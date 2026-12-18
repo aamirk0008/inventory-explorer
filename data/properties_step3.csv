@@ -1,0 +1,27 @@
+property_id,name,india_status,mau_used,cpm_used,floor_cpm,environment,platform,media_type,category,languages,geography,languages_status,languages_confidence
+P01,JioHotstar,India,350000000,161,120,App; OTT; CTV,Android; iOS; Web; CTV/Smart TV,Video,Entertainment; Sports,Hindi; English; Tamil; Telugu; Kannada; Malayalam; Bengali; Marathi; Gujarati; Punjabi,National,Known,High
+P02,DramaBox,Global,7350000,155,115,App; OTT,Android; iOS,Video,Entertainment,Hindi; English,National,Estimated,Low
+P03,Aaj Tak,India,70000000,77,60,App; OTT; Web/mWeb,Android; iOS; Web,Video; Display,News,Hindi,National,Known,High
+P04,ZEE5,India,79000000,185,140,App; OTT; CTV,Android; iOS; Web; CTV/Smart TV,Video,Entertainment; Regional,Hindi; English; Tamil; Telugu; Kannada; Malayalam; Bengali; Marathi; Gujarati; Punjabi; Odia,National,Estimated,Medium
+P05,Viki,Global,800000,180,135,App; OTT,Android; iOS; Web; CTV/Smart TV,Video,Entertainment,English,National,Estimated,Low
+P06,JioTV+,India,18000000,160,120,App; OTT; CTV,Android; iOS; CTV/Smart TV,Video,Entertainment; News; Sports,Hindi; English; Tamil; Telugu; Kannada; Malayalam; Bengali; Marathi; Gujarati; Punjabi; Odia,National,Known,High
+P07,Sun NXT,India,12500000,245,185,App; OTT,Android; iOS; Web; CTV/Smart TV,Video,Entertainment; Regional,Tamil; Malayalam; Telugu; Kannada; Marathi,Tamil Nadu; Kerala; Andhra Pradesh; Telangana; Karnataka; Maharashtra,Known,Medium
+P08,Plex,Global,200000,248,185,App; OTT,Android; iOS; Web; CTV/Smart TV,Video,Entertainment,English,National,Estimated,Medium
+P09,Soda Reels,Unverified,150000,110,80,App; OTT,Android; iOS,Video,Entertainment,Hindi; English,National,Estimated,Low
+P10,Fun Drama,Unverified,50000,155,115,App; OTT,Android; iOS,Video,Entertainment,English; Hindi,National,Estimated,Low
+P11,Coolita,India,2000000,205,155,CTV,CTV/Smart TV,Video,Entertainment,Hindi; English,National,Estimated,Low
+P12,BrowseHere,Unverified,3000000,220,165,CTV,CTV/Smart TV; Web,Video,Utilities,English,National,Estimated,Low
+P13,TCL Channel,Global,3500000,220,165,CTV,CTV/Smart TV,Video,Entertainment,English; Hindi,National,Estimated,Low
+P14,Jio Setup Box,India,15000000,165,125,CTV,CTV/Smart TV,Video,Entertainment; News; Sports,Hindi; English; Tamil; Telugu; Kannada; Malayalam; Bengali; Marathi; Gujarati; Punjabi; Odia,National,Estimated,Medium
+P15,Xiaomi TV+,India,5846400,245,185,CTV,CTV/Smart TV,Video,Entertainment,Hindi; English,National,Estimated,Low
+P16,Samsung TV Plus,India,8000000,276,205,CTV,CTV/Smart TV,Video,Entertainment; News; Music,Hindi; English; Tamil; Telugu; Kannada; Malayalam; Bengali; Marathi,National,Estimated,Low
+P17,MovieArk,Unverified,1245600,220,165,CTV,Android; CTV/Smart TV,Video,Entertainment,English; Hindi,National,Estimated,Low
+P18,Moneycontrol,India,44860000,85,65,Web/mWeb,Web,Display,Finance; News,English,National,Estimated,Medium
+P19,NewsBytes,India,15000000,80,60,Web/mWeb,Web,Display,News,English; Hindi,National,Estimated,Medium
+P20,Cricbuzz,India,60000000,70,50,Web/mWeb,Web,Display,Sports,English; Hindi,National,Estimated,Medium
+P21,Navbharat Times,India,40000000,70,50,Web/mWeb,Web,Display,News,Hindi,National,Estimated,High
+P22,LearnCBSE,India,10000000,70,50,Web/mWeb,Web,Display,Education,English; Hindi,National,Estimated,Low
+P23,Hindustan Times,India,60000000,70,50,Web/mWeb,Web,Display,News,English,National,Estimated,High
+P24,Live Hindustan,India,45000000,70,50,Web/mWeb,Web,Display,News,Hindi,National,Estimated,High
+P25,Jagran,India,50000000,70,50,Web/mWeb,Web,Display,News,Hindi,National,Estimated,High
+P26,Eenadu,India,20000000,70,50,Web/mWeb,Web,Display,News; Regional,Telugu,Andhra Pradesh; Telangana,Estimated,High

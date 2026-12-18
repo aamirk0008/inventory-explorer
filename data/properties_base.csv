@@ -1,0 +1,27 @@
+property_id,name,environments,mau_used,mau_basis,cpm_original,cpm_used,cpm_flag,india_status,india_confidence,india_evidence,source_rows,notes
+P01,JioHotstar,OTT; CTV,350000000,max of merged rows,161,161,ok,India,High,Indian streaming brand,1; 12,"merged JioHotstar (OTT, 350,000,000) + JioHotstar (CTV, 35,000,000)"
+P02,DramaBox,OTT,7350000,as given,155,155,ok,Global,Low,Short-drama app; publisher and India focus not verified,2,
+P03,Aaj Tak,OTT; Web/mWeb,70000000,max of merged rows,77,77,ok,India,High,Indian news brand (TV Today Network),3; 30,"merged Hindi News:Aaj Tak Live TV App (OTT, 15,000,000) + aajtak.in (Web, 70,000,000)"
+P04,ZEE5,OTT; CTV,79000000,max of merged rows,185,185,ok,India,High,Indian streaming brand,4; 19,"merged ZEE5: Movies, TV Shows, Series (OTT, 79,000,000) + ZEE5: Movies, TV Shows, Series (CTV, 7,500,000)"
+P05,Viki,OTT,800000,as given,180,180,ok,Global,High,"Rakuten Viki, Singapore; Asian-drama focus, global audience",5,
+P06,JioTV+,OTT; CTV,18000000,max of merged rows,160,160,ok,India,High,Jio Platforms; Indian app,6; 13,"merged JioTV+: LiveTV & OTTs (OTT, 18,000,000) + Jiotv+ (CTV, 18,000,000)"
+P07,Sun NXT,OTT,12500000,as given,245,245,ok,India,High,"Sun Network, Indian OTT",7,
+P08,Plex,OTT,200000,as given,265,248,outlier,Global,High,US-based global service; India MAU of 0.2M suggests marginal use,8,CPM outlier vs OTT median 155; capped at 248
+P09,Soda Reels,OTT,150000,as given,110,110,ok,Unverified,Low,No public India evidence found,9,
+P10,Fun Drama,OTT,50000,as given,155,155,ok,Unverified,Low,No public India evidence found,10,
+P11,Coolita,CTV,2000000,as given,205,205,ok,India,Medium,"FAST on Coolita OS TVs from Croma, Thomson, Panasonic, Lloyd, Itel; 2M+ devices shipped in India (indiantelevision.com, digitaltveurope.com, Oct 2023)",11,MAU equals devices shipped; likely overstated
+P12,BrowseHere,CTV,3000000,as given,220,220,ok,Unverified,Low,No public information found,14,
+P13,TCL Channel,CTV,3500000,as given,220,220,ok,Global,Medium,TCL's global FAST service; TCL sells TVs in India but no India-specific channel evidence found,15,
+P14,Jio Setup Box,CTV,15000000,as given,165,165,ok,India,High,Jio Platforms hardware,16,May overlap JioTV+; kept separate (hardware)
+P15,Xiaomi TV+,CTV,5846400,as given,245,245,ok,India,Medium,Xiaomi TV+ runs on Xiaomi TVs sold in India; India-specific channel lineup not checked,17,Unusually precise user count; verify
+P16,Samsung TV Plus,CTV,8000000,as given,330,276,outlier,India,High,"Launched in India Mar 2021; 180+ channels, 14 languages (news.samsung.com/in, Apr 2026)",18,CPM outlier vs CTV median 220; capped at 276
+P17,MovieArk,CTV,1245600,as given,220,220,ok,Unverified,Low,Developer FALCON GLOBAL TECH; no India evidence found,20,Unusually precise user count; verify
+P18,Moneycontrol,Web/mWeb,44860000,as given,85,85,ok,India,High,Indian finance site,21,
+P19,NewsBytes,Web/mWeb,15000000,as given,80,80,ok,India,High,Indian news app and site,22,
+P20,Cricbuzz,Web/mWeb,60000000,as given,70,70,ok,India,High,Indian cricket site,23,
+P21,Navbharat Times,Web/mWeb,40000000,as given,70,70,ok,India,High,Times Group Hindi news,24,
+P22,LearnCBSE,Web/mWeb,10000000,as given,70,70,ok,India,High,Indian CBSE education site,25,
+P23,Hindustan Times,Web/mWeb,60000000,as given,70,70,ok,India,High,Indian English news,26,
+P24,Live Hindustan,Web/mWeb,45000000,as given,70,70,ok,India,High,Indian Hindi news,27,
+P25,Jagran,Web/mWeb,50000000,as given,70,70,ok,India,High,Indian Hindi news,28,
+P26,Eenadu,Web/mWeb,20000000,as given,70,70,ok,India,High,Indian Telugu news,29,

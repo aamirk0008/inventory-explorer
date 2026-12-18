@@ -1,0 +1,23 @@
+{
+  "name": "inventory-explorer",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node tests/reach.test.mjs",
+    "data": "python scripts/step1_clean.py && python scripts/step3_derive.py && python scripts/step4_audience.py && python scripts/step5_geo.py && node -e \"require('fs').copyFileSync('data/properties_final.json','src/data/properties.json')\""
+  },
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "@vitejs/plugin-react": "^6.3.1",
+    "tailwindcss": "^4.3.5",
+    "vite": "^8.4.4"
+  }
+}

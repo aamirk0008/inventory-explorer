@@ -1,0 +1,3682 @@
+[
+ {
+  "property_id": "P01",
+  "name": "JioHotstar",
+  "environments": "OTT; CTV",
+  "mau_used": 350000000,
+  "mau_basis": "max of merged rows",
+  "cpm_original": 161,
+  "cpm_used": 161,
+  "cpm_flag": "ok",
+  "india_status": "India",
+  "india_confidence": "High",
+  "india_evidence": "Indian streaming brand",
+  "source_rows": "1; 12",
+  "notes": "merged JioHotstar (OTT, 350,000,000) + JioHotstar (CTV, 35,000,000)",
+  "platform": {
+   "value": [
+    "Android",
+    "iOS",
+    "Web",
+    "CTV/Smart TV"
+   ],
+   "status": "Known",
+   "method": "JioStar launch release (mobile + Connected TV) and JioHotstar FAQ (website login)",
+   "confidence": "High"
+  },
+  "media_type": {
+   "value": [
+    "Video"
+   ],
+   "status": "Estimated",
+   "method": "Rule: OTT and CTV inventory is video; web inventory is display",
+   "confidence": "Medium"
+  },
+  "environment": {
+   "value": [
+    "App",
+    "OTT",
+    "CTV"
+   ],
+   "status": "Known",
+   "method": "Mapped from the input type (OTT = App + OTT)",
+   "confidence": "High"
+  },
+  "geography": {
+   "value": [
+    "National"
+   ],
+   "status": "Estimated",
+   "method": "Input MAU is India-wide; no state skew evidence found",
+   "confidence": "Medium"
+  },
+  "category": {
+   "value": [
+    "Entertainment",
+    "Sports"
+   ],
+   "status": "Estimated",
+   "method": "Brand: general entertainment plus live cricket",
+   "confidence": "High"
+  },
+  "languages": {
+   "value": [
+    "Hindi",
+    "English",
+    "Tamil",
+    "Telugu",
+    "Kannada",
+    "Malayalam",
+    "Bengali",
+    "Marathi",
+    "Gujarati",
+    "Punjabi"
+   ],
+   "status": "Known",
+   "method": "JioHotstar FAQ language list; Punjabi from IPL 2026 coverage plan; Odia not listed",
+   "confidence": "High"
+  },
+  "floor_cpm": {
+   "value": 120,
+   "status": "Estimated",
+   "method": "75% of CPM used, rounded to ₹5; never above the given CPM",
+   "confidence": "Medium"
+  },
+  "gender": {
+   "value": {
+    "pct": {
+     "male": 56.9,
+     "female": 35.1,
+     "unknown": 8.0
+    },
+    "counts": {
+     "male": 199150000,
+     "female": 122850000,
+     "unknown": 28000000
+    }
+   },
+   "status": "Estimated",
+   "method": "Archetype (Ent_OTT, Sports, Ent_CTV) with brand prior, shrunk toward India internet baseline (weight 0.37); unknown share 8% for shared or logged-out use",
+   "confidence": "Medium"
+  },
+  "age": {
+   "value": {
+    "pct": {
+     "18-24": 20.3,
+     "25-34": 32.0,
+     "35-44": 24.1,
+     "45-54": 14.0,
+     "55+": 9.6
+    },
+    "counts": {
+     "18-24": 71050000,
+     "25-34": 112000000,
+     "35-44": 84350000,
+     "45-54": 49000000,
+     "55+": 33600000
+    }
+   },
+   "status": "Estimated",
+   "method": "Archetype (Ent_OTT, Sports, Ent_CTV) with brand prior, shrunk toward India internet baseline (weight 0.37); describes users 18+",
+   "confidence": "Medium"
+  },
+  "income": {
+   "value": {
+    "pct": {
+     "Premium": 10.1,
+     "Upper-Middle": 19.4,
+     "Middle": 32.5,
+     "Lower-Middle": 23.9,
+     "Value": 14.1
+    },
+    "counts": {
+     "Premium": 35350000,
+     "Upper-Middle": 67900000,
+     "Middle": 113750000,
+     "Lower-Middle": 83650000,
+     "Value": 49350000
+    }
+   },
+   "status": "Estimated",
+   "method": "Environment benchmark (OTT_paid), CPM-tier shift +0.04, language adjustment, shrunk toward baseline",
+   "confidence": "Low"
+  },
+  "affinities": {
+   "value": [
+    "Cricket fans",
+    "Movie buffs"
+   ],
+   "status": "Estimated",
+   "method": "Rules from category and audience mix (e.g. Young parents: 35-44 >= 24% and female >= 40%)",
+   "confidence": "Low"
+  }
+ },
+ {
+  "property_id": "P02",
+  "name": "DramaBox",
+  "environments": "OTT",
+  "mau_used": 7350000,
+  "mau_basis": "as given",
+  "cpm_original": 155,
+  "cpm_used": 155,
+  "cpm_flag": "ok",
+  "india_status": "Global",
+  "india_confidence": "Low",
+  "india_evidence": "Short-drama app; publisher and India focus not verified",
+  "source_rows": "2",
+  "notes": "",
+  "platform": {
+   "value": [
+    "Android",
+    "iOS"
+   ],
+   "status": "Estimated",
+   "method": "Mobile-only short-drama app",
+   "confidence": "Medium"
+  },
+  "media_type": {
+   "value": [
+    "Video"
+   ],
+   "status": "Estimated",
+   "method": "Rule: OTT and CTV inventory is video; web inventory is display",
+   "confidence": "Medium"
+  },
+  "environment": {
+   "value": [
+    "App",
+    "OTT"
+   ],
+   "status": "Known",
+   "method": "Mapped from the input type (OTT = App + OTT)",
+   "confidence": "High"
+  },
+  "geography": {
+   "value": [
+    "National"
+   ],
+   "status": "Estimated",
+   "method": "Input MAU is India-wide; no state skew evidence found",
+   "confidence": "Medium"
+  },
+  "category": {
+   "value": [
+    "Entertainment"
+   ],
+   "status": "Estimated",
+   "method": "Short dramas",
+   "confidence": "High"
+  },
+  "languages": {
+   "value": [
+    "Hindi",
+    "English"
+   ],
+   "status": "Estimated",
+   "method": "Assumed Hindi and English for India",
+   "confidence": "Low"
+  },
+  "floor_cpm": {
+   "value": 115,
+   "status": "Estimated",
+   "method": "75% of CPM used, rounded to ₹5; never above the given CPM",
+   "confidence": "Medium"
+  },
+  "gender": {
+   "value": {
+    "pct": {
+     "male": 35.0,
+     "female": 61.0,
+     "unknown": 4.0
+    },
+    "counts": {
+     "male": 2572500,
+     "female": 4483500,
+     "unknown": 294000
+    }
+   },
+   "status": "Estimated",
+   "method": "Archetype (Drama) with brand prior, shrunk toward India internet baseline (weight 0.08); unknown share 4% for shared or logged-out use",
+   "confidence": "Medium"
+  },
+  "age": {
+   "value": {
+    "pct": {
+     "18-24": 22.0,
+     "25-34": 33.8,
+     "35-44": 23.9,
+     "45-54": 13.1,
+     "55+": 7.2
+    },
+    "counts": {
+     "18-24": 1617000,
+     "25-34": 2484300,
+     "35-44": 1756650,
+     "45-54": 962850,
+     "55+": 529200
+    }
+   },
+   "status": "Estimated",
+   "method": "Archetype (Drama) with brand prior, shrunk toward India internet baseline (weight 0.08); describes users 18+",
+   "confidence": "Medium"
+  },
+  "income": {
+   "value": {
+    "pct": {
+     "Premium": 6.9,
+     "Upper-Middle": 15.9,
+     "Middle": 31.8,
+     "Lower-Middle": 27.1,
+     "Value": 18.3
+    },
+    "counts": {
+     "Premium": 507150,
+     "Upper-Middle": 1168650,
+     "Middle": 2337300,
+     "Lower-Middle": 1991850,
+     "Value": 1345050
+    }
+   },
+   "status": "Estimated",
+   "method": "Environment benchmark (OTT_free), CPM-tier shift +0.00, language adjustment, shrunk toward baseline",
+   "confidence": "Low"
+  },
+  "affinities": {
+   "value": [
+    "Movie buffs",
+    "Young professionals"
+   ],
+   "status": "Estimated",
+   "method": "Rules from category and audience mix (e.g. Young parents: 35-44 >= 24% and female >= 40%)",
+   "confidence": "Low"
+  }
+ },
+ {
+  "property_id": "P03",
+  "name": "Aaj Tak",
+  "environments": "OTT; Web/mWeb",
+  "mau_used": 70000000,
+  "mau_basis": "max of merged rows",
+  "cpm_original": 77,
+  "cpm_used": 77,
+  "cpm_flag": "ok",
+  "india_status": "India",
+  "india_confidence": "High",
+  "india_evidence": "Indian news brand (TV Today Network)",
+  "source_rows": "3; 30",
+  "notes": "merged Hindi News:Aaj Tak Live TV App (OTT, 15,000,000) + aajtak.in (Web, 70,000,000)",
+  "platform": {
+   "value": [
+    "Android",
+    "iOS",
+    "Web"
+   ],
+   "status": "Estimated",
+   "method": "News app on both stores plus aajtak.in",
+   "confidence": "High"
+  },
+  "media_type": {
+   "value": [
+    "Video",
+    "Display"
+   ],
+   "status": "Estimated",
+   "method": "Rule: OTT and CTV inventory is video; web inventory is display",
+   "confidence": "Medium"
+  },
+  "environment": {
+   "value": [
+    "App",
+    "OTT",
+    "Web/mWeb"
+   ],
+   "status": "Known",
+   "method": "Mapped from the input type (OTT = App + OTT)",
+   "confidence": "High"
+  },
+  "geography": {
+   "value": [
+    "National"
+   ],
+   "status": "Estimated",
+   "method": "Input MAU is India-wide; no state skew evidence found",
+   "confidence": "Medium"
+  },
+  "category": {
+   "value": [
+    "News"
+   ],
+   "status": "Estimated",
+   "method": "Publisher brand: Hindi news channel",
+   "confidence": "High"
+  },
+  "languages": {
+   "value": [
+    "Hindi"
+   ],
+   "status": "Known",
+   "method": "App Store listing 'Hindi News by Aaj Tak'; aajtak.in is the Hindi site",
+   "confidence": "High"
+  },
+  "floor_cpm": {
+   "value": 60,
+   "status": "Estimated",
+   "method": "75% of CPM used, rounded to ₹5; never above the given CPM",
+   "confidence": "Medium"
+  },
+  "gender": {
+   "value": {
+    "pct": {
+     "male": 64.5,
+     "female": 29.5,
+     "unknown": 6.0
+    },
+    "counts": {
+     "male": 45150000,
+     "female": 20650000,
+     "unknown": 4200000
+    }
+   },
+   "status": "Estimated",
+   "method": "Archetype (News) with brand prior, shrunk toward India internet baseline (weight 0.28); unknown share 6% for shared or logged-out use",
+   "confidence": "Medium"
+  },
+  "age": {
+   "value": {
+    "pct": {
+     "18-24": 17.0,
+     "25-34": 28.8,
+     "35-44": 24.4,
+     "45-54": 16.2,
+     "55+": 13.6
+    },
+    "counts": {
+     "18-24": 11900000,
+     "25-34": 20160000,
+     "35-44": 17080000,
+     "45-54": 11340000,
+     "55+": 9520000
+    }
+   },
+   "status": "Estimated",
+   "method": "Archetype (News) with brand prior, shrunk toward India internet baseline (weight 0.28); describes users 18+",
+   "confidence": "Medium"
+  },
+  "income": {
+   "value": {
+    "pct": {
+     "Premium": 4.3,
+     "Upper-Middle": 12.1,
+     "Middle": 29.2,
+     "Lower-Middle": 30.9,
+     "Value": 23.5
+    },
+    "counts": {
+     "Premium": 3010000,
+     "Upper-Middle": 8470000,
+     "Middle": 20440000,
+     "Lower-Middle": 21630000,
+     "Value": 16450000
+    }
+   },
+   "status": "Estimated",
+   "method": "Environment benchmark (Web_news), CPM-tier shift -0.40, language adjustment, shrunk toward baseline",
+   "confidence": "Low"
+  },
+  "affinities": {
+   "value": [
+    "News followers"
+   ],
+   "status": "Estimated",
+   "method": "Rules from category and audience mix (e.g. Young parents: 35-44 >= 24% and female >= 40%)",
+   "confidence": "Low"
+  }
+ },
+ {
+  "property_id": "P04",
+  "name": "ZEE5",
+  "environments": "OTT; CTV",
+  "mau_used": 79000000,
+  "mau_basis": "max of merged rows",
+  "cpm_original": 185,
+  "cpm_used": 185,
+  "cpm_flag": "ok",
+  "india_status": "India",
+  "india_confidence": "High",
+  "india_evidence": "Indian streaming brand",
+  "source_rows": "4; 19",
+  "notes": "merged ZEE5: Movies, TV Shows, Series (OTT, 79,000,000) + ZEE5: Movies, TV Shows, Series (CTV, 7,500,000)",
+  "platform": {
+   "value": [
+    "Android",
+    "iOS",
+    "Web",
+    "CTV/Smart TV"
+   ],
+   "status": "Estimated",
+   "method": "Multi-platform OTT convention (apps, web, smart TV)",
+   "confidence": "Medium"
+  },
+  "media_type": {
+   "value": [
+    "Video"
+   ],
+   "status": "Estimated",
+   "method": "Rule: OTT and CTV inventory is video; web inventory is display",
+   "confidence": "Medium"
+  },
+  "environment": {
+   "value": [
+    "App",
+    "OTT",
+    "CTV"
+   ],
+   "status": "Known",
+   "method": "Mapped from the input type (OTT = App + OTT)",
+   "confidence": "High"
+  },
+  "geography": {
+   "value": [
+    "National"
+   ],
+   "status": "Estimated",
+   "method": "Input MAU is India-wide; no state skew evidence found",
+   "confidence": "Medium"
+  },
+  "category": {
+   "value": [
+    "Entertainment",
+    "Regional"
+   ],
+   "status": "Estimated",
+   "method": "Brand: general entertainment with strong regional catalogue",
+   "confidence": "Medium"
+  },
+  "languages": {
+   "value": [
+    "Hindi",
+    "English",
+    "Tamil",
+    "Telugu",
+    "Kannada",
+    "Malayalam",
+    "Bengali",
+    "Marathi",
+    "Gujarati",
+    "Punjabi",
+    "Odia"
+   ],
+   "status": "Estimated",
+   "method": "ZEE5 is marketed in 12 languages; mapped to the fixed 11-language list (Bhojpuri not in list)",
+   "confidence": "Medium"
+  },
+  "floor_cpm": {
+   "value": 140,
+   "status": "Estimated",
+   "method": "75% of CPM used, rounded to ₹5; never above the given CPM",
+   "confidence": "Medium"
+  },
+  "gender": {
+   "value": {
+    "pct": {
+     "male": 52.0,
+     "female": 40.0,
+     "unknown": 8.0
+    },
+    "counts": {
+     "male": 41080000,
+     "female": 31600000,
+     "unknown": 6320000
+    }
+   },
+   "status": "Estimated",
+   "method": "Archetype (Ent_OTT, Ent_CTV) with brand prior, shrunk toward India internet baseline (weight 0.29); unknown share 8% for shared or logged-out use",
+   "confidence": "Low"
+  },
+  "age": {
+   "value": {
+    "pct": {
+     "18-24": 19.9,
+     "25-34": 31.7,
+     "35-44": 24.4,
+     "45-54": 14.4,
+     "55+": 9.6
+    },
+    "counts": {
+     "18-24": 15721000,
+     "25-34": 25043000,
+     "35-44": 19276000,
+     "45-54": 11376000,
+     "55+": 7584000
+    }
+   },
+   "status": "Estimated",
+   "method": "Archetype (Ent_OTT, Ent_CTV) with brand prior, shrunk toward India internet baseline (weight 0.29); describes users 18+",
+   "confidence": "Low"
+  },
+  "income": {
+   "value": {
+    "pct": {
+     "Premium": 11.9,
+     "Upper-Middle": 21.5,
+     "Middle": 32.9,
+     "Lower-Middle": 21.8,
+     "Value": 11.9
+    },
+    "counts": {
+     "Premium": 9401000,
+     "Upper-Middle": 16985000,
+     "Middle": 25991000,
+     "Lower-Middle": 17222000,
+     "Value": 9401000
+    }
+   },
+   "status": "Estimated",
+   "method": "Environment benchmark (OTT_paid), CPM-tier shift +0.19, language adjustment, shrunk toward baseline",
+   "confidence": "Low"
+  },
+  "affinities": {
+   "value": [
+    "Movie buffs",
+    "Regional culture fans",
+    "Young parents"
+   ],
+   "status": "Estimated",
+   "method": "Rules from category and audience mix (e.g. Young parents: 35-44 >= 24% and female >= 40%)",
+   "confidence": "Low"
+  }
+ },
+ {
+  "property_id": "P05",
+  "name": "Viki",
+  "environments": "OTT",
+  "mau_used": 800000,
+  "mau_basis": "as given",
+  "cpm_original": 180,
+  "cpm_used": 180,
+  "cpm_flag": "ok",
+  "india_status": "Global",
+  "india_confidence": "High",
+  "india_evidence": "Rakuten Viki, Singapore; Asian-drama focus, global audience",
+  "source_rows": "5",
+  "notes": "",
+  "platform": {
+   "value": [
+    "Android",
+    "iOS",
+    "Web",
+    "CTV/Smart TV"
+   ],
+   "status": "Estimated",
+   "method": "Multi-platform OTT convention",
+   "confidence": "Medium"
+  },
+  "media_type": {
+   "value": [
+    "Video"
+   ],
+   "status": "Estimated",
+   "method": "Rule: OTT and CTV inventory is video; web inventory is display",
+   "confidence": "Medium"
+  },
+  "environment": {
+   "value": [
+    "App",
+    "OTT"
+   ],
+   "status": "Known",
+   "method": "Mapped from the input type (OTT = App + OTT)",
+   "confidence": "High"
+  },
+  "geography": {
+   "value": [
+    "National"
+   ],
+   "status": "Estimated",
+   "method": "Input MAU is India-wide; no state skew evidence found",
+   "confidence": "Medium"
+  },
+  "category": {
+   "value": [
+    "Entertainment"
+   ],
+   "status": "Estimated",
+   "method": "Asian dramas",
+   "confidence": "High"
+  },
+  "languages": {
+   "value": [
+    "English"
+   ],
+   "status": "Estimated",
+   "method": "English interface and subtitles",
+   "confidence": "Low"
+  },
+  "floor_cpm": {
+   "value": 135,
+   "status": "Estimated",
+   "method": "75% of CPM used, rounded to ₹5; never above the given CPM",
+   "confidence": "Medium"
+  },
+  "gender": {
+   "value": {
+    "pct": {
+     "male": 38.6,
+     "female": 57.4,
+     "unknown": 4.0
+    },
+    "counts": {
+     "male": 308800,
+     "female": 459200,
+     "unknown": 32000
+    }
+   },
+   "status": "Estimated",
+   "method": "Archetype (Drama) with brand prior, shrunk toward India internet baseline (weight 0.01); unknown share 4% for shared or logged-out use",
+   "confidence": "Medium"
+  },
+  "age": {
+   "value": {
+    "pct": {
+     "18-24": 22.0,
+     "25-34": 34.0,
+     "35-44": 24.0,
+     "45-54": 13.0,
+     "55+": 7.0
+    },
+    "counts": {
+     "18-24": 176000,
+     "25-34": 272000,
+     "35-44": 192000,
+     "45-54": 104000,
+     "55+": 56000
+    }
+   },
+   "status": "Estimated",
+   "method": "Archetype (Drama) with brand prior, shrunk toward India internet baseline (weight 0.01); describes users 18+",
+   "confidence": "Medium"
+  },
+  "income": {
+   "value": {
+    "pct": {
+     "Premium": 16.7,
+     "Upper-Middle": 26.7,
+     "Middle": 32.9,
+     "Lower-Middle": 17.2,
+     "Value": 6.5
+    },
+    "counts": {
+     "Premium": 133600,
+     "Upper-Middle": 213600,
+     "Middle": 263200,
+     "Lower-Middle": 137600,
+     "Value": 52000
+    }
+   },
+   "status": "Estimated",
+   "method": "Environment benchmark (OTT_paid), CPM-tier shift +0.16, language adjustment, shrunk toward baseline",
+   "confidence": "Low"
+  },
+  "affinities": {
+   "value": [
+    "Movie buffs",
+    "Young professionals",
+    "Young parents"
+   ],
+   "status": "Estimated",
+   "method": "Rules from category and audience mix (e.g. Young parents: 35-44 >= 24% and female >= 40%)",
+   "confidence": "Low"
+  }
+ },
+ {
+  "property_id": "P06",
+  "name": "JioTV+",
+  "environments": "OTT; CTV",
+  "mau_used": 18000000,
+  "mau_basis": "max of merged rows",
+  "cpm_original": 160,
+  "cpm_used": 160,
+  "cpm_flag": "ok",
+  "india_status": "India",
+  "india_confidence": "High",
+  "india_evidence": "Jio Platforms; Indian app",
+  "source_rows": "6; 13",
+  "notes": "merged JioTV+: LiveTV & OTTs (OTT, 18,000,000) + Jiotv+ (CTV, 18,000,000)",
+  "platform": {
+   "value": [
+    "Android",
+    "iOS",
+    "CTV/Smart TV"
+   ],
+   "status": "Estimated",
+   "method": "Telecom OTT aggregator: mobile apps plus TV/STB",
+   "confidence": "Medium"
+  },
+  "media_type": {
+   "value": [
+    "Video"
+   ],
+   "status": "Estimated",
+   "method": "Rule: OTT and CTV inventory is video; web inventory is display",
+   "confidence": "Medium"
+  },
+  "environment": {
+   "value": [
+    "App",
+    "OTT",
+    "CTV"
+   ],
+   "status": "Known",
+   "method": "Mapped from the input type (OTT = App + OTT)",
+   "confidence": "High"
+  },
+  "geography": {
+   "value": [
+    "National"
+   ],
+   "status": "Estimated",
+   "method": "Input MAU is India-wide; no state skew evidence found",
+   "confidence": "Medium"
+  },
+  "category": {
+   "value": [
+    "Entertainment",
+    "News",
+    "Sports"
+   ],
+   "status": "Estimated",
+   "method": "Aggregates live TV across genres and OTT apps",
+   "confidence": "Medium"
+  },
+  "languages": {
+   "value": [
+    "Hindi",
+    "English",
+    "Tamil",
+    "Telugu",
+    "Kannada",
+    "Malayalam",
+    "Bengali",
+    "Marathi",
+    "Gujarati",
+    "Punjabi",
+    "Odia"
+   ],
+   "status": "Known",
+   "method": "App Store listing: 16+ languages; mapped to the fixed list",
+   "confidence": "High"
+  },
+  "floor_cpm": {
+   "value": 120,
+   "status": "Estimated",
+   "method": "75% of CPM used, rounded to ₹5; never above the given CPM",
+   "confidence": "Medium"
+  },
+  "gender": {
+   "value": {
+    "pct": {
+     "male": 57.8,
+     "female": 34.2,
+     "unknown": 8.0
+    },
+    "counts": {
+     "male": 10404000,
+     "female": 6156000,
+     "unknown": 1440000
+    }
+   },
+   "status": "Estimated",
+   "method": "Archetype (Ent_OTT, News, Sports, Ent_CTV) with brand prior, shrunk toward India internet baseline (weight 0.15); unknown share 8% for shared or logged-out use",
+   "confidence": "Medium"
+  },
+  "age": {
+   "value": {
+    "pct": {
+     "18-24": 18.8,
+     "25-34": 31.4,
+     "35-44": 24.5,
+     "45-54": 14.7,
+     "55+": 10.6
+    },
+    "counts": {
+     "18-24": 3384000,
+     "25-34": 5652000,
+     "35-44": 4410000,
+     "45-54": 2646000,
+     "55+": 1908000
+    }
+   },
+   "status": "Estimated",
+   "method": "Archetype (Ent_OTT, News, Sports, Ent_CTV) with brand prior, shrunk toward India internet baseline (weight 0.15); describes users 18+",
+   "confidence": "Medium"
+  },
+  "income": {
+   "value": {
+    "pct": {
+     "Premium": 7.1,
+     "Upper-Middle": 16.1,
+     "Middle": 31.9,
+     "Lower-Middle": 26.8,
+     "Value": 18.1
+    },
+    "counts": {
+     "Premium": 1278000,
+     "Upper-Middle": 2898000,
+     "Middle": 5742000,
+     "Lower-Middle": 4824000,
+     "Value": 3258000
+    }
+   },
+   "status": "Estimated",
+   "method": "Environment benchmark (OTT_free), CPM-tier shift +0.03, language adjustment, shrunk toward baseline",
+   "confidence": "Low"
+  },
+  "affinities": {
+   "value": [
+    "Cricket fans",
+    "Movie buffs",
+    "News followers"
+   ],
+   "status": "Estimated",
+   "method": "Rules from category and audience mix (e.g. Young parents: 35-44 >= 24% and female >= 40%)",
+   "confidence": "Low"
+  }
+ },
+ {
+  "property_id": "P07",
+  "name": "Sun NXT",
+  "environments": "OTT",
+  "mau_used": 12500000,
+  "mau_basis": "as given",
+  "cpm_original": 245,
+  "cpm_used": 245,
+  "cpm_flag": "ok",
+  "india_status": "India",
+  "india_confidence": "High",
+  "india_evidence": "Sun Network, Indian OTT",
+  "source_rows": "7",
+  "notes": "",
+  "platform": {
+   "value": [
+    "Android",
+    "iOS",
+    "Web",
+    "CTV/Smart TV"
+   ],
+   "status": "Estimated",
+   "method": "Multi-platform OTT convention",
+   "confidence": "Medium"
+  },
+  "media_type": {
+   "value": [
+    "Video"
+   ],
+   "status": "Estimated",
+   "method": "Rule: OTT and CTV inventory is video; web inventory is display",
+   "confidence": "Medium"
+  },
+  "environment": {
+   "value": [
+    "App",
+    "OTT"
+   ],
+   "status": "Known",
+   "method": "Mapped from the input type (OTT = App + OTT)",
+   "confidence": "High"
+  },
+  "geography": {
+   "value": [
+    "Tamil Nadu",
+    "Kerala",
+    "Andhra Pradesh",
+    "Telangana",
+    "Karnataka",
+    "Maharashtra"
+   ],
+   "status": "Estimated",
+   "method": "States where the catalogue's languages are official",
+   "confidence": "Medium"
+  },
+  "category": {
+   "value": [
+    "Entertainment",
+    "Regional"
+   ],
+   "status": "Estimated",
+   "method": "South Indian regional entertainment",
+   "confidence": "High"
+  },
+  "languages": {
+   "value": [
+    "Tamil",
+    "Malayalam",
+    "Telugu",
+    "Kannada",
+    "Marathi"
+   ],
+   "status": "Known",
+   "method": "Languages listed in Airtel Xstream partner description (Sept 2025)",
+   "confidence": "Medium"
+  },
+  "floor_cpm": {
+   "value": 185,
+   "status": "Estimated",
+   "method": "75% of CPM used, rounded to ₹5; never above the given CPM",
+   "confidence": "Medium"
+  },
+  "gender": {
+   "value": {
+    "pct": {
+     "male": 52.2,
+     "female": 43.8,
+     "unknown": 4.0
+    },
+    "counts": {
+     "male": 6525000,
+     "female": 5475000,
+     "unknown": 500000
+    }
+   },
+   "status": "Estimated",
+   "method": "Archetype (Ent_OTT) with brand prior, shrunk toward India internet baseline (weight 0.12); unknown share 4% for shared or logged-out use",
+   "confidence": "Low"
+  },
+  "age": {
+   "value": {
+    "pct": {
+     "18-24": 23.8,
+     "25-34": 35.4,
+     "35-44": 22.1,
+     "45-54": 11.3,
+     "55+": 7.4
+    },
+    "counts": {
+     "18-24": 2975000,
+     "25-34": 4425000,
+     "35-44": 2762500,
+     "45-54": 1412500,
+     "55+": 925000
+    }
+   },
+   "status": "Estimated",
+   "method": "Archetype (Ent_OTT) with brand prior, shrunk toward India internet baseline (weight 0.12); describes users 18+",
+   "confidence": "Low"
+  },
+  "income": {
+   "value": {
+    "pct": {
+     "Premium": 14.4,
+     "Upper-Middle": 25.2,
+     "Middle": 34.9,
+     "Lower-Middle": 18.3,
+     "Value": 7.2
+    },
+    "counts": {
+     "Premium": 1800000,
+     "Upper-Middle": 3150000,
+     "Middle": 4362500,
+     "Lower-Middle": 2287500,
+     "Value": 900000
+    }
+   },
+   "status": "Estimated",
+   "method": "Environment benchmark (OTT_paid), CPM-tier shift +0.40, language adjustment, shrunk toward baseline",
+   "confidence": "Low"
+  },
+  "affinities": {
+   "value": [
+    "Movie buffs",
+    "Regional culture fans",
+    "Young professionals"
+   ],
+   "status": "Estimated",
+   "method": "Rules from category and audience mix (e.g. Young parents: 35-44 >= 24% and female >= 40%)",
+   "confidence": "Low"
+  }
+ },
+ {
+  "property_id": "P08",
+  "name": "Plex",
+  "environments": "OTT",
+  "mau_used": 200000,
+  "mau_basis": "as given",
+  "cpm_original": 265,
+  "cpm_used": 248,
+  "cpm_flag": "outlier",
+  "india_status": "Global",
+  "india_confidence": "High",
+  "india_evidence": "US-based global service; India MAU of 0.2M suggests marginal use",
+  "source_rows": "8",
+  "notes": "CPM outlier vs OTT median 155; capped at 248",
+  "platform": {
+   "value": [
+    "Android",
+    "iOS",
+    "Web",
+    "CTV/Smart TV"
+   ],
+   "status": "Estimated",
+   "method": "Multi-platform OTT convention",
+   "confidence": "Medium"
+  },
+  "media_type": {
+   "value": [
+    "Video"
+   ],
+   "status": "Estimated",
+   "method": "Rule: OTT and CTV inventory is video; web inventory is display",
+   "confidence": "Medium"
+  },
+  "environment": {
+   "value": [
+    "App",
+    "OTT"
+   ],
+   "status": "Known",
+   "method": "Mapped from the input type (OTT = App + OTT)",
+   "confidence": "High"
+  },
+  "geography": {
+   "value": [
+    "National"
+   ],
+   "status": "Estimated",
+   "method": "Input MAU is India-wide; no state skew evidence found",
+   "confidence": "Medium"
+  },
+  "category": {
+   "value": [
+    "Entertainment"
+   ],
+   "status": "Estimated",
+   "method": "Free movies and TV",
+   "confidence": "High"
+  },
+  "languages": {
+   "value": [
+    "English"
+   ],
+   "status": "Estimated",
+   "method": "Mostly English catalogue",
+   "confidence": "Medium"
+  },
+  "floor_cpm": {
+   "value": 185,
+   "status": "Estimated",
+   "method": "75% of CPM used, rounded to ₹5; never above the given CPM",
+   "confidence": "Medium"
+  },
+  "gender": {
+   "value": {
+    "pct": {
+     "male": 59.5,
+     "female": 36.5,
+     "unknown": 4.0
+    },
+    "counts": {
+     "male": 119000,
+     "female": 73000,
+     "unknown": 8000
+    }
+   },
+   "status": "Estimated",
+   "method": "Archetype (Ent_OTT) with brand prior, shrunk toward India internet baseline (weight 0.00); unknown share 4% for shared or logged-out use",
+   "confidence": "Low"
+  },
+  "age": {
+   "value": {
+    "pct": {
+     "18-24": 24.0,
+     "25-34": 36.0,
+     "35-44": 22.0,
+     "45-54": 11.0,
+     "55+": 7.0
+    },
+    "counts": {
+     "18-24": 48000,
+     "25-34": 72000,
+     "35-44": 44000,
+     "45-54": 22000,
+     "55+": 14000
+    }
+   },
+   "status": "Estimated",
+   "method": "Archetype (Ent_OTT) with brand prior, shrunk toward India internet baseline (weight 0.00); describes users 18+",
+   "confidence": "Low"
+  },
+  "income": {
+   "value": {
+    "pct": {
+     "Premium": 12.9,
+     "Upper-Middle": 24.3,
+     "Middle": 34.6,
+     "Lower-Middle": 19.5,
+     "Value": 8.7
+    },
+    "counts": {
+     "Premium": 25800,
+     "Upper-Middle": 48600,
+     "Middle": 69200,
+     "Lower-Middle": 39000,
+     "Value": 17400
+    }
+   },
+   "status": "Estimated",
+   "method": "Environment benchmark (OTT_free), CPM-tier shift +0.40, language adjustment, shrunk toward baseline",
+   "confidence": "Low"
+  },
+  "affinities": {
+   "value": [
+    "Movie buffs",
+    "Young professionals",
+    "Students"
+   ],
+   "status": "Estimated",
+   "method": "Rules from category and audience mix (e.g. Young parents: 35-44 >= 24% and female >= 40%)",
+   "confidence": "Low"
+  }
+ },
+ {
+  "property_id": "P09",
+  "name": "Soda Reels",
+  "environments": "OTT",
+  "mau_used": 150000,
+  "mau_basis": "as given",
+  "cpm_original": 110,
+  "cpm_used": 110,
+  "cpm_flag": "ok",
+  "india_status": "Unverified",
+  "india_confidence": "Low",
+  "india_evidence": "No public India evidence found",
+  "source_rows": "9",
+  "notes": "",
+  "platform": {
+   "value": [
+    "Android",
+    "iOS"
+   ],
+   "status": "Estimated",
+   "method": "Mobile-only short-drama app",
+   "confidence": "Low"
+  },
+  "media_type": {
+   "value": [
+    "Video"
+   ],
+   "status": "Estimated",
+   "method": "Rule: OTT and CTV inventory is video; web inventory is display",
+   "confidence": "Medium"
+  },
+  "environment": {
+   "value": [
+    "App",
+    "OTT"
+   ],
+   "status": "Known",
+   "method": "Mapped from the input type (OTT = App + OTT)",
+   "confidence": "High"
+  },
+  "geography": {
+   "value": [
+    "National"
+   ],
+   "status": "Estimated",
+   "method": "Input MAU is India-wide; no state skew evidence found",
+   "confidence": "Medium"
+  },
+  "category": {
+   "value": [
+    "Entertainment"
+   ],
+   "status": "Estimated",
+   "method": "Short dramas",
+   "confidence": "Medium"
+  },
+  "languages": {
+   "value": [
+    "Hindi",
+    "English"
+   ],
+   "status": "Estimated",
+   "method": "Assumed Hindi and English for India",
+   "confidence": "Low"
+  },
+  "floor_cpm": {
+   "value": 80,
+   "status": "Estimated",
+   "method": "75% of CPM used, rounded to ₹5; never above the given CPM",
+   "confidence": "Medium"
+  },
+  "gender": {
+   "value": {
+    "pct": {
+     "male": 35.6,
+     "female": 60.4,
+     "unknown": 4.0
+    },
+    "counts": {
+     "male": 53400,
+     "female": 90600,
+     "unknown": 6000
+    }
+   },
+   "status": "Estimated",
+   "method": "Archetype (Drama) with brand prior, shrunk toward India internet baseline (weight 0.00); unknown share 4% for shared or logged-out use",
+   "confidence": "Medium"
+  },
+  "age": {
+   "value": {
+    "pct": {
+     "18-24": 22.0,
+     "25-34": 34.0,
+     "35-44": 24.0,
+     "45-54": 13.0,
+     "55+": 7.0
+    },
+    "counts": {
+     "18-24": 33000,
+     "25-34": 51000,
+     "35-44": 36000,
+     "45-54": 19500,
+     "55+": 10500
+    }
+   },
+   "status": "Estimated",
+   "method": "Archetype (Drama) with brand prior, shrunk toward India internet baseline (weight 0.00); describes users 18+",
+   "confidence": "Medium"
+  },
+  "income": {
+   "value": {
+    "pct": {
+     "Premium": 4.5,
+     "Upper-Middle": 12.1,
+     "Middle": 29.8,
+     "Lower-Middle": 30.6,
+     "Value": 23.0
+    },
+    "counts": {
+     "Premium": 6750,
+     "Upper-Middle": 18150,
+     "Middle": 44700,
+     "Lower-Middle": 45900,
+     "Value": 34500
+    }
+   },
+   "status": "Estimated",
+   "method": "Environment benchmark (OTT_free), CPM-tier shift -0.29, language adjustment, shrunk toward baseline",
+   "confidence": "Low"
+  },
+  "affinities": {
+   "value": [
+    "Movie buffs",
+    "Young professionals",
+    "Young parents"
+   ],
+   "status": "Estimated",
+   "method": "Rules from category and audience mix (e.g. Young parents: 35-44 >= 24% and female >= 40%)",
+   "confidence": "Low"
+  }
+ },
+ {
+  "property_id": "P10",
+  "name": "Fun Drama",
+  "environments": "OTT",
+  "mau_used": 50000,
+  "mau_basis": "as given",
+  "cpm_original": 155,
+  "cpm_used": 155,
+  "cpm_flag": "ok",
+  "india_status": "Unverified",
+  "india_confidence": "Low",
+  "india_evidence": "No public India evidence found",
+  "source_rows": "10",
+  "notes": "",
+  "platform": {
+   "value": [
+    "Android",
+    "iOS"
+   ],
+   "status": "Estimated",
+   "method": "Mobile-only short-drama app",
+   "confidence": "Low"
+  },
+  "media_type": {
+   "value": [
+    "Video"
+   ],
+   "status": "Estimated",
+   "method": "Rule: OTT and CTV inventory is video; web inventory is display",
+   "confidence": "Medium"
+  },
+  "environment": {
+   "value": [
+    "App",
+    "OTT"
+   ],
+   "status": "Known",
+   "method": "Mapped from the input type (OTT = App + OTT)",
+   "confidence": "High"
+  },
+  "geography": {
+   "value": [
+    "National"
+   ],
+   "status": "Estimated",
+   "method": "Input MAU is India-wide; no state skew evidence found",
+   "confidence": "Medium"
+  },
+  "category": {
+   "value": [
+    "Entertainment"
+   ],
+   "status": "Estimated",
+   "method": "Short dramas",
+   "confidence": "Medium"
+  },
+  "languages": {
+   "value": [
+    "English",
+    "Hindi"
+   ],
+   "status": "Estimated",
+   "method": "Assumed English and Hindi",
+   "confidence": "Low"
+  },
+  "floor_cpm": {
+   "value": 115,
+   "status": "Estimated",
+   "method": "75% of CPM used, rounded to ₹5; never above the given CPM",
+   "confidence": "Medium"
+  },
+  "gender": {
+   "value": {
+    "pct": {
+     "male": 36.5,
+     "female": 59.5,
+     "unknown": 4.0
+    },
+    "counts": {
+     "male": 18250,
+     "female": 29750,
+     "unknown": 2000
+    }
+   },
+   "status": "Estimated",
+   "method": "Archetype (Drama) with brand prior, shrunk toward India internet baseline (weight 0.00); unknown share 4% for shared or logged-out use",
+   "confidence": "Medium"
+  },
+  "age": {
+   "value": {
+    "pct": {
+     "18-24": 22.0,
+     "25-34": 34.0,
+     "35-44": 24.0,
+     "45-54": 13.0,
+     "55+": 7.0
+    },
+    "counts": {
+     "18-24": 11000,
+     "25-34": 17000,
+     "35-44": 12000,
+     "45-54": 6500,
+     "55+": 3500
+    }
+   },
+   "status": "Estimated",
+   "method": "Archetype (Drama) with brand prior, shrunk toward India internet baseline (weight 0.00); describes users 18+",
+   "confidence": "Medium"
+  },
+  "income": {
+   "value": {
+    "pct": {
+     "Premium": 7.0,
+     "Upper-Middle": 16.0,
+     "Middle": 32.0,
+     "Lower-Middle": 27.0,
+     "Value": 18.0
+    },
+    "counts": {
+     "Premium": 3500,
+     "Upper-Middle": 8000,
+     "Middle": 16000,
+     "Lower-Middle": 13500,
+     "Value": 9000
+    }
+   },
+   "status": "Estimated",
+   "method": "Environment benchmark (OTT_free), CPM-tier shift +0.00, language adjustment, shrunk toward baseline",
+   "confidence": "Low"
+  },
+  "affinities": {
+   "value": [
+    "Movie buffs",
+    "Young professionals",
+    "Young parents"
+   ],
+   "status": "Estimated",
+   "method": "Rules from category and audience mix (e.g. Young parents: 35-44 >= 24% and female >= 40%)",
+   "confidence": "Low"
+  }
+ },
+ {
+  "property_id": "P11",
+  "name": "Coolita",
+  "environments": "CTV",
+  "mau_used": 2000000,
+  "mau_basis": "as given",
+  "cpm_original": 205,
+  "cpm_used": 205,
+  "cpm_flag": "ok",
+  "india_status": "India",
+  "india_confidence": "Medium",
+  "india_evidence": "FAST on Coolita OS TVs from Croma, Thomson, Panasonic, Lloyd, Itel; 2M+ devices shipped in India (indiantelevision.com, digitaltveurope.com, Oct 2023)",
+  "source_rows": "11",
+  "notes": "MAU equals devices shipped; likely overstated",
+  "platform": {
+   "value": [
+    "CTV/Smart TV"
+   ],
+   "status": "Known",
+   "method": "Smart-TV operating system (Croma, Thomson, Panasonic, Lloyd, Itel)",
+   "confidence": "High"
+  },
+  "media_type": {
+   "value": [
+    "Video"
+   ],
+   "status": "Estimated",
+   "method": "Rule: OTT and CTV inventory is video; web inventory is display",
+   "confidence": "Medium"
+  },
+  "environment": {
+   "value": [
+    "CTV"
+   ],
+   "status": "Known",
+   "method": "Mapped from the input type (OTT = App + OTT)",
+   "confidence": "High"
+  },
+  "geography": {
+   "value": [
+    "National"
+   ],
+   "status": "Estimated",
+   "method": "Input MAU is India-wide; no state skew evidence found",
+   "confidence": "Medium"
+  },
+  "category": {
+   "value": [
+    "Entertainment"
+   ],
+   "status": "Estimated",
+   "method": "FAST channel bundle; lineup not itemised",
+   "confidence": "Low"
+  },
+  "languages": {
+   "value": [
+    "Hindi",
+    "English"
+   ],
+   "status": "Estimated",
+   "method": "Q Play+ channels (The Q, Sadhguru TV, BH Live) are Hindi and English",
+   "confidence": "Low"
+  },
+  "floor_cpm": {
+   "value": 155,
+   "status": "Estimated",
+   "method": "75% of CPM used, rounded to ₹5; never above the given CPM",
+   "confidence": "Medium"
+  },
+  "gender": {
+   "value": {
+    "pct": {
+     "male": 47.8,
+     "female": 40.2,
+     "unknown": 12.0
+    },
+    "counts": {
+     "male": 956000,
+     "female": 804000,
+     "unknown": 240000
+    }
+   },
+   "status": "Estimated",
+   "method": "Archetype (Ent_CTV) with brand prior, shrunk toward India internet baseline (weight 0.03); unknown share 12% for shared or logged-out use",
+   "confidence": "Low"
+  },
+  "age": {
+   "value": {
+    "pct": {
+     "18-24": 14.2,
+     "25-34": 28.1,
+     "35-44": 27.9,
+     "45-54": 17.9,
+     "55+": 11.9
+    },
+    "counts": {
+     "18-24": 284000,
+     "25-34": 562000,
+     "35-44": 558000,
+     "45-54": 358000,
+     "55+": 238000
+    }
+   },
+   "status": "Estimated",
+   "method": "Archetype (Ent_CTV) with brand prior, shrunk toward India internet baseline (weight 0.03); describes users 18+",
+   "confidence": "Low"
+  },
+  "income": {
+   "value": {
+    "pct": {
+     "Premium": 6.4,
+     "Upper-Middle": 16.0,
+     "Middle": 32.5,
+     "Lower-Middle": 30.0,
+     "Value": 15.1
+    },
+    "counts": {
+     "Premium": 128000,
+     "Upper-Middle": 320000,
+     "Middle": 650000,
+     "Lower-Middle": 600000,
+     "Value": 302000
+    }
+   },
+   "status": "Estimated",
+   "method": "Environment benchmark (CTV_budget), CPM-tier shift -0.07, language adjustment, shrunk toward baseline",
+   "confidence": "Low"
+  },
+  "affinities": {
+   "value": [
+    "Movie buffs",
+    "Young parents"
+   ],
+   "status": "Estimated",
+   "method": "Rules from category and audience mix (e.g. Young parents: 35-44 >= 24% and female >= 40%)",
+   "confidence": "Low"
+  }
+ },
+ {
+  "property_id": "P12",
+  "name": "BrowseHere",
+  "environments": "CTV",
+  "mau_used": 3000000,
+  "mau_basis": "as given",
+  "cpm_original": 220,
+  "cpm_used": 220,
+  "cpm_flag": "ok",
+  "india_status": "Unverified",
+  "india_confidence": "Low",
+  "india_evidence": "No public information found",
+  "source_rows": "14",
+  "notes": "",
+  "platform": {
+   "value": [
+    "CTV/Smart TV",
+    "Web"
+   ],
+   "status": "Estimated",
+   "method": "Name suggests browser on TV",
+   "confidence": "Low"
+  },
+  "media_type": {
+   "value": [
+    "Video"
+   ],
+   "status": "Estimated",
+   "method": "Rule: OTT and CTV inventory is video; web inventory is display",
+   "confidence": "Medium"
+  },
+  "environment": {
+   "value": [
+    "CTV"
+   ],
+   "status": "Known",
+   "method": "Mapped from the input type (OTT = App + OTT)",
+   "confidence": "High"
+  },
+  "geography": {
+   "value": [
+    "National"
+   ],
+   "status": "Estimated",
+   "method": "Input MAU is India-wide; no state skew evidence found",
+   "confidence": "Medium"
+  },
+  "category": {
+   "value": [
+    "Utilities"
+   ],
+   "status": "Estimated",
+   "method": "Browser product",
+   "confidence": "Low"
+  },
+  "languages": {
+   "value": [
+    "English"
+   ],
+   "status": "Estimated",
+   "method": "No language information",
+   "confidence": "Low"
+  },
+  "floor_cpm": {
+   "value": 165,
+   "status": "Estimated",
+   "method": "75% of CPM used, rounded to ₹5; never above the given CPM",
+   "confidence": "Medium"
+  },
+  "gender": {
+   "value": {
+    "pct": {
+     "male": 47.9,
+     "female": 40.1,
+     "unknown": 12.0
+    },
+    "counts": {
+     "male": 1437000,
+     "female": 1203000,
+     "unknown": 360000
+    }
+   },
+   "status": "Estimated",
+   "method": "Archetype (Ent_CTV) with brand prior, shrunk toward India internet baseline (weight 0.04); unknown share 12% for shared or logged-out use",
+   "confidence": "Low"
+  },
+  "age": {
+   "value": {
+    "pct": {
+     "18-24": 14.3,
+     "25-34": 28.1,
+     "35-44": 27.8,
+     "45-54": 17.9,
+     "55+": 11.9
+    },
+    "counts": {
+     "18-24": 429000,
+     "25-34": 843000,
+     "35-44": 834000,
+     "45-54": 537000,
+     "55+": 357000
+    }
+   },
+   "status": "Estimated",
+   "method": "Archetype (Ent_CTV) with brand prior, shrunk toward India internet baseline (weight 0.04); describes users 18+",
+   "confidence": "Low"
+  },
+  "income": {
+   "value": {
+    "pct": {
+     "Premium": 8.8,
+     "Upper-Middle": 19.6,
+     "Middle": 33.3,
+     "Lower-Middle": 26.5,
+     "Value": 11.8
+    },
+    "counts": {
+     "Premium": 264000,
+     "Upper-Middle": 588000,
+     "Middle": 999000,
+     "Lower-Middle": 795000,
+     "Value": 354000
+    }
+   },
+   "status": "Estimated",
+   "method": "Environment benchmark (CTV_budget), CPM-tier shift +0.00, language adjustment, shrunk toward baseline",
+   "confidence": "Low"
+  },
+  "affinities": {
+   "value": [
+    "Young parents"
+   ],
+   "status": "Estimated",
+   "method": "Rules from category and audience mix (e.g. Young parents: 35-44 >= 24% and female >= 40%)",
+   "confidence": "Low"
+  }
+ },
+ {
+  "property_id": "P13",
+  "name": "TCL Channel",
+  "environments": "CTV",
+  "mau_used": 3500000,
+  "mau_basis": "as given",
+  "cpm_original": 220,
+  "cpm_used": 220,
+  "cpm_flag": "ok",
+  "india_status": "Global",
+  "india_confidence": "Medium",
+  "india_evidence": "TCL's global FAST service; TCL sells TVs in India but no India-specific channel evidence found",
+  "source_rows": "15",
+  "notes": "",
+  "platform": {
+   "value": [
+    "CTV/Smart TV"
+   ],
+   "status": "Known",
+   "method": "Pre-installed streaming channel on TCL TVs",
+   "confidence": "High"
+  },
+  "media_type": {
+   "value": [
+    "Video"
+   ],
+   "status": "Estimated",
+   "method": "Rule: OTT and CTV inventory is video; web inventory is display",
+   "confidence": "Medium"
+  },
+  "environment": {
+   "value": [
+    "CTV"
+   ],
+   "status": "Known",
+   "method": "Mapped from the input type (OTT = App + OTT)",
+   "confidence": "High"
+  },
+  "geography": {
+   "value": [
+    "National"
+   ],
+   "status": "Estimated",
+   "method": "Input MAU is India-wide; no state skew evidence found",
+   "confidence": "Medium"
+  },
+  "category": {
+   "value": [
+    "Entertainment"
+   ],
+   "status": "Estimated",
+   "method": "FAST bundle",
+   "confidence": "Medium"
+  },
+  "languages": {
+   "value": [
+    "English",
+    "Hindi"
+   ],
+   "status": "Estimated",
+   "method": "Assumed English and Hindi for India",
+   "confidence": "Low"
+  },
+  "floor_cpm": {
+   "value": 165,
+   "status": "Estimated",
+   "method": "75% of CPM used, rounded to ₹5; never above the given CPM",
+   "confidence": "Medium"
+  },
+  "gender": {
+   "value": {
+    "pct": {
+     "male": 47.9,
+     "female": 40.1,
+     "unknown": 12.0
+    },
+    "counts": {
+     "male": 1676500,
+     "female": 1403500,
+     "unknown": 420000
+    }
+   },
+   "status": "Estimated",
+   "method": "Archetype (Ent_CTV) with brand prior, shrunk toward India internet baseline (weight 0.04); unknown share 12% for shared or logged-out use",
+   "confidence": "Low"
+  },
+  "age": {
+   "value": {
+    "pct": {
+     "18-24": 14.4,
+     "25-34": 28.1,
+     "35-44": 27.8,
+     "45-54": 17.8,
+     "55+": 11.9
+    },
+    "counts": {
+     "18-24": 504000,
+     "25-34": 983500,
+     "35-44": 973000,
+     "45-54": 623000,
+     "55+": 416500
+    }
+   },
+   "status": "Estimated",
+   "method": "Archetype (Ent_CTV) with brand prior, shrunk toward India internet baseline (weight 0.04); describes users 18+",
+   "confidence": "Low"
+  },
+  "income": {
+   "value": {
+    "pct": {
+     "Premium": 11.8,
+     "Upper-Middle": 21.7,
+     "Middle": 33.8,
+     "Lower-Middle": 23.2,
+     "Value": 9.5
+    },
+    "counts": {
+     "Premium": 413000,
+     "Upper-Middle": 759500,
+     "Middle": 1183000,
+     "Lower-Middle": 812000,
+     "Value": 332500
+    }
+   },
+   "status": "Estimated",
+   "method": "Environment benchmark (CTV_mid), CPM-tier shift +0.00, language adjustment, shrunk toward baseline",
+   "confidence": "Low"
+  },
+  "affinities": {
+   "value": [
+    "Movie buffs",
+    "Young parents"
+   ],
+   "status": "Estimated",
+   "method": "Rules from category and audience mix (e.g. Young parents: 35-44 >= 24% and female >= 40%)",
+   "confidence": "Low"
+  }
+ },
+ {
+  "property_id": "P14",
+  "name": "Jio Setup Box",
+  "environments": "CTV",
+  "mau_used": 15000000,
+  "mau_basis": "as given",
+  "cpm_original": 165,
+  "cpm_used": 165,
+  "cpm_flag": "ok",
+  "india_status": "India",
+  "india_confidence": "High",
+  "india_evidence": "Jio Platforms hardware",
+  "source_rows": "16",
+  "notes": "May overlap JioTV+; kept separate (hardware)",
+  "platform": {
+   "value": [
+    "CTV/Smart TV"
+   ],
+   "status": "Estimated",
+   "method": "Set-top box hardware",
+   "confidence": "High"
+  },
+  "media_type": {
+   "value": [
+    "Video"
+   ],
+   "status": "Estimated",
+   "method": "Rule: OTT and CTV inventory is video; web inventory is display",
+   "confidence": "Medium"
+  },
+  "environment": {
+   "value": [
+    "CTV"
+   ],
+   "status": "Known",
+   "method": "Mapped from the input type (OTT = App + OTT)",
+   "confidence": "High"
+  },
+  "geography": {
+   "value": [
+    "National"
+   ],
+   "status": "Estimated",
+   "method": "Input MAU is India-wide; no state skew evidence found",
+   "confidence": "Medium"
+  },
+  "category": {
+   "value": [
+    "Entertainment",
+    "News",
+    "Sports"
+   ],
+   "status": "Estimated",
+   "method": "Jio ecosystem bundles live TV, news and sports",
+   "confidence": "Medium"
+  },
+  "languages": {
+   "value": [
+    "Hindi",
+    "English",
+    "Tamil",
+    "Telugu",
+    "Kannada",
+    "Malayalam",
+    "Bengali",
+    "Marathi",
+    "Gujarati",
+    "Punjabi",
+    "Odia"
+   ],
+   "status": "Estimated",
+   "method": "Jio TV ecosystem carries 16+ languages (JioTV listing); assumed for the box",
+   "confidence": "Medium"
+  },
+  "floor_cpm": {
+   "value": 125,
+   "status": "Estimated",
+   "method": "75% of CPM used, rounded to ₹5; never above the given CPM",
+   "confidence": "Medium"
+  },
+  "gender": {
+   "value": {
+    "pct": {
+     "male": 56.9,
+     "female": 31.1,
+     "unknown": 12.0
+    },
+    "counts": {
+     "male": 8535000,
+     "female": 4665000,
+     "unknown": 1800000
+    }
+   },
+   "status": "Estimated",
+   "method": "Archetype (Ent_CTV, News, Sports) with brand prior, shrunk toward India internet baseline (weight 0.13); unknown share 12% for shared or logged-out use",
+   "confidence": "Medium"
+  },
+  "age": {
+   "value": {
+    "pct": {
+     "18-24": 17.1,
+     "25-34": 30.1,
+     "35-44": 25.3,
+     "45-54": 15.7,
+     "55+": 11.8
+    },
+    "counts": {
+     "18-24": 2565000,
+     "25-34": 4515000,
+     "35-44": 3795000,
+     "45-54": 2355000,
+     "55+": 1770000
+    }
+   },
+   "status": "Estimated",
+   "method": "Archetype (Ent_CTV, News, Sports) with brand prior, shrunk toward India internet baseline (weight 0.13); describes users 18+",
+   "confidence": "Medium"
+  },
+  "income": {
+   "value": {
+    "pct": {
+     "Premium": 8.4,
+     "Upper-Middle": 17.9,
+     "Middle": 33.3,
+     "Lower-Middle": 27.2,
+     "Value": 13.2
+    },
+    "counts": {
+     "Premium": 1260000,
+     "Upper-Middle": 2685000,
+     "Middle": 4995000,
+     "Lower-Middle": 4080000,
+     "Value": 1980000
+    }
+   },
+   "status": "Estimated",
+   "method": "Environment benchmark (CTV_mid), CPM-tier shift -0.25, language adjustment, shrunk toward baseline",
+   "confidence": "Low"
+  },
+  "affinities": {
+   "value": [
+    "Cricket fans",
+    "Movie buffs",
+    "News followers"
+   ],
+   "status": "Estimated",
+   "method": "Rules from category and audience mix (e.g. Young parents: 35-44 >= 24% and female >= 40%)",
+   "confidence": "Low"
+  }
+ },
+ {
+  "property_id": "P15",
+  "name": "Xiaomi TV+",
+  "environments": "CTV",
+  "mau_used": 5846400,
+  "mau_basis": "as given",
+  "cpm_original": 245,
+  "cpm_used": 245,
+  "cpm_flag": "ok",
+  "india_status": "India",
+  "india_confidence": "Medium",
+  "india_evidence": "Xiaomi TV+ runs on Xiaomi TVs sold in India; India-specific channel lineup not checked",
+  "source_rows": "17",
+  "notes": "Unusually precise user count; verify",
+  "platform": {
+   "value": [
+    "CTV/Smart TV"
+   ],
+   "status": "Estimated",
+   "method": "Runs on Xiaomi smart TVs",
+   "confidence": "Medium"
+  },
+  "media_type": {
+   "value": [
+    "Video"
+   ],
+   "status": "Estimated",
+   "method": "Rule: OTT and CTV inventory is video; web inventory is display",
+   "confidence": "Medium"
+  },
+  "environment": {
+   "value": [
+    "CTV"
+   ],
+   "status": "Known",
+   "method": "Mapped from the input type (OTT = App + OTT)",
+   "confidence": "High"
+  },
+  "geography": {
+   "value": [
+    "National"
+   ],
+   "status": "Estimated",
+   "method": "Input MAU is India-wide; no state skew evidence found",
+   "confidence": "Medium"
+  },
+  "category": {
+   "value": [
+    "Entertainment"
+   ],
+   "status": "Estimated",
+   "method": "FAST/live TV aggregator",
+   "confidence": "Medium"
+  },
+  "languages": {
+   "value": [
+    "Hindi",
+    "English"
+   ],
+   "status": "Estimated",
+   "method": "Default for national FAST services with no language disclosure",
+   "confidence": "Low"
+  },
+  "floor_cpm": {
+   "value": 185,
+   "status": "Estimated",
+   "method": "75% of CPM used, rounded to ₹5; never above the given CPM",
+   "confidence": "Medium"
+  },
+  "gender": {
+   "value": {
+    "pct": {
+     "male": 48.2,
+     "female": 39.8,
+     "unknown": 12.0
+    },
+    "counts": {
+     "male": 2817965,
+     "female": 2326867,
+     "unknown": 701568
+    }
+   },
+   "status": "Estimated",
+   "method": "Archetype (Ent_CTV) with brand prior, shrunk toward India internet baseline (weight 0.07); unknown share 12% for shared or logged-out use",
+   "confidence": "Low"
+  },
+  "age": {
+   "value": {
+    "pct": {
+     "18-24": 14.5,
+     "25-34": 28.2,
+     "35-44": 27.7,
+     "45-54": 17.7,
+     "55+": 11.9
+    },
+    "counts": {
+     "18-24": 847728,
+     "25-34": 1648685,
+     "35-44": 1619453,
+     "45-54": 1034813,
+     "55+": 695721
+    }
+   },
+   "status": "Estimated",
+   "method": "Archetype (Ent_CTV) with brand prior, shrunk toward India internet baseline (weight 0.07); describes users 18+",
+   "confidence": "Low"
+  },
+  "income": {
+   "value": {
+    "pct": {
+     "Premium": 7.8,
+     "Upper-Middle": 18.3,
+     "Middle": 33.5,
+     "Lower-Middle": 27.4,
+     "Value": 13.0
+    },
+    "counts": {
+     "Premium": 456019,
+     "Upper-Middle": 1069891,
+     "Middle": 1958544,
+     "Lower-Middle": 1601914,
+     "Value": 760032
+    }
+   },
+   "status": "Estimated",
+   "method": "Environment benchmark (CTV_budget), CPM-tier shift +0.11, language adjustment, shrunk toward baseline",
+   "confidence": "Low"
+  },
+  "affinities": {
+   "value": [
+    "Movie buffs"
+   ],
+   "status": "Estimated",
+   "method": "Rules from category and audience mix (e.g. Young parents: 35-44 >= 24% and female >= 40%)",
+   "confidence": "Low"
+  }
+ },
+ {
+  "property_id": "P16",
+  "name": "Samsung TV Plus",
+  "environments": "CTV",
+  "mau_used": 8000000,
+  "mau_basis": "as given",
+  "cpm_original": 330,
+  "cpm_used": 276,
+  "cpm_flag": "outlier",
+  "india_status": "India",
+  "india_confidence": "High",
+  "india_evidence": "Launched in India Mar 2021; 180+ channels, 14 languages (news.samsung.com/in, Apr 2026)",
+  "source_rows": "18",
+  "notes": "CPM outlier vs CTV median 220; capped at 276",
+  "platform": {
+   "value": [
+    "CTV/Smart TV"
+   ],
+   "status": "Known",
+   "method": "Pre-installed on Samsung Smart TVs",
+   "confidence": "High"
+  },
+  "media_type": {
+   "value": [
+    "Video"
+   ],
+   "status": "Estimated",
+   "method": "Rule: OTT and CTV inventory is video; web inventory is display",
+   "confidence": "Medium"
+  },
+  "environment": {
+   "value": [
+    "CTV"
+   ],
+   "status": "Known",
+   "method": "Mapped from the input type (OTT = App + OTT)",
+   "confidence": "High"
+  },
+  "geography": {
+   "value": [
+    "National"
+   ],
+   "status": "Estimated",
+   "method": "Input MAU is India-wide; no state skew evidence found",
+   "confidence": "Medium"
+  },
+  "category": {
+   "value": [
+    "Entertainment",
+    "News",
+    "Music"
+   ],
+   "status": "Estimated",
+   "method": "FAST lineup includes Aaj Tak HD, India TV and B4U Music",
+   "confidence": "Medium"
+  },
+  "languages": {
+   "value": [
+    "Hindi",
+    "English",
+    "Tamil",
+    "Telugu",
+    "Kannada",
+    "Malayalam",
+    "Bengali",
+    "Marathi"
+   ],
+   "status": "Estimated",
+   "method": "Samsung states 14 languages across 180+ channels; list not published, so the main Indian languages are assumed",
+   "confidence": "Low"
+  },
+  "floor_cpm": {
+   "value": 205,
+   "status": "Estimated",
+   "method": "75% of CPM used, rounded to ₹5; never above the given CPM",
+   "confidence": "Medium"
+  },
+  "gender": {
+   "value": {
+    "pct": {
+     "male": 52.8,
+     "female": 35.2,
+     "unknown": 12.0
+    },
+    "counts": {
+     "male": 4224000,
+     "female": 2816000,
+     "unknown": 960000
+    }
+   },
+   "status": "Estimated",
+   "method": "Archetype (Ent_CTV, News) with brand prior, shrunk toward India internet baseline (weight 0.08); unknown share 12% for shared or logged-out use",
+   "confidence": "Medium"
+  },
+  "age": {
+   "value": {
+    "pct": {
+     "18-24": 15.1,
+     "25-34": 28.3,
+     "35-44": 26.2,
+     "45-54": 17.2,
+     "55+": 13.2
+    },
+    "counts": {
+     "18-24": 1208000,
+     "25-34": 2264000,
+     "35-44": 2096000,
+     "45-54": 1376000,
+     "55+": 1056000
+    }
+   },
+   "status": "Estimated",
+   "method": "Archetype (Ent_CTV, News) with brand prior, shrunk toward India internet baseline (weight 0.08); describes users 18+",
+   "confidence": "Medium"
+  },
+  "income": {
+   "value": {
+    "pct": {
+     "Premium": 22.2,
+     "Upper-Middle": 29.2,
+     "Middle": 30.5,
+     "Lower-Middle": 13.2,
+     "Value": 4.9
+    },
+    "counts": {
+     "Premium": 1776000,
+     "Upper-Middle": 2336000,
+     "Middle": 2440000,
+     "Lower-Middle": 1056000,
+     "Value": 392000
+    }
+   },
+   "status": "Estimated",
+   "method": "Environment benchmark (CTV_premium), CPM-tier shift +0.25, language adjustment, shrunk toward baseline",
+   "confidence": "Low"
+  },
+  "affinities": {
+   "value": [
+    "Movie buffs",
+    "News followers",
+    "Music lovers"
+   ],
+   "status": "Estimated",
+   "method": "Rules from category and audience mix (e.g. Young parents: 35-44 >= 24% and female >= 40%)",
+   "confidence": "Low"
+  }
+ },
+ {
+  "property_id": "P17",
+  "name": "MovieArk",
+  "environments": "CTV",
+  "mau_used": 1245600,
+  "mau_basis": "as given",
+  "cpm_original": 220,
+  "cpm_used": 220,
+  "cpm_flag": "ok",
+  "india_status": "Unverified",
+  "india_confidence": "Low",
+  "india_evidence": "Developer FALCON GLOBAL TECH; no India evidence found",
+  "source_rows": "20",
+  "notes": "Unusually precise user count; verify",
+  "platform": {
+   "value": [
+    "Android",
+    "CTV/Smart TV"
+   ],
+   "status": "Estimated",
+   "method": "Android app listing",
+   "confidence": "Low"
+  },
+  "media_type": {
+   "value": [
+    "Video"
+   ],
+   "status": "Estimated",
+   "method": "Rule: OTT and CTV inventory is video; web inventory is display",
+   "confidence": "Medium"
+  },
+  "environment": {
+   "value": [
+    "CTV"
+   ],
+   "status": "Known",
+   "method": "Mapped from the input type (OTT = App + OTT)",
+   "confidence": "High"
+  },
+  "geography": {
+   "value": [
+    "National"
+   ],
+   "status": "Estimated",
+   "method": "Input MAU is India-wide; no state skew evidence found",
+   "confidence": "Medium"
+  },
+  "category": {
+   "value": [
+    "Entertainment"
+   ],
+   "status": "Estimated",
+   "method": "Free movies",
+   "confidence": "Medium"
+  },
+  "languages": {
+   "value": [
+    "English",
+    "Hindi"
+   ],
+   "status": "Estimated",
+   "method": "Assumed English and Hindi",
+   "confidence": "Low"
+  },
+  "floor_cpm": {
+   "value": 165,
+   "status": "Estimated",
+   "method": "75% of CPM used, rounded to ₹5; never above the given CPM",
+   "confidence": "Medium"
+  },
+  "gender": {
+   "value": {
+    "pct": {
+     "male": 56.3,
+     "female": 31.7,
+     "unknown": 12.0
+    },
+    "counts": {
+     "male": 701273,
+     "female": 394855,
+     "unknown": 149472
+    }
+   },
+   "status": "Estimated",
+   "method": "Archetype (Ent_CTV) with brand prior, shrunk toward India internet baseline (weight 0.02); unknown share 12% for shared or logged-out use",
+   "confidence": "Low"
+  },
+  "age": {
+   "value": {
+    "pct": {
+     "18-24": 14.1,
+     "25-34": 28.1,
+     "35-44": 27.9,
+     "45-54": 17.9,
+     "55+": 12.0
+    },
+    "counts": {
+     "18-24": 175630,
+     "25-34": 350014,
+     "35-44": 347522,
+     "45-54": 222962,
+     "55+": 149472
+    }
+   },
+   "status": "Estimated",
+   "method": "Archetype (Ent_CTV) with brand prior, shrunk toward India internet baseline (weight 0.02); describes users 18+",
+   "confidence": "Low"
+  },
+  "income": {
+   "value": {
+    "pct": {
+     "Premium": 7.0,
+     "Upper-Middle": 17.0,
+     "Middle": 32.9,
+     "Lower-Middle": 29.0,
+     "Value": 14.1
+    },
+    "counts": {
+     "Premium": 87192,
+     "Upper-Middle": 211752,
+     "Middle": 409802,
+     "Lower-Middle": 361224,
+     "Value": 175630
+    }
+   },
+   "status": "Estimated",
+   "method": "Environment benchmark (CTV_budget), CPM-tier shift +0.00, language adjustment, shrunk toward baseline",
+   "confidence": "Low"
+  },
+  "affinities": {
+   "value": [
+    "Movie buffs"
+   ],
+   "status": "Estimated",
+   "method": "Rules from category and audience mix (e.g. Young parents: 35-44 >= 24% and female >= 40%)",
+   "confidence": "Low"
+  }
+ },
+ {
+  "property_id": "P18",
+  "name": "Moneycontrol",
+  "environments": "Web/mWeb",
+  "mau_used": 44860000,
+  "mau_basis": "as given",
+  "cpm_original": 85,
+  "cpm_used": 85,
+  "cpm_flag": "ok",
+  "india_status": "India",
+  "india_confidence": "High",
+  "india_evidence": "Indian finance site",
+  "source_rows": "21",
+  "notes": "",
+  "platform": {
+   "value": [
+    "Web"
+   ],
+   "status": "Estimated",
+   "method": "Website row",
+   "confidence": "High"
+  },
+  "media_type": {
+   "value": [
+    "Display"
+   ],
+   "status": "Estimated",
+   "method": "Rule: OTT and CTV inventory is video; web inventory is display",
+   "confidence": "Medium"
+  },
+  "environment": {
+   "value": [
+    "Web/mWeb"
+   ],
+   "status": "Known",
+   "method": "Mapped from the input type (OTT = App + OTT)",
+   "confidence": "High"
+  },
+  "geography": {
+   "value": [
+    "National"
+   ],
+   "status": "Estimated",
+   "method": "Input MAU is India-wide; no state skew evidence found",
+   "confidence": "Medium"
+  },
+  "category": {
+   "value": [
+    "Finance",
+    "News"
+   ],
+   "status": "Estimated",
+   "method": "Markets and business news site",
+   "confidence": "High"
+  },
+  "languages": {
+   "value": [
+    "English"
+   ],
+   "status": "Estimated",
+   "method": "English-language site; Hindi edition is a separate domain",
+   "confidence": "Medium"
+  },
+  "floor_cpm": {
+   "value": 65,
+   "status": "Estimated",
+   "method": "75% of CPM used, rounded to ₹5; never above the given CPM",
+   "confidence": "Medium"
+  },
+  "gender": {
+   "value": {
+    "pct": {
+     "male": 72.4,
+     "female": 19.6,
+     "unknown": 8.0
+    },
+    "counts": {
+     "male": 32478640,
+     "female": 8792560,
+     "unknown": 3588800
+    }
+   },
+   "status": "Estimated",
+   "method": "Archetype (Finance, News) with brand prior, shrunk toward India internet baseline (weight 0.24); unknown share 8% for shared or logged-out use",
+   "confidence": "Medium"
+  },
+  "age": {
+   "value": {
+    "pct": {
+     "18-24": 14.8,
+     "25-34": 30.2,
+     "35-44": 25.7,
+     "45-54": 16.3,
+     "55+": 13.0
+    },
+    "counts": {
+     "18-24": 6639280,
+     "25-34": 13547720,
+     "35-44": 11529020,
+     "45-54": 7312180,
+     "55+": 5831800
+    }
+   },
+   "status": "Estimated",
+   "method": "Archetype (Finance, News) with brand prior, shrunk toward India internet baseline (weight 0.24); describes users 18+",
+   "confidence": "Medium"
+  },
+  "income": {
+   "value": {
+    "pct": {
+     "Premium": 20.0,
+     "Upper-Middle": 28.1,
+     "Middle": 29.1,
+     "Lower-Middle": 15.1,
+     "Value": 7.7
+    },
+    "counts": {
+     "Premium": 8972000,
+     "Upper-Middle": 12605660,
+     "Middle": 13054260,
+     "Lower-Middle": 6773860,
+     "Value": 3454220
+    }
+   },
+   "status": "Estimated",
+   "method": "Environment benchmark (Web_finance), CPM-tier shift +0.21, language adjustment, shrunk toward baseline",
+   "confidence": "Low"
+  },
+  "affinities": {
+   "value": [
+    "News followers",
+    "Investors",
+    "Young professionals",
+    "Auto intenders"
+   ],
+   "status": "Estimated",
+   "method": "Rules from category and audience mix (e.g. Young parents: 35-44 >= 24% and female >= 40%)",
+   "confidence": "Low"
+  }
+ },
+ {
+  "property_id": "P19",
+  "name": "NewsBytes",
+  "environments": "Web/mWeb",
+  "mau_used": 15000000,
+  "mau_basis": "as given",
+  "cpm_original": 80,
+  "cpm_used": 80,
+  "cpm_flag": "ok",
+  "india_status": "India",
+  "india_confidence": "High",
+  "india_evidence": "Indian news app and site",
+  "source_rows": "22",
+  "notes": "",
+  "platform": {
+   "value": [
+    "Web"
+   ],
+   "status": "Estimated",
+   "method": "Website row",
+   "confidence": "High"
+  },
+  "media_type": {
+   "value": [
+    "Display"
+   ],
+   "status": "Estimated",
+   "method": "Rule: OTT and CTV inventory is video; web inventory is display",
+   "confidence": "Medium"
+  },
+  "environment": {
+   "value": [
+    "Web/mWeb"
+   ],
+   "status": "Known",
+   "method": "Mapped from the input type (OTT = App + OTT)",
+   "confidence": "High"
+  },
+  "geography": {
+   "value": [
+    "National"
+   ],
+   "status": "Estimated",
+   "method": "Input MAU is India-wide; no state skew evidence found",
+   "confidence": "Medium"
+  },
+  "category": {
+   "value": [
+    "News"
+   ],
+   "status": "Estimated",
+   "method": "Short-news publisher",
+   "confidence": "High"
+  },
+  "languages": {
+   "value": [
+    "English",
+    "Hindi"
+   ],
+   "status": "Estimated",
+   "method": "Site and app publish in English and Hindi",
+   "confidence": "Medium"
+  },
+  "floor_cpm": {
+   "value": 60,
+   "status": "Estimated",
+   "method": "75% of CPM used, rounded to ₹5; never above the given CPM",
+   "confidence": "Medium"
+  },
+  "gender": {
+   "value": {
+    "pct": {
+     "male": 57.4,
+     "female": 34.6,
+     "unknown": 8.0
+    },
+    "counts": {
+     "male": 8610000,
+     "female": 5190000,
+     "unknown": 1200000
+    }
+   },
+   "status": "Estimated",
+   "method": "Archetype (News) with brand prior, shrunk toward India internet baseline (weight 0.13); unknown share 8% for shared or logged-out use",
+   "confidence": "Medium"
+  },
+  "age": {
+   "value": {
+    "pct": {
+     "18-24": 17.3,
+     "25-34": 30.5,
+     "35-44": 24.7,
+     "45-54": 15.2,
+     "55+": 12.3
+    },
+    "counts": {
+     "18-24": 2595000,
+     "25-34": 4575000,
+     "35-44": 3705000,
+     "45-54": 2280000,
+     "55+": 1845000
+    }
+   },
+   "status": "Estimated",
+   "method": "Archetype (News) with brand prior, shrunk toward India internet baseline (weight 0.13); describes users 18+",
+   "confidence": "Medium"
+  },
+  "income": {
+   "value": {
+    "pct": {
+     "Premium": 9.4,
+     "Upper-Middle": 19.8,
+     "Middle": 32.6,
+     "Lower-Middle": 24.0,
+     "Value": 14.2
+    },
+    "counts": {
+     "Premium": 1410000,
+     "Upper-Middle": 2970000,
+     "Middle": 4890000,
+     "Lower-Middle": 3600000,
+     "Value": 2130000
+    }
+   },
+   "status": "Estimated",
+   "method": "Environment benchmark (Web_news), CPM-tier shift +0.14, language adjustment, shrunk toward baseline",
+   "confidence": "Low"
+  },
+  "affinities": {
+   "value": [
+    "News followers"
+   ],
+   "status": "Estimated",
+   "method": "Rules from category and audience mix (e.g. Young parents: 35-44 >= 24% and female >= 40%)",
+   "confidence": "Low"
+  }
+ },
+ {
+  "property_id": "P20",
+  "name": "Cricbuzz",
+  "environments": "Web/mWeb",
+  "mau_used": 60000000,
+  "mau_basis": "as given",
+  "cpm_original": 70,
+  "cpm_used": 70,
+  "cpm_flag": "ok",
+  "india_status": "India",
+  "india_confidence": "High",
+  "india_evidence": "Indian cricket site",
+  "source_rows": "23",
+  "notes": "",
+  "platform": {
+   "value": [
+    "Web"
+   ],
+   "status": "Estimated",
+   "method": "Website row",
+   "confidence": "High"
+  },
+  "media_type": {
+   "value": [
+    "Display"
+   ],
+   "status": "Estimated",
+   "method": "Rule: OTT and CTV inventory is video; web inventory is display",
+   "confidence": "Medium"
+  },
+  "environment": {
+   "value": [
+    "Web/mWeb"
+   ],
+   "status": "Known",
+   "method": "Mapped from the input type (OTT = App + OTT)",
+   "confidence": "High"
+  },
+  "geography": {
+   "value": [
+    "National"
+   ],
+   "status": "Estimated",
+   "method": "Input MAU is India-wide; no state skew evidence found",
+   "confidence": "Medium"
+  },
+  "category": {
+   "value": [
+    "Sports"
+   ],
+   "status": "Estimated",
+   "method": "Cricket scores and news",
+   "confidence": "High"
+  },
+  "languages": {
+   "value": [
+    "English",
+    "Hindi"
+   ],
+   "status": "Estimated",
+   "method": "English and Hindi editions",
+   "confidence": "Medium"
+  },
+  "floor_cpm": {
+   "value": 50,
+   "status": "Estimated",
+   "method": "75% of CPM used, rounded to ₹5; never above the given CPM",
+   "confidence": "Medium"
+  },
+  "gender": {
+   "value": {
+    "pct": {
+     "male": 71.3,
+     "female": 20.7,
+     "unknown": 8.0
+    },
+    "counts": {
+     "male": 42780000,
+     "female": 12420000,
+     "unknown": 4800000
+    }
+   },
+   "status": "Estimated",
+   "method": "Archetype (Sports) with brand prior, shrunk toward India internet baseline (weight 0.27); unknown share 8% for shared or logged-out use",
+   "confidence": "Medium"
+  },
+  "age": {
+   "value": {
+    "pct": {
+     "18-24": 21.1,
+     "25-34": 34.1,
+     "35-44": 23.7,
+     "45-54": 12.7,
+     "55+": 8.4
+    },
+    "counts": {
+     "18-24": 12660000,
+     "25-34": 20460000,
+     "35-44": 14220000,
+     "45-54": 7620000,
+     "55+": 5040000
+    }
+   },
+   "status": "Estimated",
+   "method": "Archetype (Sports) with brand prior, shrunk toward India internet baseline (weight 0.27); describes users 18+",
+   "confidence": "Medium"
+  },
+  "income": {
+   "value": {
+    "pct": {
+     "Premium": 7.5,
+     "Upper-Middle": 16.9,
+     "Middle": 31.5,
+     "Lower-Middle": 26.5,
+     "Value": 17.6
+    },
+    "counts": {
+     "Premium": 4500000,
+     "Upper-Middle": 10140000,
+     "Middle": 18900000,
+     "Lower-Middle": 15900000,
+     "Value": 10560000
+    }
+   },
+   "status": "Estimated",
+   "method": "Environment benchmark (Web_news), CPM-tier shift +0.00, language adjustment, shrunk toward baseline",
+   "confidence": "Low"
+  },
+  "affinities": {
+   "value": [
+    "Cricket fans",
+    "Young professionals"
+   ],
+   "status": "Estimated",
+   "method": "Rules from category and audience mix (e.g. Young parents: 35-44 >= 24% and female >= 40%)",
+   "confidence": "Low"
+  }
+ },
+ {
+  "property_id": "P21",
+  "name": "Navbharat Times",
+  "environments": "Web/mWeb",
+  "mau_used": 40000000,
+  "mau_basis": "as given",
+  "cpm_original": 70,
+  "cpm_used": 70,
+  "cpm_flag": "ok",
+  "india_status": "India",
+  "india_confidence": "High",
+  "india_evidence": "Times Group Hindi news",
+  "source_rows": "24",
+  "notes": "",
+  "platform": {
+   "value": [
+    "Web"
+   ],
+   "status": "Estimated",
+   "method": "Website row",
+   "confidence": "High"
+  },
+  "media_type": {
+   "value": [
+    "Display"
+   ],
+   "status": "Estimated",
+   "method": "Rule: OTT and CTV inventory is video; web inventory is display",
+   "confidence": "Medium"
+  },
+  "environment": {
+   "value": [
+    "Web/mWeb"
+   ],
+   "status": "Known",
+   "method": "Mapped from the input type (OTT = App + OTT)",
+   "confidence": "High"
+  },
+  "geography": {
+   "value": [
+    "National"
+   ],
+   "status": "Estimated",
+   "method": "Input MAU is India-wide; no state skew evidence found",
+   "confidence": "Medium"
+  },
+  "category": {
+   "value": [
+    "News"
+   ],
+   "status": "Estimated",
+   "method": "Times Group Hindi newspaper",
+   "confidence": "High"
+  },
+  "languages": {
+   "value": [
+    "Hindi"
+   ],
+   "status": "Estimated",
+   "method": "Hindi newspaper",
+   "confidence": "High"
+  },
+  "floor_cpm": {
+   "value": 50,
+   "status": "Estimated",
+   "method": "75% of CPM used, rounded to ₹5; never above the given CPM",
+   "confidence": "Medium"
+  },
+  "gender": {
+   "value": {
+    "pct": {
+     "male": 61.2,
+     "female": 30.8,
+     "unknown": 8.0
+    },
+    "counts": {
+     "male": 24480000,
+     "female": 12320000,
+     "unknown": 3200000
+    }
+   },
+   "status": "Estimated",
+   "method": "Archetype (News) with brand prior, shrunk toward India internet baseline (weight 0.23); unknown share 8% for shared or logged-out use",
+   "confidence": "Medium"
+  },
+  "age": {
+   "value": {
+    "pct": {
+     "18-24": 17.5,
+     "25-34": 30.1,
+     "35-44": 24.5,
+     "45-54": 15.4,
+     "55+": 12.5
+    },
+    "counts": {
+     "18-24": 7000000,
+     "25-34": 12040000,
+     "35-44": 9800000,
+     "45-54": 6160000,
+     "55+": 5000000
+    }
+   },
+   "status": "Estimated",
+   "method": "Archetype (News) with brand prior, shrunk toward India internet baseline (weight 0.23); describes users 18+",
+   "confidence": "Medium"
+  },
+  "income": {
+   "value": {
+    "pct": {
+     "Premium": 7.7,
+     "Upper-Middle": 17.5,
+     "Middle": 31.9,
+     "Lower-Middle": 26.0,
+     "Value": 16.9
+    },
+    "counts": {
+     "Premium": 3080000,
+     "Upper-Middle": 7000000,
+     "Middle": 12760000,
+     "Lower-Middle": 10400000,
+     "Value": 6760000
+    }
+   },
+   "status": "Estimated",
+   "method": "Environment benchmark (Web_news), CPM-tier shift +0.00, language adjustment, shrunk toward baseline",
+   "confidence": "Low"
+  },
+  "affinities": {
+   "value": [
+    "News followers"
+   ],
+   "status": "Estimated",
+   "method": "Rules from category and audience mix (e.g. Young parents: 35-44 >= 24% and female >= 40%)",
+   "confidence": "Low"
+  }
+ },
+ {
+  "property_id": "P22",
+  "name": "LearnCBSE",
+  "environments": "Web/mWeb",
+  "mau_used": 10000000,
+  "mau_basis": "as given",
+  "cpm_original": 70,
+  "cpm_used": 70,
+  "cpm_flag": "ok",
+  "india_status": "India",
+  "india_confidence": "High",
+  "india_evidence": "Indian CBSE education site",
+  "source_rows": "25",
+  "notes": "",
+  "platform": {
+   "value": [
+    "Web"
+   ],
+   "status": "Estimated",
+   "method": "Website row",
+   "confidence": "High"
+  },
+  "media_type": {
+   "value": [
+    "Display"
+   ],
+   "status": "Estimated",
+   "method": "Rule: OTT and CTV inventory is video; web inventory is display",
+   "confidence": "Medium"
+  },
+  "environment": {
+   "value": [
+    "Web/mWeb"
+   ],
+   "status": "Known",
+   "method": "Mapped from the input type (OTT = App + OTT)",
+   "confidence": "High"
+  },
+  "geography": {
+   "value": [
+    "National"
+   ],
+   "status": "Estimated",
+   "method": "Input MAU is India-wide; no state skew evidence found",
+   "confidence": "Medium"
+  },
+  "category": {
+   "value": [
+    "Education"
+   ],
+   "status": "Estimated",
+   "method": "CBSE study material",
+   "confidence": "High"
+  },
+  "languages": {
+   "value": [
+    "English",
+    "Hindi"
+   ],
+   "status": "Estimated",
+   "method": "English material with Hindi-medium solutions",
+   "confidence": "Low"
+  },
+  "floor_cpm": {
+   "value": 50,
+   "status": "Estimated",
+   "method": "75% of CPM used, rounded to ₹5; never above the given CPM",
+   "confidence": "Medium"
+  },
+  "gender": {
+   "value": {
+    "pct": {
+     "male": 45.7,
+     "female": 46.3,
+     "unknown": 8.0
+    },
+    "counts": {
+     "male": 4570000,
+     "female": 4630000,
+     "unknown": 800000
+    }
+   },
+   "status": "Estimated",
+   "method": "Archetype (Education) with brand prior, shrunk toward India internet baseline (weight 0.10); unknown share 8% for shared or logged-out use",
+   "confidence": "Low"
+  },
+  "age": {
+   "value": {
+    "pct": {
+     "18-24": 29.2,
+     "25-34": 21.1,
+     "35-44": 29.3,
+     "45-54": 14.0,
+     "55+": 6.4
+    },
+    "counts": {
+     "18-24": 2920000,
+     "25-34": 2110000,
+     "35-44": 2930000,
+     "45-54": 1400000,
+     "55+": 640000
+    }
+   },
+   "status": "Estimated",
+   "method": "Archetype (Education) with brand prior, shrunk toward India internet baseline (weight 0.10); describes users 18+",
+   "confidence": "Low"
+  },
+  "income": {
+   "value": {
+    "pct": {
+     "Premium": 6.0,
+     "Upper-Middle": 14.9,
+     "Middle": 30.9,
+     "Lower-Middle": 28.0,
+     "Value": 20.2
+    },
+    "counts": {
+     "Premium": 600000,
+     "Upper-Middle": 1490000,
+     "Middle": 3090000,
+     "Lower-Middle": 2800000,
+     "Value": 2020000
+    }
+   },
+   "status": "Estimated",
+   "method": "Environment benchmark (Web_edu), CPM-tier shift +0.00, language adjustment, shrunk toward baseline",
+   "confidence": "Low"
+  },
+  "affinities": {
+   "value": [
+    "Students",
+    "Young parents"
+   ],
+   "status": "Estimated",
+   "method": "Rules from category and audience mix (e.g. Young parents: 35-44 >= 24% and female >= 40%)",
+   "confidence": "Low"
+  }
+ },
+ {
+  "property_id": "P23",
+  "name": "Hindustan Times",
+  "environments": "Web/mWeb",
+  "mau_used": 60000000,
+  "mau_basis": "as given",
+  "cpm_original": 70,
+  "cpm_used": 70,
+  "cpm_flag": "ok",
+  "india_status": "India",
+  "india_confidence": "High",
+  "india_evidence": "Indian English news",
+  "source_rows": "26",
+  "notes": "",
+  "platform": {
+   "value": [
+    "Web"
+   ],
+   "status": "Estimated",
+   "method": "Website row",
+   "confidence": "High"
+  },
+  "media_type": {
+   "value": [
+    "Display"
+   ],
+   "status": "Estimated",
+   "method": "Rule: OTT and CTV inventory is video; web inventory is display",
+   "confidence": "Medium"
+  },
+  "environment": {
+   "value": [
+    "Web/mWeb"
+   ],
+   "status": "Known",
+   "method": "Mapped from the input type (OTT = App + OTT)",
+   "confidence": "High"
+  },
+  "geography": {
+   "value": [
+    "National"
+   ],
+   "status": "Estimated",
+   "method": "Input MAU is India-wide; no state skew evidence found",
+   "confidence": "Medium"
+  },
+  "category": {
+   "value": [
+    "News"
+   ],
+   "status": "Estimated",
+   "method": "English national newspaper",
+   "confidence": "High"
+  },
+  "languages": {
+   "value": [
+    "English"
+   ],
+   "status": "Estimated",
+   "method": "English newspaper",
+   "confidence": "High"
+  },
+  "floor_cpm": {
+   "value": 50,
+   "status": "Estimated",
+   "method": "75% of CPM used, rounded to ₹5; never above the given CPM",
+   "confidence": "Medium"
+  },
+  "gender": {
+   "value": {
+    "pct": {
+     "male": 60.5,
+     "female": 31.5,
+     "unknown": 8.0
+    },
+    "counts": {
+     "male": 36300000,
+     "female": 18900000,
+     "unknown": 4800000
+    }
+   },
+   "status": "Estimated",
+   "method": "Archetype (News) with brand prior, shrunk toward India internet baseline (weight 0.27); unknown share 8% for shared or logged-out use",
+   "confidence": "Medium"
+  },
+  "age": {
+   "value": {
+    "pct": {
+     "18-24": 17.4,
+     "25-34": 29.7,
+     "35-44": 24.5,
+     "45-54": 15.6,
+     "55+": 12.8
+    },
+    "counts": {
+     "18-24": 10440000,
+     "25-34": 17820000,
+     "35-44": 14700000,
+     "45-54": 9360000,
+     "55+": 7680000
+    }
+   },
+   "status": "Estimated",
+   "method": "Archetype (News) with brand prior, shrunk toward India internet baseline (weight 0.27); describes users 18+",
+   "confidence": "Medium"
+  },
+  "income": {
+   "value": {
+    "pct": {
+     "Premium": 9.8,
+     "Upper-Middle": 20.1,
+     "Middle": 32.0,
+     "Lower-Middle": 23.8,
+     "Value": 14.3
+    },
+    "counts": {
+     "Premium": 5880000,
+     "Upper-Middle": 12060000,
+     "Middle": 19200000,
+     "Lower-Middle": 14280000,
+     "Value": 8580000
+    }
+   },
+   "status": "Estimated",
+   "method": "Environment benchmark (Web_news), CPM-tier shift +0.00, language adjustment, shrunk toward baseline",
+   "confidence": "Low"
+  },
+  "affinities": {
+   "value": [
+    "News followers"
+   ],
+   "status": "Estimated",
+   "method": "Rules from category and audience mix (e.g. Young parents: 35-44 >= 24% and female >= 40%)",
+   "confidence": "Low"
+  }
+ },
+ {
+  "property_id": "P24",
+  "name": "Live Hindustan",
+  "environments": "Web/mWeb",
+  "mau_used": 45000000,
+  "mau_basis": "as given",
+  "cpm_original": 70,
+  "cpm_used": 70,
+  "cpm_flag": "ok",
+  "india_status": "India",
+  "india_confidence": "High",
+  "india_evidence": "Indian Hindi news",
+  "source_rows": "27",
+  "notes": "",
+  "platform": {
+   "value": [
+    "Web"
+   ],
+   "status": "Estimated",
+   "method": "Website row",
+   "confidence": "High"
+  },
+  "media_type": {
+   "value": [
+    "Display"
+   ],
+   "status": "Estimated",
+   "method": "Rule: OTT and CTV inventory is video; web inventory is display",
+   "confidence": "Medium"
+  },
+  "environment": {
+   "value": [
+    "Web/mWeb"
+   ],
+   "status": "Known",
+   "method": "Mapped from the input type (OTT = App + OTT)",
+   "confidence": "High"
+  },
+  "geography": {
+   "value": [
+    "National"
+   ],
+   "status": "Estimated",
+   "method": "Input MAU is India-wide; no state skew evidence found",
+   "confidence": "Medium"
+  },
+  "category": {
+   "value": [
+    "News"
+   ],
+   "status": "Estimated",
+   "method": "Hindi newspaper site (HT Media)",
+   "confidence": "High"
+  },
+  "languages": {
+   "value": [
+    "Hindi"
+   ],
+   "status": "Estimated",
+   "method": "Hindi newspaper",
+   "confidence": "High"
+  },
+  "floor_cpm": {
+   "value": 50,
+   "status": "Estimated",
+   "method": "75% of CPM used, rounded to ₹5; never above the given CPM",
+   "confidence": "Medium"
+  },
+  "gender": {
+   "value": {
+    "pct": {
+     "male": 61.2,
+     "female": 30.8,
+     "unknown": 8.0
+    },
+    "counts": {
+     "male": 27540000,
+     "female": 13860000,
+     "unknown": 3600000
+    }
+   },
+   "status": "Estimated",
+   "method": "Archetype (News) with brand prior, shrunk toward India internet baseline (weight 0.24); unknown share 8% for shared or logged-out use",
+   "confidence": "Medium"
+  },
+  "age": {
+   "value": {
+    "pct": {
+     "18-24": 15.8,
+     "25-34": 27.3,
+     "35-44": 24.5,
+     "45-54": 17.2,
+     "55+": 15.2
+    },
+    "counts": {
+     "18-24": 7110000,
+     "25-34": 12285000,
+     "35-44": 11025000,
+     "45-54": 7740000,
+     "55+": 6840000
+    }
+   },
+   "status": "Estimated",
+   "method": "Archetype (News) with brand prior, shrunk toward India internet baseline (weight 0.24); describes users 18+",
+   "confidence": "Medium"
+  },
+  "income": {
+   "value": {
+    "pct": {
+     "Premium": 6.2,
+     "Upper-Middle": 15.1,
+     "Middle": 30.7,
+     "Lower-Middle": 28.2,
+     "Value": 19.8
+    },
+    "counts": {
+     "Premium": 2790000,
+     "Upper-Middle": 6795000,
+     "Middle": 13815000,
+     "Lower-Middle": 12690000,
+     "Value": 8910000
+    }
+   },
+   "status": "Estimated",
+   "method": "Environment benchmark (Web_news), CPM-tier shift +0.00, language adjustment, shrunk toward baseline",
+   "confidence": "Low"
+  },
+  "affinities": {
+   "value": [
+    "News followers"
+   ],
+   "status": "Estimated",
+   "method": "Rules from category and audience mix (e.g. Young parents: 35-44 >= 24% and female >= 40%)",
+   "confidence": "Low"
+  }
+ },
+ {
+  "property_id": "P25",
+  "name": "Jagran",
+  "environments": "Web/mWeb",
+  "mau_used": 50000000,
+  "mau_basis": "as given",
+  "cpm_original": 70,
+  "cpm_used": 70,
+  "cpm_flag": "ok",
+  "india_status": "India",
+  "india_confidence": "High",
+  "india_evidence": "Indian Hindi news",
+  "source_rows": "28",
+  "notes": "",
+  "platform": {
+   "value": [
+    "Web"
+   ],
+   "status": "Estimated",
+   "method": "Website row",
+   "confidence": "High"
+  },
+  "media_type": {
+   "value": [
+    "Display"
+   ],
+   "status": "Estimated",
+   "method": "Rule: OTT and CTV inventory is video; web inventory is display",
+   "confidence": "Medium"
+  },
+  "environment": {
+   "value": [
+    "Web/mWeb"
+   ],
+   "status": "Known",
+   "method": "Mapped from the input type (OTT = App + OTT)",
+   "confidence": "High"
+  },
+  "geography": {
+   "value": [
+    "National"
+   ],
+   "status": "Estimated",
+   "method": "Input MAU is India-wide; no state skew evidence found",
+   "confidence": "Medium"
+  },
+  "category": {
+   "value": [
+    "News"
+   ],
+   "status": "Estimated",
+   "method": "Hindi newspaper",
+   "confidence": "High"
+  },
+  "languages": {
+   "value": [
+    "Hindi"
+   ],
+   "status": "Estimated",
+   "method": "Hindi newspaper",
+   "confidence": "High"
+  },
+  "floor_cpm": {
+   "value": 50,
+   "status": "Estimated",
+   "method": "75% of CPM used, rounded to ₹5; never above the given CPM",
+   "confidence": "Medium"
+  },
+  "gender": {
+   "value": {
+    "pct": {
+     "male": 60.5,
+     "female": 31.5,
+     "unknown": 8.0
+    },
+    "counts": {
+     "male": 30250000,
+     "female": 15750000,
+     "unknown": 4000000
+    }
+   },
+   "status": "Estimated",
+   "method": "Archetype (News) with brand prior, shrunk toward India internet baseline (weight 0.25); unknown share 8% for shared or logged-out use",
+   "confidence": "Medium"
+  },
+  "age": {
+   "value": {
+    "pct": {
+     "18-24": 16.1,
+     "25-34": 27.9,
+     "35-44": 24.5,
+     "45-54": 16.9,
+     "55+": 14.6
+    },
+    "counts": {
+     "18-24": 8050000,
+     "25-34": 13950000,
+     "35-44": 12250000,
+     "45-54": 8450000,
+     "55+": 7300000
+    }
+   },
+   "status": "Estimated",
+   "method": "Archetype (News) with brand prior, shrunk toward India internet baseline (weight 0.25); describes users 18+",
+   "confidence": "Medium"
+  },
+  "income": {
+   "value": {
+    "pct": {
+     "Premium": 6.5,
+     "Upper-Middle": 15.7,
+     "Middle": 30.9,
+     "Lower-Middle": 27.7,
+     "Value": 19.2
+    },
+    "counts": {
+     "Premium": 3250000,
+     "Upper-Middle": 7850000,
+     "Middle": 15450000,
+     "Lower-Middle": 13850000,
+     "Value": 9600000
+    }
+   },
+   "status": "Estimated",
+   "method": "Environment benchmark (Web_news), CPM-tier shift +0.00, language adjustment, shrunk toward baseline",
+   "confidence": "Low"
+  },
+  "affinities": {
+   "value": [
+    "News followers"
+   ],
+   "status": "Estimated",
+   "method": "Rules from category and audience mix (e.g. Young parents: 35-44 >= 24% and female >= 40%)",
+   "confidence": "Low"
+  }
+ },
+ {
+  "property_id": "P26",
+  "name": "Eenadu",
+  "environments": "Web/mWeb",
+  "mau_used": 20000000,
+  "mau_basis": "as given",
+  "cpm_original": 70,
+  "cpm_used": 70,
+  "cpm_flag": "ok",
+  "india_status": "India",
+  "india_confidence": "High",
+  "india_evidence": "Indian Telugu news",
+  "source_rows": "29",
+  "notes": "",
+  "platform": {
+   "value": [
+    "Web"
+   ],
+   "status": "Estimated",
+   "method": "Website row",
+   "confidence": "High"
+  },
+  "media_type": {
+   "value": [
+    "Display"
+   ],
+   "status": "Estimated",
+   "method": "Rule: OTT and CTV inventory is video; web inventory is display",
+   "confidence": "Medium"
+  },
+  "environment": {
+   "value": [
+    "Web/mWeb"
+   ],
+   "status": "Known",
+   "method": "Mapped from the input type (OTT = App + OTT)",
+   "confidence": "High"
+  },
+  "geography": {
+   "value": [
+    "Andhra Pradesh",
+    "Telangana"
+   ],
+   "status": "Estimated",
+   "method": "Telugu-speaking states",
+   "confidence": "High"
+  },
+  "category": {
+   "value": [
+    "News",
+    "Regional"
+   ],
+   "status": "Estimated",
+   "method": "Telugu newspaper",
+   "confidence": "High"
+  },
+  "languages": {
+   "value": [
+    "Telugu"
+   ],
+   "status": "Estimated",
+   "method": "Telugu newspaper",
+   "confidence": "High"
+  },
+  "floor_cpm": {
+   "value": 50,
+   "status": "Estimated",
+   "method": "75% of CPM used, rounded to ₹5; never above the given CPM",
+   "confidence": "Medium"
+  },
+  "gender": {
+   "value": {
+    "pct": {
+     "male": 59.0,
+     "female": 33.0,
+     "unknown": 8.0
+    },
+    "counts": {
+     "male": 11800000,
+     "female": 6600000,
+     "unknown": 1600000
+    }
+   },
+   "status": "Estimated",
+   "method": "Archetype (News, Ent_OTT) with brand prior, shrunk toward India internet baseline (weight 0.16); unknown share 8% for shared or logged-out use",
+   "confidence": "Medium"
+  },
+  "age": {
+   "value": {
+    "pct": {
+     "18-24": 18.9,
+     "25-34": 30.3,
+     "35-44": 23.4,
+     "45-54": 15.0,
+     "55+": 12.4
+    },
+    "counts": {
+     "18-24": 3780000,
+     "25-34": 6060000,
+     "35-44": 4680000,
+     "45-54": 3000000,
+     "55+": 2480000
+    }
+   },
+   "status": "Estimated",
+   "method": "Archetype (News, Ent_OTT) with brand prior, shrunk toward India internet baseline (weight 0.16); describes users 18+",
+   "confidence": "Medium"
+  },
+  "income": {
+   "value": {
+    "pct": {
+     "Premium": 6.9,
+     "Upper-Middle": 16.5,
+     "Middle": 32.3,
+     "Lower-Middle": 27.6,
+     "Value": 16.7
+    },
+    "counts": {
+     "Premium": 1380000,
+     "Upper-Middle": 3300000,
+     "Middle": 6460000,
+     "Lower-Middle": 5520000,
+     "Value": 3340000
+    }
+   },
+   "status": "Estimated",
+   "method": "Environment benchmark (Web_news), CPM-tier shift +0.00, language adjustment, shrunk toward baseline",
+   "confidence": "Low"
+  },
+  "affinities": {
+   "value": [
+    "News followers",
+    "Regional culture fans"
+   ],
+   "status": "Estimated",
+   "method": "Rules from category and audience mix (e.g. Young parents: 35-44 >= 24% and female >= 40%)",
+   "confidence": "Low"
+  }
+ }
+]

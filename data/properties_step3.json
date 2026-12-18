@@ -1,0 +1,1912 @@
+[
+ {
+  "property_id": "P01",
+  "name": "JioHotstar",
+  "environments": "OTT; CTV",
+  "mau_used": 350000000,
+  "mau_basis": "max of merged rows",
+  "cpm_original": 161,
+  "cpm_used": 161,
+  "cpm_flag": "ok",
+  "india_status": "India",
+  "india_confidence": "High",
+  "india_evidence": "Indian streaming brand",
+  "source_rows": "1; 12",
+  "notes": "merged JioHotstar (OTT, 350,000,000) + JioHotstar (CTV, 35,000,000)",
+  "platform": {
+   "value": [
+    "Android",
+    "iOS",
+    "Web",
+    "CTV/Smart TV"
+   ],
+   "status": "Known",
+   "method": "JioStar launch release (mobile + Connected TV) and JioHotstar FAQ (website login)",
+   "confidence": "High"
+  },
+  "media_type": {
+   "value": [
+    "Video"
+   ],
+   "status": "Estimated",
+   "method": "Rule: OTT and CTV inventory is video; web inventory is display",
+   "confidence": "Medium"
+  },
+  "environment": {
+   "value": [
+    "App",
+    "OTT",
+    "CTV"
+   ],
+   "status": "Known",
+   "method": "Mapped from the input type (OTT = App + OTT)",
+   "confidence": "High"
+  },
+  "geography": {
+   "value": [
+    "National"
+   ],
+   "status": "Estimated",
+   "method": "Input MAU is India-wide; no state skew evidence found",
+   "confidence": "Medium"
+  },
+  "category": {
+   "value": [
+    "Entertainment",
+    "Sports"
+   ],
+   "status": "Estimated",
+   "method": "Brand: general entertainment plus live cricket",
+   "confidence": "High"
+  },
+  "languages": {
+   "value": [
+    "Hindi",
+    "English",
+    "Tamil",
+    "Telugu",
+    "Kannada",
+    "Malayalam",
+    "Bengali",
+    "Marathi",
+    "Gujarati",
+    "Punjabi"
+   ],
+   "status": "Known",
+   "method": "JioHotstar FAQ language list; Punjabi from IPL 2026 coverage plan; Odia not listed",
+   "confidence": "High"
+  },
+  "floor_cpm": {
+   "value": 120,
+   "status": "Estimated",
+   "method": "75% of CPM used, rounded to ₹5; never above the given CPM",
+   "confidence": "Medium"
+  }
+ },
+ {
+  "property_id": "P02",
+  "name": "DramaBox",
+  "environments": "OTT",
+  "mau_used": 7350000,
+  "mau_basis": "as given",
+  "cpm_original": 155,
+  "cpm_used": 155,
+  "cpm_flag": "ok",
+  "india_status": "Global",
+  "india_confidence": "Low",
+  "india_evidence": "Short-drama app; publisher and India focus not verified",
+  "source_rows": "2",
+  "notes": "",
+  "platform": {
+   "value": [
+    "Android",
+    "iOS"
+   ],
+   "status": "Estimated",
+   "method": "Mobile-only short-drama app",
+   "confidence": "Medium"
+  },
+  "media_type": {
+   "value": [
+    "Video"
+   ],
+   "status": "Estimated",
+   "method": "Rule: OTT and CTV inventory is video; web inventory is display",
+   "confidence": "Medium"
+  },
+  "environment": {
+   "value": [
+    "App",
+    "OTT"
+   ],
+   "status": "Known",
+   "method": "Mapped from the input type (OTT = App + OTT)",
+   "confidence": "High"
+  },
+  "geography": {
+   "value": [
+    "National"
+   ],
+   "status": "Estimated",
+   "method": "Input MAU is India-wide; no state skew evidence found",
+   "confidence": "Medium"
+  },
+  "category": {
+   "value": [
+    "Entertainment"
+   ],
+   "status": "Estimated",
+   "method": "Short dramas",
+   "confidence": "High"
+  },
+  "languages": {
+   "value": [
+    "Hindi",
+    "English"
+   ],
+   "status": "Estimated",
+   "method": "Assumed Hindi and English for India",
+   "confidence": "Low"
+  },
+  "floor_cpm": {
+   "value": 115,
+   "status": "Estimated",
+   "method": "75% of CPM used, rounded to ₹5; never above the given CPM",
+   "confidence": "Medium"
+  }
+ },
+ {
+  "property_id": "P03",
+  "name": "Aaj Tak",
+  "environments": "OTT; Web/mWeb",
+  "mau_used": 70000000,
+  "mau_basis": "max of merged rows",
+  "cpm_original": 77,
+  "cpm_used": 77,
+  "cpm_flag": "ok",
+  "india_status": "India",
+  "india_confidence": "High",
+  "india_evidence": "Indian news brand (TV Today Network)",
+  "source_rows": "3; 30",
+  "notes": "merged Hindi News:Aaj Tak Live TV App (OTT, 15,000,000) + aajtak.in (Web, 70,000,000)",
+  "platform": {
+   "value": [
+    "Android",
+    "iOS",
+    "Web"
+   ],
+   "status": "Estimated",
+   "method": "News app on both stores plus aajtak.in",
+   "confidence": "High"
+  },
+  "media_type": {
+   "value": [
+    "Video",
+    "Display"
+   ],
+   "status": "Estimated",
+   "method": "Rule: OTT and CTV inventory is video; web inventory is display",
+   "confidence": "Medium"
+  },
+  "environment": {
+   "value": [
+    "App",
+    "OTT",
+    "Web/mWeb"
+   ],
+   "status": "Known",
+   "method": "Mapped from the input type (OTT = App + OTT)",
+   "confidence": "High"
+  },
+  "geography": {
+   "value": [
+    "National"
+   ],
+   "status": "Estimated",
+   "method": "Input MAU is India-wide; no state skew evidence found",
+   "confidence": "Medium"
+  },
+  "category": {
+   "value": [
+    "News"
+   ],
+   "status": "Estimated",
+   "method": "Publisher brand: Hindi news channel",
+   "confidence": "High"
+  },
+  "languages": {
+   "value": [
+    "Hindi"
+   ],
+   "status": "Known",
+   "method": "App Store listing 'Hindi News by Aaj Tak'; aajtak.in is the Hindi site",
+   "confidence": "High"
+  },
+  "floor_cpm": {
+   "value": 60,
+   "status": "Estimated",
+   "method": "75% of CPM used, rounded to ₹5; never above the given CPM",
+   "confidence": "Medium"
+  }
+ },
+ {
+  "property_id": "P04",
+  "name": "ZEE5",
+  "environments": "OTT; CTV",
+  "mau_used": 79000000,
+  "mau_basis": "max of merged rows",
+  "cpm_original": 185,
+  "cpm_used": 185,
+  "cpm_flag": "ok",
+  "india_status": "India",
+  "india_confidence": "High",
+  "india_evidence": "Indian streaming brand",
+  "source_rows": "4; 19",
+  "notes": "merged ZEE5: Movies, TV Shows, Series (OTT, 79,000,000) + ZEE5: Movies, TV Shows, Series (CTV, 7,500,000)",
+  "platform": {
+   "value": [
+    "Android",
+    "iOS",
+    "Web",
+    "CTV/Smart TV"
+   ],
+   "status": "Estimated",
+   "method": "Multi-platform OTT convention (apps, web, smart TV)",
+   "confidence": "Medium"
+  },
+  "media_type": {
+   "value": [
+    "Video"
+   ],
+   "status": "Estimated",
+   "method": "Rule: OTT and CTV inventory is video; web inventory is display",
+   "confidence": "Medium"
+  },
+  "environment": {
+   "value": [
+    "App",
+    "OTT",
+    "CTV"
+   ],
+   "status": "Known",
+   "method": "Mapped from the input type (OTT = App + OTT)",
+   "confidence": "High"
+  },
+  "geography": {
+   "value": [
+    "National"
+   ],
+   "status": "Estimated",
+   "method": "Input MAU is India-wide; no state skew evidence found",
+   "confidence": "Medium"
+  },
+  "category": {
+   "value": [
+    "Entertainment",
+    "Regional"
+   ],
+   "status": "Estimated",
+   "method": "Brand: general entertainment with strong regional catalogue",
+   "confidence": "Medium"
+  },
+  "languages": {
+   "value": [
+    "Hindi",
+    "English",
+    "Tamil",
+    "Telugu",
+    "Kannada",
+    "Malayalam",
+    "Bengali",
+    "Marathi",
+    "Gujarati",
+    "Punjabi",
+    "Odia"
+   ],
+   "status": "Estimated",
+   "method": "ZEE5 is marketed in 12 languages; mapped to the fixed 11-language list (Bhojpuri not in list)",
+   "confidence": "Medium"
+  },
+  "floor_cpm": {
+   "value": 140,
+   "status": "Estimated",
+   "method": "75% of CPM used, rounded to ₹5; never above the given CPM",
+   "confidence": "Medium"
+  }
+ },
+ {
+  "property_id": "P05",
+  "name": "Viki",
+  "environments": "OTT",
+  "mau_used": 800000,
+  "mau_basis": "as given",
+  "cpm_original": 180,
+  "cpm_used": 180,
+  "cpm_flag": "ok",
+  "india_status": "Global",
+  "india_confidence": "High",
+  "india_evidence": "Rakuten Viki, Singapore; Asian-drama focus, global audience",
+  "source_rows": "5",
+  "notes": "",
+  "platform": {
+   "value": [
+    "Android",
+    "iOS",
+    "Web",
+    "CTV/Smart TV"
+   ],
+   "status": "Estimated",
+   "method": "Multi-platform OTT convention",
+   "confidence": "Medium"
+  },
+  "media_type": {
+   "value": [
+    "Video"
+   ],
+   "status": "Estimated",
+   "method": "Rule: OTT and CTV inventory is video; web inventory is display",
+   "confidence": "Medium"
+  },
+  "environment": {
+   "value": [
+    "App",
+    "OTT"
+   ],
+   "status": "Known",
+   "method": "Mapped from the input type (OTT = App + OTT)",
+   "confidence": "High"
+  },
+  "geography": {
+   "value": [
+    "National"
+   ],
+   "status": "Estimated",
+   "method": "Input MAU is India-wide; no state skew evidence found",
+   "confidence": "Medium"
+  },
+  "category": {
+   "value": [
+    "Entertainment"
+   ],
+   "status": "Estimated",
+   "method": "Asian dramas",
+   "confidence": "High"
+  },
+  "languages": {
+   "value": [
+    "English"
+   ],
+   "status": "Estimated",
+   "method": "English interface and subtitles",
+   "confidence": "Low"
+  },
+  "floor_cpm": {
+   "value": 135,
+   "status": "Estimated",
+   "method": "75% of CPM used, rounded to ₹5; never above the given CPM",
+   "confidence": "Medium"
+  }
+ },
+ {
+  "property_id": "P06",
+  "name": "JioTV+",
+  "environments": "OTT; CTV",
+  "mau_used": 18000000,
+  "mau_basis": "max of merged rows",
+  "cpm_original": 160,
+  "cpm_used": 160,
+  "cpm_flag": "ok",
+  "india_status": "India",
+  "india_confidence": "High",
+  "india_evidence": "Jio Platforms; Indian app",
+  "source_rows": "6; 13",
+  "notes": "merged JioTV+: LiveTV & OTTs (OTT, 18,000,000) + Jiotv+ (CTV, 18,000,000)",
+  "platform": {
+   "value": [
+    "Android",
+    "iOS",
+    "CTV/Smart TV"
+   ],
+   "status": "Estimated",
+   "method": "Telecom OTT aggregator: mobile apps plus TV/STB",
+   "confidence": "Medium"
+  },
+  "media_type": {
+   "value": [
+    "Video"
+   ],
+   "status": "Estimated",
+   "method": "Rule: OTT and CTV inventory is video; web inventory is display",
+   "confidence": "Medium"
+  },
+  "environment": {
+   "value": [
+    "App",
+    "OTT",
+    "CTV"
+   ],
+   "status": "Known",
+   "method": "Mapped from the input type (OTT = App + OTT)",
+   "confidence": "High"
+  },
+  "geography": {
+   "value": [
+    "National"
+   ],
+   "status": "Estimated",
+   "method": "Input MAU is India-wide; no state skew evidence found",
+   "confidence": "Medium"
+  },
+  "category": {
+   "value": [
+    "Entertainment",
+    "News",
+    "Sports"
+   ],
+   "status": "Estimated",
+   "method": "Aggregates live TV across genres and OTT apps",
+   "confidence": "Medium"
+  },
+  "languages": {
+   "value": [
+    "Hindi",
+    "English",
+    "Tamil",
+    "Telugu",
+    "Kannada",
+    "Malayalam",
+    "Bengali",
+    "Marathi",
+    "Gujarati",
+    "Punjabi",
+    "Odia"
+   ],
+   "status": "Known",
+   "method": "App Store listing: 16+ languages; mapped to the fixed list",
+   "confidence": "High"
+  },
+  "floor_cpm": {
+   "value": 120,
+   "status": "Estimated",
+   "method": "75% of CPM used, rounded to ₹5; never above the given CPM",
+   "confidence": "Medium"
+  }
+ },
+ {
+  "property_id": "P07",
+  "name": "Sun NXT",
+  "environments": "OTT",
+  "mau_used": 12500000,
+  "mau_basis": "as given",
+  "cpm_original": 245,
+  "cpm_used": 245,
+  "cpm_flag": "ok",
+  "india_status": "India",
+  "india_confidence": "High",
+  "india_evidence": "Sun Network, Indian OTT",
+  "source_rows": "7",
+  "notes": "",
+  "platform": {
+   "value": [
+    "Android",
+    "iOS",
+    "Web",
+    "CTV/Smart TV"
+   ],
+   "status": "Estimated",
+   "method": "Multi-platform OTT convention",
+   "confidence": "Medium"
+  },
+  "media_type": {
+   "value": [
+    "Video"
+   ],
+   "status": "Estimated",
+   "method": "Rule: OTT and CTV inventory is video; web inventory is display",
+   "confidence": "Medium"
+  },
+  "environment": {
+   "value": [
+    "App",
+    "OTT"
+   ],
+   "status": "Known",
+   "method": "Mapped from the input type (OTT = App + OTT)",
+   "confidence": "High"
+  },
+  "geography": {
+   "value": [
+    "Tamil Nadu",
+    "Kerala",
+    "Andhra Pradesh",
+    "Telangana",
+    "Karnataka",
+    "Maharashtra"
+   ],
+   "status": "Estimated",
+   "method": "States where the catalogue's languages are official",
+   "confidence": "Medium"
+  },
+  "category": {
+   "value": [
+    "Entertainment",
+    "Regional"
+   ],
+   "status": "Estimated",
+   "method": "South Indian regional entertainment",
+   "confidence": "High"
+  },
+  "languages": {
+   "value": [
+    "Tamil",
+    "Malayalam",
+    "Telugu",
+    "Kannada",
+    "Marathi"
+   ],
+   "status": "Known",
+   "method": "Languages listed in Airtel Xstream partner description (Sept 2025)",
+   "confidence": "Medium"
+  },
+  "floor_cpm": {
+   "value": 185,
+   "status": "Estimated",
+   "method": "75% of CPM used, rounded to ₹5; never above the given CPM",
+   "confidence": "Medium"
+  }
+ },
+ {
+  "property_id": "P08",
+  "name": "Plex",
+  "environments": "OTT",
+  "mau_used": 200000,
+  "mau_basis": "as given",
+  "cpm_original": 265,
+  "cpm_used": 248,
+  "cpm_flag": "outlier",
+  "india_status": "Global",
+  "india_confidence": "High",
+  "india_evidence": "US-based global service; India MAU of 0.2M suggests marginal use",
+  "source_rows": "8",
+  "notes": "CPM outlier vs OTT median 155; capped at 248",
+  "platform": {
+   "value": [
+    "Android",
+    "iOS",
+    "Web",
+    "CTV/Smart TV"
+   ],
+   "status": "Estimated",
+   "method": "Multi-platform OTT convention",
+   "confidence": "Medium"
+  },
+  "media_type": {
+   "value": [
+    "Video"
+   ],
+   "status": "Estimated",
+   "method": "Rule: OTT and CTV inventory is video; web inventory is display",
+   "confidence": "Medium"
+  },
+  "environment": {
+   "value": [
+    "App",
+    "OTT"
+   ],
+   "status": "Known",
+   "method": "Mapped from the input type (OTT = App + OTT)",
+   "confidence": "High"
+  },
+  "geography": {
+   "value": [
+    "National"
+   ],
+   "status": "Estimated",
+   "method": "Input MAU is India-wide; no state skew evidence found",
+   "confidence": "Medium"
+  },
+  "category": {
+   "value": [
+    "Entertainment"
+   ],
+   "status": "Estimated",
+   "method": "Free movies and TV",
+   "confidence": "High"
+  },
+  "languages": {
+   "value": [
+    "English"
+   ],
+   "status": "Estimated",
+   "method": "Mostly English catalogue",
+   "confidence": "Medium"
+  },
+  "floor_cpm": {
+   "value": 185,
+   "status": "Estimated",
+   "method": "75% of CPM used, rounded to ₹5; never above the given CPM",
+   "confidence": "Medium"
+  }
+ },
+ {
+  "property_id": "P09",
+  "name": "Soda Reels",
+  "environments": "OTT",
+  "mau_used": 150000,
+  "mau_basis": "as given",
+  "cpm_original": 110,
+  "cpm_used": 110,
+  "cpm_flag": "ok",
+  "india_status": "Unverified",
+  "india_confidence": "Low",
+  "india_evidence": "No public India evidence found",
+  "source_rows": "9",
+  "notes": "",
+  "platform": {
+   "value": [
+    "Android",
+    "iOS"
+   ],
+   "status": "Estimated",
+   "method": "Mobile-only short-drama app",
+   "confidence": "Low"
+  },
+  "media_type": {
+   "value": [
+    "Video"
+   ],
+   "status": "Estimated",
+   "method": "Rule: OTT and CTV inventory is video; web inventory is display",
+   "confidence": "Medium"
+  },
+  "environment": {
+   "value": [
+    "App",
+    "OTT"
+   ],
+   "status": "Known",
+   "method": "Mapped from the input type (OTT = App + OTT)",
+   "confidence": "High"
+  },
+  "geography": {
+   "value": [
+    "National"
+   ],
+   "status": "Estimated",
+   "method": "Input MAU is India-wide; no state skew evidence found",
+   "confidence": "Medium"
+  },
+  "category": {
+   "value": [
+    "Entertainment"
+   ],
+   "status": "Estimated",
+   "method": "Short dramas",
+   "confidence": "Medium"
+  },
+  "languages": {
+   "value": [
+    "Hindi",
+    "English"
+   ],
+   "status": "Estimated",
+   "method": "Assumed Hindi and English for India",
+   "confidence": "Low"
+  },
+  "floor_cpm": {
+   "value": 80,
+   "status": "Estimated",
+   "method": "75% of CPM used, rounded to ₹5; never above the given CPM",
+   "confidence": "Medium"
+  }
+ },
+ {
+  "property_id": "P10",
+  "name": "Fun Drama",
+  "environments": "OTT",
+  "mau_used": 50000,
+  "mau_basis": "as given",
+  "cpm_original": 155,
+  "cpm_used": 155,
+  "cpm_flag": "ok",
+  "india_status": "Unverified",
+  "india_confidence": "Low",
+  "india_evidence": "No public India evidence found",
+  "source_rows": "10",
+  "notes": "",
+  "platform": {
+   "value": [
+    "Android",
+    "iOS"
+   ],
+   "status": "Estimated",
+   "method": "Mobile-only short-drama app",
+   "confidence": "Low"
+  },
+  "media_type": {
+   "value": [
+    "Video"
+   ],
+   "status": "Estimated",
+   "method": "Rule: OTT and CTV inventory is video; web inventory is display",
+   "confidence": "Medium"
+  },
+  "environment": {
+   "value": [
+    "App",
+    "OTT"
+   ],
+   "status": "Known",
+   "method": "Mapped from the input type (OTT = App + OTT)",
+   "confidence": "High"
+  },
+  "geography": {
+   "value": [
+    "National"
+   ],
+   "status": "Estimated",
+   "method": "Input MAU is India-wide; no state skew evidence found",
+   "confidence": "Medium"
+  },
+  "category": {
+   "value": [
+    "Entertainment"
+   ],
+   "status": "Estimated",
+   "method": "Short dramas",
+   "confidence": "Medium"
+  },
+  "languages": {
+   "value": [
+    "English",
+    "Hindi"
+   ],
+   "status": "Estimated",
+   "method": "Assumed English and Hindi",
+   "confidence": "Low"
+  },
+  "floor_cpm": {
+   "value": 115,
+   "status": "Estimated",
+   "method": "75% of CPM used, rounded to ₹5; never above the given CPM",
+   "confidence": "Medium"
+  }
+ },
+ {
+  "property_id": "P11",
+  "name": "Coolita",
+  "environments": "CTV",
+  "mau_used": 2000000,
+  "mau_basis": "as given",
+  "cpm_original": 205,
+  "cpm_used": 205,
+  "cpm_flag": "ok",
+  "india_status": "India",
+  "india_confidence": "Medium",
+  "india_evidence": "FAST on Coolita OS TVs from Croma, Thomson, Panasonic, Lloyd, Itel; 2M+ devices shipped in India (indiantelevision.com, digitaltveurope.com, Oct 2023)",
+  "source_rows": "11",
+  "notes": "MAU equals devices shipped; likely overstated",
+  "platform": {
+   "value": [
+    "CTV/Smart TV"
+   ],
+   "status": "Known",
+   "method": "Smart-TV operating system (Croma, Thomson, Panasonic, Lloyd, Itel)",
+   "confidence": "High"
+  },
+  "media_type": {
+   "value": [
+    "Video"
+   ],
+   "status": "Estimated",
+   "method": "Rule: OTT and CTV inventory is video; web inventory is display",
+   "confidence": "Medium"
+  },
+  "environment": {
+   "value": [
+    "CTV"
+   ],
+   "status": "Known",
+   "method": "Mapped from the input type (OTT = App + OTT)",
+   "confidence": "High"
+  },
+  "geography": {
+   "value": [
+    "National"
+   ],
+   "status": "Estimated",
+   "method": "Input MAU is India-wide; no state skew evidence found",
+   "confidence": "Medium"
+  },
+  "category": {
+   "value": [
+    "Entertainment"
+   ],
+   "status": "Estimated",
+   "method": "FAST channel bundle; lineup not itemised",
+   "confidence": "Low"
+  },
+  "languages": {
+   "value": [
+    "Hindi",
+    "English"
+   ],
+   "status": "Estimated",
+   "method": "Q Play+ channels (The Q, Sadhguru TV, BH Live) are Hindi and English",
+   "confidence": "Low"
+  },
+  "floor_cpm": {
+   "value": 155,
+   "status": "Estimated",
+   "method": "75% of CPM used, rounded to ₹5; never above the given CPM",
+   "confidence": "Medium"
+  }
+ },
+ {
+  "property_id": "P12",
+  "name": "BrowseHere",
+  "environments": "CTV",
+  "mau_used": 3000000,
+  "mau_basis": "as given",
+  "cpm_original": 220,
+  "cpm_used": 220,
+  "cpm_flag": "ok",
+  "india_status": "Unverified",
+  "india_confidence": "Low",
+  "india_evidence": "No public information found",
+  "source_rows": "14",
+  "notes": "",
+  "platform": {
+   "value": [
+    "CTV/Smart TV",
+    "Web"
+   ],
+   "status": "Estimated",
+   "method": "Name suggests browser on TV",
+   "confidence": "Low"
+  },
+  "media_type": {
+   "value": [
+    "Video"
+   ],
+   "status": "Estimated",
+   "method": "Rule: OTT and CTV inventory is video; web inventory is display",
+   "confidence": "Medium"
+  },
+  "environment": {
+   "value": [
+    "CTV"
+   ],
+   "status": "Known",
+   "method": "Mapped from the input type (OTT = App + OTT)",
+   "confidence": "High"
+  },
+  "geography": {
+   "value": [
+    "National"
+   ],
+   "status": "Estimated",
+   "method": "Input MAU is India-wide; no state skew evidence found",
+   "confidence": "Medium"
+  },
+  "category": {
+   "value": [
+    "Utilities"
+   ],
+   "status": "Estimated",
+   "method": "Browser product",
+   "confidence": "Low"
+  },
+  "languages": {
+   "value": [
+    "English"
+   ],
+   "status": "Estimated",
+   "method": "No language information",
+   "confidence": "Low"
+  },
+  "floor_cpm": {
+   "value": 165,
+   "status": "Estimated",
+   "method": "75% of CPM used, rounded to ₹5; never above the given CPM",
+   "confidence": "Medium"
+  }
+ },
+ {
+  "property_id": "P13",
+  "name": "TCL Channel",
+  "environments": "CTV",
+  "mau_used": 3500000,
+  "mau_basis": "as given",
+  "cpm_original": 220,
+  "cpm_used": 220,
+  "cpm_flag": "ok",
+  "india_status": "Global",
+  "india_confidence": "Medium",
+  "india_evidence": "TCL's global FAST service; TCL sells TVs in India but no India-specific channel evidence found",
+  "source_rows": "15",
+  "notes": "",
+  "platform": {
+   "value": [
+    "CTV/Smart TV"
+   ],
+   "status": "Known",
+   "method": "Pre-installed streaming channel on TCL TVs",
+   "confidence": "High"
+  },
+  "media_type": {
+   "value": [
+    "Video"
+   ],
+   "status": "Estimated",
+   "method": "Rule: OTT and CTV inventory is video; web inventory is display",
+   "confidence": "Medium"
+  },
+  "environment": {
+   "value": [
+    "CTV"
+   ],
+   "status": "Known",
+   "method": "Mapped from the input type (OTT = App + OTT)",
+   "confidence": "High"
+  },
+  "geography": {
+   "value": [
+    "National"
+   ],
+   "status": "Estimated",
+   "method": "Input MAU is India-wide; no state skew evidence found",
+   "confidence": "Medium"
+  },
+  "category": {
+   "value": [
+    "Entertainment"
+   ],
+   "status": "Estimated",
+   "method": "FAST bundle",
+   "confidence": "Medium"
+  },
+  "languages": {
+   "value": [
+    "English",
+    "Hindi"
+   ],
+   "status": "Estimated",
+   "method": "Assumed English and Hindi for India",
+   "confidence": "Low"
+  },
+  "floor_cpm": {
+   "value": 165,
+   "status": "Estimated",
+   "method": "75% of CPM used, rounded to ₹5; never above the given CPM",
+   "confidence": "Medium"
+  }
+ },
+ {
+  "property_id": "P14",
+  "name": "Jio Setup Box",
+  "environments": "CTV",
+  "mau_used": 15000000,
+  "mau_basis": "as given",
+  "cpm_original": 165,
+  "cpm_used": 165,
+  "cpm_flag": "ok",
+  "india_status": "India",
+  "india_confidence": "High",
+  "india_evidence": "Jio Platforms hardware",
+  "source_rows": "16",
+  "notes": "May overlap JioTV+; kept separate (hardware)",
+  "platform": {
+   "value": [
+    "CTV/Smart TV"
+   ],
+   "status": "Estimated",
+   "method": "Set-top box hardware",
+   "confidence": "High"
+  },
+  "media_type": {
+   "value": [
+    "Video"
+   ],
+   "status": "Estimated",
+   "method": "Rule: OTT and CTV inventory is video; web inventory is display",
+   "confidence": "Medium"
+  },
+  "environment": {
+   "value": [
+    "CTV"
+   ],
+   "status": "Known",
+   "method": "Mapped from the input type (OTT = App + OTT)",
+   "confidence": "High"
+  },
+  "geography": {
+   "value": [
+    "National"
+   ],
+   "status": "Estimated",
+   "method": "Input MAU is India-wide; no state skew evidence found",
+   "confidence": "Medium"
+  },
+  "category": {
+   "value": [
+    "Entertainment",
+    "News",
+    "Sports"
+   ],
+   "status": "Estimated",
+   "method": "Jio ecosystem bundles live TV, news and sports",
+   "confidence": "Medium"
+  },
+  "languages": {
+   "value": [
+    "Hindi",
+    "English",
+    "Tamil",
+    "Telugu",
+    "Kannada",
+    "Malayalam",
+    "Bengali",
+    "Marathi",
+    "Gujarati",
+    "Punjabi",
+    "Odia"
+   ],
+   "status": "Estimated",
+   "method": "Jio TV ecosystem carries 16+ languages (JioTV listing); assumed for the box",
+   "confidence": "Medium"
+  },
+  "floor_cpm": {
+   "value": 125,
+   "status": "Estimated",
+   "method": "75% of CPM used, rounded to ₹5; never above the given CPM",
+   "confidence": "Medium"
+  }
+ },
+ {
+  "property_id": "P15",
+  "name": "Xiaomi TV+",
+  "environments": "CTV",
+  "mau_used": 5846400,
+  "mau_basis": "as given",
+  "cpm_original": 245,
+  "cpm_used": 245,
+  "cpm_flag": "ok",
+  "india_status": "India",
+  "india_confidence": "Medium",
+  "india_evidence": "Xiaomi TV+ runs on Xiaomi TVs sold in India; India-specific channel lineup not checked",
+  "source_rows": "17",
+  "notes": "Unusually precise user count; verify",
+  "platform": {
+   "value": [
+    "CTV/Smart TV"
+   ],
+   "status": "Estimated",
+   "method": "Runs on Xiaomi smart TVs",
+   "confidence": "Medium"
+  },
+  "media_type": {
+   "value": [
+    "Video"
+   ],
+   "status": "Estimated",
+   "method": "Rule: OTT and CTV inventory is video; web inventory is display",
+   "confidence": "Medium"
+  },
+  "environment": {
+   "value": [
+    "CTV"
+   ],
+   "status": "Known",
+   "method": "Mapped from the input type (OTT = App + OTT)",
+   "confidence": "High"
+  },
+  "geography": {
+   "value": [
+    "National"
+   ],
+   "status": "Estimated",
+   "method": "Input MAU is India-wide; no state skew evidence found",
+   "confidence": "Medium"
+  },
+  "category": {
+   "value": [
+    "Entertainment"
+   ],
+   "status": "Estimated",
+   "method": "FAST/live TV aggregator",
+   "confidence": "Medium"
+  },
+  "languages": {
+   "value": [
+    "Hindi",
+    "English"
+   ],
+   "status": "Estimated",
+   "method": "Default for national FAST services with no language disclosure",
+   "confidence": "Low"
+  },
+  "floor_cpm": {
+   "value": 185,
+   "status": "Estimated",
+   "method": "75% of CPM used, rounded to ₹5; never above the given CPM",
+   "confidence": "Medium"
+  }
+ },
+ {
+  "property_id": "P16",
+  "name": "Samsung TV Plus",
+  "environments": "CTV",
+  "mau_used": 8000000,
+  "mau_basis": "as given",
+  "cpm_original": 330,
+  "cpm_used": 276,
+  "cpm_flag": "outlier",
+  "india_status": "India",
+  "india_confidence": "High",
+  "india_evidence": "Launched in India Mar 2021; 180+ channels, 14 languages (news.samsung.com/in, Apr 2026)",
+  "source_rows": "18",
+  "notes": "CPM outlier vs CTV median 220; capped at 276",
+  "platform": {
+   "value": [
+    "CTV/Smart TV"
+   ],
+   "status": "Known",
+   "method": "Pre-installed on Samsung Smart TVs",
+   "confidence": "High"
+  },
+  "media_type": {
+   "value": [
+    "Video"
+   ],
+   "status": "Estimated",
+   "method": "Rule: OTT and CTV inventory is video; web inventory is display",
+   "confidence": "Medium"
+  },
+  "environment": {
+   "value": [
+    "CTV"
+   ],
+   "status": "Known",
+   "method": "Mapped from the input type (OTT = App + OTT)",
+   "confidence": "High"
+  },
+  "geography": {
+   "value": [
+    "National"
+   ],
+   "status": "Estimated",
+   "method": "Input MAU is India-wide; no state skew evidence found",
+   "confidence": "Medium"
+  },
+  "category": {
+   "value": [
+    "Entertainment",
+    "News",
+    "Music"
+   ],
+   "status": "Estimated",
+   "method": "FAST lineup includes Aaj Tak HD, India TV and B4U Music",
+   "confidence": "Medium"
+  },
+  "languages": {
+   "value": [
+    "Hindi",
+    "English",
+    "Tamil",
+    "Telugu",
+    "Kannada",
+    "Malayalam",
+    "Bengali",
+    "Marathi"
+   ],
+   "status": "Estimated",
+   "method": "Samsung states 14 languages across 180+ channels; list not published, so the main Indian languages are assumed",
+   "confidence": "Low"
+  },
+  "floor_cpm": {
+   "value": 205,
+   "status": "Estimated",
+   "method": "75% of CPM used, rounded to ₹5; never above the given CPM",
+   "confidence": "Medium"
+  }
+ },
+ {
+  "property_id": "P17",
+  "name": "MovieArk",
+  "environments": "CTV",
+  "mau_used": 1245600,
+  "mau_basis": "as given",
+  "cpm_original": 220,
+  "cpm_used": 220,
+  "cpm_flag": "ok",
+  "india_status": "Unverified",
+  "india_confidence": "Low",
+  "india_evidence": "Developer FALCON GLOBAL TECH; no India evidence found",
+  "source_rows": "20",
+  "notes": "Unusually precise user count; verify",
+  "platform": {
+   "value": [
+    "Android",
+    "CTV/Smart TV"
+   ],
+   "status": "Estimated",
+   "method": "Android app listing",
+   "confidence": "Low"
+  },
+  "media_type": {
+   "value": [
+    "Video"
+   ],
+   "status": "Estimated",
+   "method": "Rule: OTT and CTV inventory is video; web inventory is display",
+   "confidence": "Medium"
+  },
+  "environment": {
+   "value": [
+    "CTV"
+   ],
+   "status": "Known",
+   "method": "Mapped from the input type (OTT = App + OTT)",
+   "confidence": "High"
+  },
+  "geography": {
+   "value": [
+    "National"
+   ],
+   "status": "Estimated",
+   "method": "Input MAU is India-wide; no state skew evidence found",
+   "confidence": "Medium"
+  },
+  "category": {
+   "value": [
+    "Entertainment"
+   ],
+   "status": "Estimated",
+   "method": "Free movies",
+   "confidence": "Medium"
+  },
+  "languages": {
+   "value": [
+    "English",
+    "Hindi"
+   ],
+   "status": "Estimated",
+   "method": "Assumed English and Hindi",
+   "confidence": "Low"
+  },
+  "floor_cpm": {
+   "value": 165,
+   "status": "Estimated",
+   "method": "75% of CPM used, rounded to ₹5; never above the given CPM",
+   "confidence": "Medium"
+  }
+ },
+ {
+  "property_id": "P18",
+  "name": "Moneycontrol",
+  "environments": "Web/mWeb",
+  "mau_used": 44860000,
+  "mau_basis": "as given",
+  "cpm_original": 85,
+  "cpm_used": 85,
+  "cpm_flag": "ok",
+  "india_status": "India",
+  "india_confidence": "High",
+  "india_evidence": "Indian finance site",
+  "source_rows": "21",
+  "notes": "",
+  "platform": {
+   "value": [
+    "Web"
+   ],
+   "status": "Estimated",
+   "method": "Website row",
+   "confidence": "High"
+  },
+  "media_type": {
+   "value": [
+    "Display"
+   ],
+   "status": "Estimated",
+   "method": "Rule: OTT and CTV inventory is video; web inventory is display",
+   "confidence": "Medium"
+  },
+  "environment": {
+   "value": [
+    "Web/mWeb"
+   ],
+   "status": "Known",
+   "method": "Mapped from the input type (OTT = App + OTT)",
+   "confidence": "High"
+  },
+  "geography": {
+   "value": [
+    "National"
+   ],
+   "status": "Estimated",
+   "method": "Input MAU is India-wide; no state skew evidence found",
+   "confidence": "Medium"
+  },
+  "category": {
+   "value": [
+    "Finance",
+    "News"
+   ],
+   "status": "Estimated",
+   "method": "Markets and business news site",
+   "confidence": "High"
+  },
+  "languages": {
+   "value": [
+    "English"
+   ],
+   "status": "Estimated",
+   "method": "English-language site; Hindi edition is a separate domain",
+   "confidence": "Medium"
+  },
+  "floor_cpm": {
+   "value": 65,
+   "status": "Estimated",
+   "method": "75% of CPM used, rounded to ₹5; never above the given CPM",
+   "confidence": "Medium"
+  }
+ },
+ {
+  "property_id": "P19",
+  "name": "NewsBytes",
+  "environments": "Web/mWeb",
+  "mau_used": 15000000,
+  "mau_basis": "as given",
+  "cpm_original": 80,
+  "cpm_used": 80,
+  "cpm_flag": "ok",
+  "india_status": "India",
+  "india_confidence": "High",
+  "india_evidence": "Indian news app and site",
+  "source_rows": "22",
+  "notes": "",
+  "platform": {
+   "value": [
+    "Web"
+   ],
+   "status": "Estimated",
+   "method": "Website row",
+   "confidence": "High"
+  },
+  "media_type": {
+   "value": [
+    "Display"
+   ],
+   "status": "Estimated",
+   "method": "Rule: OTT and CTV inventory is video; web inventory is display",
+   "confidence": "Medium"
+  },
+  "environment": {
+   "value": [
+    "Web/mWeb"
+   ],
+   "status": "Known",
+   "method": "Mapped from the input type (OTT = App + OTT)",
+   "confidence": "High"
+  },
+  "geography": {
+   "value": [
+    "National"
+   ],
+   "status": "Estimated",
+   "method": "Input MAU is India-wide; no state skew evidence found",
+   "confidence": "Medium"
+  },
+  "category": {
+   "value": [
+    "News"
+   ],
+   "status": "Estimated",
+   "method": "Short-news publisher",
+   "confidence": "High"
+  },
+  "languages": {
+   "value": [
+    "English",
+    "Hindi"
+   ],
+   "status": "Estimated",
+   "method": "Site and app publish in English and Hindi",
+   "confidence": "Medium"
+  },
+  "floor_cpm": {
+   "value": 60,
+   "status": "Estimated",
+   "method": "75% of CPM used, rounded to ₹5; never above the given CPM",
+   "confidence": "Medium"
+  }
+ },
+ {
+  "property_id": "P20",
+  "name": "Cricbuzz",
+  "environments": "Web/mWeb",
+  "mau_used": 60000000,
+  "mau_basis": "as given",
+  "cpm_original": 70,
+  "cpm_used": 70,
+  "cpm_flag": "ok",
+  "india_status": "India",
+  "india_confidence": "High",
+  "india_evidence": "Indian cricket site",
+  "source_rows": "23",
+  "notes": "",
+  "platform": {
+   "value": [
+    "Web"
+   ],
+   "status": "Estimated",
+   "method": "Website row",
+   "confidence": "High"
+  },
+  "media_type": {
+   "value": [
+    "Display"
+   ],
+   "status": "Estimated",
+   "method": "Rule: OTT and CTV inventory is video; web inventory is display",
+   "confidence": "Medium"
+  },
+  "environment": {
+   "value": [
+    "Web/mWeb"
+   ],
+   "status": "Known",
+   "method": "Mapped from the input type (OTT = App + OTT)",
+   "confidence": "High"
+  },
+  "geography": {
+   "value": [
+    "National"
+   ],
+   "status": "Estimated",
+   "method": "Input MAU is India-wide; no state skew evidence found",
+   "confidence": "Medium"
+  },
+  "category": {
+   "value": [
+    "Sports"
+   ],
+   "status": "Estimated",
+   "method": "Cricket scores and news",
+   "confidence": "High"
+  },
+  "languages": {
+   "value": [
+    "English",
+    "Hindi"
+   ],
+   "status": "Estimated",
+   "method": "English and Hindi editions",
+   "confidence": "Medium"
+  },
+  "floor_cpm": {
+   "value": 50,
+   "status": "Estimated",
+   "method": "75% of CPM used, rounded to ₹5; never above the given CPM",
+   "confidence": "Medium"
+  }
+ },
+ {
+  "property_id": "P21",
+  "name": "Navbharat Times",
+  "environments": "Web/mWeb",
+  "mau_used": 40000000,
+  "mau_basis": "as given",
+  "cpm_original": 70,
+  "cpm_used": 70,
+  "cpm_flag": "ok",
+  "india_status": "India",
+  "india_confidence": "High",
+  "india_evidence": "Times Group Hindi news",
+  "source_rows": "24",
+  "notes": "",
+  "platform": {
+   "value": [
+    "Web"
+   ],
+   "status": "Estimated",
+   "method": "Website row",
+   "confidence": "High"
+  },
+  "media_type": {
+   "value": [
+    "Display"
+   ],
+   "status": "Estimated",
+   "method": "Rule: OTT and CTV inventory is video; web inventory is display",
+   "confidence": "Medium"
+  },
+  "environment": {
+   "value": [
+    "Web/mWeb"
+   ],
+   "status": "Known",
+   "method": "Mapped from the input type (OTT = App + OTT)",
+   "confidence": "High"
+  },
+  "geography": {
+   "value": [
+    "National"
+   ],
+   "status": "Estimated",
+   "method": "Input MAU is India-wide; no state skew evidence found",
+   "confidence": "Medium"
+  },
+  "category": {
+   "value": [
+    "News"
+   ],
+   "status": "Estimated",
+   "method": "Times Group Hindi newspaper",
+   "confidence": "High"
+  },
+  "languages": {
+   "value": [
+    "Hindi"
+   ],
+   "status": "Estimated",
+   "method": "Hindi newspaper",
+   "confidence": "High"
+  },
+  "floor_cpm": {
+   "value": 50,
+   "status": "Estimated",
+   "method": "75% of CPM used, rounded to ₹5; never above the given CPM",
+   "confidence": "Medium"
+  }
+ },
+ {
+  "property_id": "P22",
+  "name": "LearnCBSE",
+  "environments": "Web/mWeb",
+  "mau_used": 10000000,
+  "mau_basis": "as given",
+  "cpm_original": 70,
+  "cpm_used": 70,
+  "cpm_flag": "ok",
+  "india_status": "India",
+  "india_confidence": "High",
+  "india_evidence": "Indian CBSE education site",
+  "source_rows": "25",
+  "notes": "",
+  "platform": {
+   "value": [
+    "Web"
+   ],
+   "status": "Estimated",
+   "method": "Website row",
+   "confidence": "High"
+  },
+  "media_type": {
+   "value": [
+    "Display"
+   ],
+   "status": "Estimated",
+   "method": "Rule: OTT and CTV inventory is video; web inventory is display",
+   "confidence": "Medium"
+  },
+  "environment": {
+   "value": [
+    "Web/mWeb"
+   ],
+   "status": "Known",
+   "method": "Mapped from the input type (OTT = App + OTT)",
+   "confidence": "High"
+  },
+  "geography": {
+   "value": [
+    "National"
+   ],
+   "status": "Estimated",
+   "method": "Input MAU is India-wide; no state skew evidence found",
+   "confidence": "Medium"
+  },
+  "category": {
+   "value": [
+    "Education"
+   ],
+   "status": "Estimated",
+   "method": "CBSE study material",
+   "confidence": "High"
+  },
+  "languages": {
+   "value": [
+    "English",
+    "Hindi"
+   ],
+   "status": "Estimated",
+   "method": "English material with Hindi-medium solutions",
+   "confidence": "Low"
+  },
+  "floor_cpm": {
+   "value": 50,
+   "status": "Estimated",
+   "method": "75% of CPM used, rounded to ₹5; never above the given CPM",
+   "confidence": "Medium"
+  }
+ },
+ {
+  "property_id": "P23",
+  "name": "Hindustan Times",
+  "environments": "Web/mWeb",
+  "mau_used": 60000000,
+  "mau_basis": "as given",
+  "cpm_original": 70,
+  "cpm_used": 70,
+  "cpm_flag": "ok",
+  "india_status": "India",
+  "india_confidence": "High",
+  "india_evidence": "Indian English news",
+  "source_rows": "26",
+  "notes": "",
+  "platform": {
+   "value": [
+    "Web"
+   ],
+   "status": "Estimated",
+   "method": "Website row",
+   "confidence": "High"
+  },
+  "media_type": {
+   "value": [
+    "Display"
+   ],
+   "status": "Estimated",
+   "method": "Rule: OTT and CTV inventory is video; web inventory is display",
+   "confidence": "Medium"
+  },
+  "environment": {
+   "value": [
+    "Web/mWeb"
+   ],
+   "status": "Known",
+   "method": "Mapped from the input type (OTT = App + OTT)",
+   "confidence": "High"
+  },
+  "geography": {
+   "value": [
+    "National"
+   ],
+   "status": "Estimated",
+   "method": "Input MAU is India-wide; no state skew evidence found",
+   "confidence": "Medium"
+  },
+  "category": {
+   "value": [
+    "News"
+   ],
+   "status": "Estimated",
+   "method": "English national newspaper",
+   "confidence": "High"
+  },
+  "languages": {
+   "value": [
+    "English"
+   ],
+   "status": "Estimated",
+   "method": "English newspaper",
+   "confidence": "High"
+  },
+  "floor_cpm": {
+   "value": 50,
+   "status": "Estimated",
+   "method": "75% of CPM used, rounded to ₹5; never above the given CPM",
+   "confidence": "Medium"
+  }
+ },
+ {
+  "property_id": "P24",
+  "name": "Live Hindustan",
+  "environments": "Web/mWeb",
+  "mau_used": 45000000,
+  "mau_basis": "as given",
+  "cpm_original": 70,
+  "cpm_used": 70,
+  "cpm_flag": "ok",
+  "india_status": "India",
+  "india_confidence": "High",
+  "india_evidence": "Indian Hindi news",
+  "source_rows": "27",
+  "notes": "",
+  "platform": {
+   "value": [
+    "Web"
+   ],
+   "status": "Estimated",
+   "method": "Website row",
+   "confidence": "High"
+  },
+  "media_type": {
+   "value": [
+    "Display"
+   ],
+   "status": "Estimated",
+   "method": "Rule: OTT and CTV inventory is video; web inventory is display",
+   "confidence": "Medium"
+  },
+  "environment": {
+   "value": [
+    "Web/mWeb"
+   ],
+   "status": "Known",
+   "method": "Mapped from the input type (OTT = App + OTT)",
+   "confidence": "High"
+  },
+  "geography": {
+   "value": [
+    "National"
+   ],
+   "status": "Estimated",
+   "method": "Input MAU is India-wide; no state skew evidence found",
+   "confidence": "Medium"
+  },
+  "category": {
+   "value": [
+    "News"
+   ],
+   "status": "Estimated",
+   "method": "Hindi newspaper site (HT Media)",
+   "confidence": "High"
+  },
+  "languages": {
+   "value": [
+    "Hindi"
+   ],
+   "status": "Estimated",
+   "method": "Hindi newspaper",
+   "confidence": "High"
+  },
+  "floor_cpm": {
+   "value": 50,
+   "status": "Estimated",
+   "method": "75% of CPM used, rounded to ₹5; never above the given CPM",
+   "confidence": "Medium"
+  }
+ },
+ {
+  "property_id": "P25",
+  "name": "Jagran",
+  "environments": "Web/mWeb",
+  "mau_used": 50000000,
+  "mau_basis": "as given",
+  "cpm_original": 70,
+  "cpm_used": 70,
+  "cpm_flag": "ok",
+  "india_status": "India",
+  "india_confidence": "High",
+  "india_evidence": "Indian Hindi news",
+  "source_rows": "28",
+  "notes": "",
+  "platform": {
+   "value": [
+    "Web"
+   ],
+   "status": "Estimated",
+   "method": "Website row",
+   "confidence": "High"
+  },
+  "media_type": {
+   "value": [
+    "Display"
+   ],
+   "status": "Estimated",
+   "method": "Rule: OTT and CTV inventory is video; web inventory is display",
+   "confidence": "Medium"
+  },
+  "environment": {
+   "value": [
+    "Web/mWeb"
+   ],
+   "status": "Known",
+   "method": "Mapped from the input type (OTT = App + OTT)",
+   "confidence": "High"
+  },
+  "geography": {
+   "value": [
+    "National"
+   ],
+   "status": "Estimated",
+   "method": "Input MAU is India-wide; no state skew evidence found",
+   "confidence": "Medium"
+  },
+  "category": {
+   "value": [
+    "News"
+   ],
+   "status": "Estimated",
+   "method": "Hindi newspaper",
+   "confidence": "High"
+  },
+  "languages": {
+   "value": [
+    "Hindi"
+   ],
+   "status": "Estimated",
+   "method": "Hindi newspaper",
+   "confidence": "High"
+  },
+  "floor_cpm": {
+   "value": 50,
+   "status": "Estimated",
+   "method": "75% of CPM used, rounded to ₹5; never above the given CPM",
+   "confidence": "Medium"
+  }
+ },
+ {
+  "property_id": "P26",
+  "name": "Eenadu",
+  "environments": "Web/mWeb",
+  "mau_used": 20000000,
+  "mau_basis": "as given",
+  "cpm_original": 70,
+  "cpm_used": 70,
+  "cpm_flag": "ok",
+  "india_status": "India",
+  "india_confidence": "High",
+  "india_evidence": "Indian Telugu news",
+  "source_rows": "29",
+  "notes": "",
+  "platform": {
+   "value": [
+    "Web"
+   ],
+   "status": "Estimated",
+   "method": "Website row",
+   "confidence": "High"
+  },
+  "media_type": {
+   "value": [
+    "Display"
+   ],
+   "status": "Estimated",
+   "method": "Rule: OTT and CTV inventory is video; web inventory is display",
+   "confidence": "Medium"
+  },
+  "environment": {
+   "value": [
+    "Web/mWeb"
+   ],
+   "status": "Known",
+   "method": "Mapped from the input type (OTT = App + OTT)",
+   "confidence": "High"
+  },
+  "geography": {
+   "value": [
+    "Andhra Pradesh",
+    "Telangana"
+   ],
+   "status": "Estimated",
+   "method": "Telugu-speaking states",
+   "confidence": "High"
+  },
+  "category": {
+   "value": [
+    "News",
+    "Regional"
+   ],
+   "status": "Estimated",
+   "method": "Telugu newspaper",
+   "confidence": "High"
+  },
+  "languages": {
+   "value": [
+    "Telugu"
+   ],
+   "status": "Estimated",
+   "method": "Telugu newspaper",
+   "confidence": "High"
+  },
+  "floor_cpm": {
+   "value": 50,
+   "status": "Estimated",
+   "method": "75% of CPM used, rounded to ₹5; never above the given CPM",
+   "confidence": "Medium"
+  }
+ }
+]

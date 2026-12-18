@@ -1,0 +1,5658 @@
+[
+ {
+  "property_id": "P01",
+  "name": "JioHotstar",
+  "environments": "OTT; CTV",
+  "mau_used": 350000000,
+  "mau_basis": "max of merged rows",
+  "cpm_original": 161,
+  "cpm_used": 161,
+  "cpm_flag": "ok",
+  "india_status": "India",
+  "india_confidence": "High",
+  "india_evidence": "Indian streaming brand",
+  "source_rows": "1; 12",
+  "notes": "merged JioHotstar (OTT, 350,000,000) + JioHotstar (CTV, 35,000,000)",
+  "platform": {
+   "value": [
+    "Android",
+    "iOS",
+    "Web",
+    "CTV/Smart TV"
+   ],
+   "status": "Known",
+   "method": "JioStar launch release (mobile + Connected TV) and JioHotstar FAQ (website login)",
+   "confidence": "High"
+  },
+  "media_type": {
+   "value": [
+    "Video"
+   ],
+   "status": "Estimated",
+   "method": "Rule: OTT and CTV inventory is video; web inventory is display",
+   "confidence": "Medium"
+  },
+  "environment": {
+   "value": [
+    "App",
+    "OTT",
+    "CTV"
+   ],
+   "status": "Known",
+   "method": "Mapped from the input type (OTT = App + OTT)",
+   "confidence": "High"
+  },
+  "geography": {
+   "value": [
+    "National"
+   ],
+   "status": "Estimated",
+   "method": "Input MAU is India-wide; no state skew evidence found",
+   "confidence": "Medium"
+  },
+  "category": {
+   "value": [
+    "Entertainment",
+    "Sports"
+   ],
+   "status": "Estimated",
+   "method": "Brand: general entertainment plus live cricket",
+   "confidence": "High"
+  },
+  "languages": {
+   "value": [
+    "Hindi",
+    "English",
+    "Tamil",
+    "Telugu",
+    "Kannada",
+    "Malayalam",
+    "Bengali",
+    "Marathi",
+    "Gujarati",
+    "Punjabi"
+   ],
+   "status": "Known",
+   "method": "JioHotstar FAQ language list; Punjabi from IPL 2026 coverage plan; Odia not listed",
+   "confidence": "High"
+  },
+  "floor_cpm": {
+   "value": 120,
+   "status": "Estimated",
+   "method": "75% of CPM used, rounded to ₹5; never above the given CPM",
+   "confidence": "Medium"
+  },
+  "gender": {
+   "value": {
+    "pct": {
+     "male": 56.9,
+     "female": 35.1,
+     "unknown": 8.0
+    },
+    "counts": {
+     "male": 199150000,
+     "female": 122850000,
+     "unknown": 28000000
+    }
+   },
+   "status": "Estimated",
+   "method": "Archetype (Ent_OTT, Sports, Ent_CTV) with brand prior, shrunk toward India internet baseline (weight 0.37); unknown share 8% for shared or logged-out use",
+   "confidence": "Medium"
+  },
+  "age": {
+   "value": {
+    "pct": {
+     "18-24": 20.3,
+     "25-34": 32.0,
+     "35-44": 24.1,
+     "45-54": 14.0,
+     "55+": 9.6
+    },
+    "counts": {
+     "18-24": 71050000,
+     "25-34": 112000000,
+     "35-44": 84350000,
+     "45-54": 49000000,
+     "55+": 33600000
+    }
+   },
+   "status": "Estimated",
+   "method": "Archetype (Ent_OTT, Sports, Ent_CTV) with brand prior, shrunk toward India internet baseline (weight 0.37); describes users 18+",
+   "confidence": "Medium"
+  },
+  "income": {
+   "value": {
+    "pct": {
+     "Premium": 10.1,
+     "Upper-Middle": 19.4,
+     "Middle": 32.5,
+     "Lower-Middle": 23.9,
+     "Value": 14.1
+    },
+    "counts": {
+     "Premium": 35350000,
+     "Upper-Middle": 67900000,
+     "Middle": 113750000,
+     "Lower-Middle": 83650000,
+     "Value": 49350000
+    }
+   },
+   "status": "Estimated",
+   "method": "Environment benchmark (OTT_paid), CPM-tier shift +0.04, language adjustment, shrunk toward baseline",
+   "confidence": "Low"
+  },
+  "affinities": {
+   "value": [
+    "Cricket fans",
+    "Movie buffs"
+   ],
+   "status": "Estimated",
+   "method": "Rules from category and audience mix (e.g. Young parents: 35-44 >= 24% and female >= 40%)",
+   "confidence": "Low"
+  },
+  "metro_share": {
+   "value": 0.282,
+   "status": "Estimated",
+   "confidence": "Low",
+   "method": "Affluence-based metro share (Premium + Upper-Middle = 30%) with language factor x1.0; no first-party location data"
+  },
+  "metro_split": {
+   "value": {
+    "pct": {
+     "Mumbai": 16.4,
+     "Delhi": 21.2,
+     "Bengaluru": 13.7,
+     "Hyderabad": 8.8,
+     "Chennai": 9.3,
+     "Pune": 7.2,
+     "Kolkata": 14.7,
+     "Ahmedabad": 8.7
+    },
+    "counts": {
+     "Mumbai": 16186800,
+     "Delhi": 20924400,
+     "Bengaluru": 13521900,
+     "Hyderabad": 8685600,
+     "Chennai": 9179100,
+     "Pune": 7106400,
+     "Kolkata": 14508900,
+     "Ahmedabad": 8586900
+    }
+   },
+   "status": "Estimated",
+   "confidence": "Low",
+   "method": "Metro population weights x share of each metro's users who use the property's languages"
+  },
+  "state_split": {
+   "value": {
+    "pct": {
+     "Uttar Pradesh": 13.5,
+     "Maharashtra": 9.7,
+     "Bihar": 5.6,
+     "West Bengal": 6.5,
+     "Tamil Nadu": 6.6,
+     "Karnataka": 4.9,
+     "Gujarat": 5.5,
+     "Rajasthan": 5.4,
+     "Madhya Pradesh": 5.5,
+     "Andhra Pradesh": 4.8,
+     "Telangana": 3.5,
+     "Kerala": 3.9,
+     "Delhi": 3.2,
+     "Punjab": 2.2,
+     "Odisha": 0.9,
+     "Other states": 18.3
+    },
+    "counts": {
+     "Uttar Pradesh": 47250000,
+     "Maharashtra": 33950000,
+     "Bihar": 19600000,
+     "West Bengal": 22750000,
+     "Tamil Nadu": 23100000,
+     "Karnataka": 17150000,
+     "Gujarat": 19250000,
+     "Rajasthan": 18900000,
+     "Madhya Pradesh": 19250000,
+     "Andhra Pradesh": 16800000,
+     "Telangana": 12250000,
+     "Kerala": 13650000,
+     "Delhi": 11200000,
+     "Punjab": 7700000,
+     "Odisha": 3150000,
+     "Other states": 64050000
+    }
+   },
+   "status": "Estimated",
+   "confidence": "Low",
+   "method": "State internet-user share x language fit, normalised to the property's MAU"
+  }
+ },
+ {
+  "property_id": "P02",
+  "name": "DramaBox",
+  "environments": "OTT",
+  "mau_used": 7350000,
+  "mau_basis": "as given",
+  "cpm_original": 155,
+  "cpm_used": 155,
+  "cpm_flag": "ok",
+  "india_status": "Global",
+  "india_confidence": "Low",
+  "india_evidence": "Short-drama app; publisher and India focus not verified",
+  "source_rows": "2",
+  "notes": "",
+  "platform": {
+   "value": [
+    "Android",
+    "iOS"
+   ],
+   "status": "Estimated",
+   "method": "Mobile-only short-drama app",
+   "confidence": "Medium"
+  },
+  "media_type": {
+   "value": [
+    "Video"
+   ],
+   "status": "Estimated",
+   "method": "Rule: OTT and CTV inventory is video; web inventory is display",
+   "confidence": "Medium"
+  },
+  "environment": {
+   "value": [
+    "App",
+    "OTT"
+   ],
+   "status": "Known",
+   "method": "Mapped from the input type (OTT = App + OTT)",
+   "confidence": "High"
+  },
+  "geography": {
+   "value": [
+    "National"
+   ],
+   "status": "Estimated",
+   "method": "Input MAU is India-wide; no state skew evidence found",
+   "confidence": "Medium"
+  },
+  "category": {
+   "value": [
+    "Entertainment"
+   ],
+   "status": "Estimated",
+   "method": "Short dramas",
+   "confidence": "High"
+  },
+  "languages": {
+   "value": [
+    "Hindi",
+    "English"
+   ],
+   "status": "Estimated",
+   "method": "Assumed Hindi and English for India",
+   "confidence": "Low"
+  },
+  "floor_cpm": {
+   "value": 115,
+   "status": "Estimated",
+   "method": "75% of CPM used, rounded to ₹5; never above the given CPM",
+   "confidence": "Medium"
+  },
+  "gender": {
+   "value": {
+    "pct": {
+     "male": 35.0,
+     "female": 61.0,
+     "unknown": 4.0
+    },
+    "counts": {
+     "male": 2572500,
+     "female": 4483500,
+     "unknown": 294000
+    }
+   },
+   "status": "Estimated",
+   "method": "Archetype (Drama) with brand prior, shrunk toward India internet baseline (weight 0.08); unknown share 4% for shared or logged-out use",
+   "confidence": "Medium"
+  },
+  "age": {
+   "value": {
+    "pct": {
+     "18-24": 22.0,
+     "25-34": 33.8,
+     "35-44": 23.9,
+     "45-54": 13.1,
+     "55+": 7.2
+    },
+    "counts": {
+     "18-24": 1617000,
+     "25-34": 2484300,
+     "35-44": 1756650,
+     "45-54": 962850,
+     "55+": 529200
+    }
+   },
+   "status": "Estimated",
+   "method": "Archetype (Drama) with brand prior, shrunk toward India internet baseline (weight 0.08); describes users 18+",
+   "confidence": "Medium"
+  },
+  "income": {
+   "value": {
+    "pct": {
+     "Premium": 6.9,
+     "Upper-Middle": 15.9,
+     "Middle": 31.8,
+     "Lower-Middle": 27.1,
+     "Value": 18.3
+    },
+    "counts": {
+     "Premium": 507150,
+     "Upper-Middle": 1168650,
+     "Middle": 2337300,
+     "Lower-Middle": 1991850,
+     "Value": 1345050
+    }
+   },
+   "status": "Estimated",
+   "method": "Environment benchmark (OTT_free), CPM-tier shift +0.00, language adjustment, shrunk toward baseline",
+   "confidence": "Low"
+  },
+  "affinities": {
+   "value": [
+    "Movie buffs",
+    "Young professionals"
+   ],
+   "status": "Estimated",
+   "method": "Rules from category and audience mix (e.g. Young parents: 35-44 >= 24% and female >= 40%)",
+   "confidence": "Low"
+  },
+  "metro_share": {
+   "value": 0.245,
+   "status": "Estimated",
+   "confidence": "Low",
+   "method": "Affluence-based metro share (Premium + Upper-Middle = 23%) with language factor x1.0; no first-party location data"
+  },
+  "metro_split": {
+   "value": {
+    "pct": {
+     "Mumbai": 18.1,
+     "Delhi": 28.8,
+     "Bengaluru": 12.4,
+     "Hyderabad": 7.9,
+     "Chennai": 5.8,
+     "Pune": 7.0,
+     "Kolkata": 13.3,
+     "Ahmedabad": 6.7
+    },
+    "counts": {
+     "Mumbai": 325936,
+     "Delhi": 518616,
+     "Bengaluru": 223293,
+     "Hyderabad": 142259,
+     "Chennai": 104444,
+     "Pune": 126052,
+     "Kolkata": 239500,
+     "Ahmedabad": 120650
+    }
+   },
+   "status": "Estimated",
+   "confidence": "Low",
+   "method": "Metro population weights x share of each metro's users who use the property's languages"
+  },
+  "state_split": {
+   "value": {
+    "pct": {
+     "Uttar Pradesh": 19.3,
+     "Maharashtra": 7.7,
+     "Bihar": 8.0,
+     "West Bengal": 4.1,
+     "Tamil Nadu": 2.4,
+     "Karnataka": 3.1,
+     "Gujarat": 3.6,
+     "Rajasthan": 7.7,
+     "Madhya Pradesh": 7.8,
+     "Andhra Pradesh": 1.6,
+     "Telangana": 2.4,
+     "Kerala": 1.8,
+     "Delhi": 4.4,
+     "Punjab": 1.8,
+     "Odisha": 1.3,
+     "Other states": 23.0
+    },
+    "counts": {
+     "Uttar Pradesh": 1418550,
+     "Maharashtra": 565950,
+     "Bihar": 588000,
+     "West Bengal": 301350,
+     "Tamil Nadu": 176400,
+     "Karnataka": 227850,
+     "Gujarat": 264600,
+     "Rajasthan": 565950,
+     "Madhya Pradesh": 573300,
+     "Andhra Pradesh": 117600,
+     "Telangana": 176400,
+     "Kerala": 132300,
+     "Delhi": 323400,
+     "Punjab": 132300,
+     "Odisha": 95550,
+     "Other states": 1690500
+    }
+   },
+   "status": "Estimated",
+   "confidence": "Low",
+   "method": "State internet-user share x language fit, normalised to the property's MAU"
+  }
+ },
+ {
+  "property_id": "P03",
+  "name": "Aaj Tak",
+  "environments": "OTT; Web/mWeb",
+  "mau_used": 70000000,
+  "mau_basis": "max of merged rows",
+  "cpm_original": 77,
+  "cpm_used": 77,
+  "cpm_flag": "ok",
+  "india_status": "India",
+  "india_confidence": "High",
+  "india_evidence": "Indian news brand (TV Today Network)",
+  "source_rows": "3; 30",
+  "notes": "merged Hindi News:Aaj Tak Live TV App (OTT, 15,000,000) + aajtak.in (Web, 70,000,000)",
+  "platform": {
+   "value": [
+    "Android",
+    "iOS",
+    "Web"
+   ],
+   "status": "Estimated",
+   "method": "News app on both stores plus aajtak.in",
+   "confidence": "High"
+  },
+  "media_type": {
+   "value": [
+    "Video",
+    "Display"
+   ],
+   "status": "Estimated",
+   "method": "Rule: OTT and CTV inventory is video; web inventory is display",
+   "confidence": "Medium"
+  },
+  "environment": {
+   "value": [
+    "App",
+    "OTT",
+    "Web/mWeb"
+   ],
+   "status": "Known",
+   "method": "Mapped from the input type (OTT = App + OTT)",
+   "confidence": "High"
+  },
+  "geography": {
+   "value": [
+    "National"
+   ],
+   "status": "Estimated",
+   "method": "Input MAU is India-wide; no state skew evidence found",
+   "confidence": "Medium"
+  },
+  "category": {
+   "value": [
+    "News"
+   ],
+   "status": "Estimated",
+   "method": "Publisher brand: Hindi news channel",
+   "confidence": "High"
+  },
+  "languages": {
+   "value": [
+    "Hindi"
+   ],
+   "status": "Known",
+   "method": "App Store listing 'Hindi News by Aaj Tak'; aajtak.in is the Hindi site",
+   "confidence": "High"
+  },
+  "floor_cpm": {
+   "value": 60,
+   "status": "Estimated",
+   "method": "75% of CPM used, rounded to ₹5; never above the given CPM",
+   "confidence": "Medium"
+  },
+  "gender": {
+   "value": {
+    "pct": {
+     "male": 64.5,
+     "female": 29.5,
+     "unknown": 6.0
+    },
+    "counts": {
+     "male": 45150000,
+     "female": 20650000,
+     "unknown": 4200000
+    }
+   },
+   "status": "Estimated",
+   "method": "Archetype (News) with brand prior, shrunk toward India internet baseline (weight 0.28); unknown share 6% for shared or logged-out use",
+   "confidence": "Medium"
+  },
+  "age": {
+   "value": {
+    "pct": {
+     "18-24": 17.0,
+     "25-34": 28.8,
+     "35-44": 24.4,
+     "45-54": 16.2,
+     "55+": 13.6
+    },
+    "counts": {
+     "18-24": 11900000,
+     "25-34": 20160000,
+     "35-44": 17080000,
+     "45-54": 11340000,
+     "55+": 9520000
+    }
+   },
+   "status": "Estimated",
+   "method": "Archetype (News) with brand prior, shrunk toward India internet baseline (weight 0.28); describes users 18+",
+   "confidence": "Medium"
+  },
+  "income": {
+   "value": {
+    "pct": {
+     "Premium": 4.3,
+     "Upper-Middle": 12.1,
+     "Middle": 29.2,
+     "Lower-Middle": 30.9,
+     "Value": 23.5
+    },
+    "counts": {
+     "Premium": 3010000,
+     "Upper-Middle": 8470000,
+     "Middle": 20440000,
+     "Lower-Middle": 21630000,
+     "Value": 16450000
+    }
+   },
+   "status": "Estimated",
+   "method": "Environment benchmark (Web_news), CPM-tier shift -0.40, language adjustment, shrunk toward baseline",
+   "confidence": "Low"
+  },
+  "affinities": {
+   "value": [
+    "News followers"
+   ],
+   "status": "Estimated",
+   "method": "Rules from category and audience mix (e.g. Young parents: 35-44 >= 24% and female >= 40%)",
+   "confidence": "Low"
+  },
+  "metro_share": {
+   "value": 0.168,
+   "status": "Estimated",
+   "confidence": "Low",
+   "method": "Affluence-based metro share (Premium + Upper-Middle = 16%) with language factor x0.8; no first-party location data"
+  },
+  "metro_split": {
+   "value": {
+    "pct": {
+     "Mumbai": 19.0,
+     "Delhi": 35.5,
+     "Bengaluru": 8.7,
+     "Hyderabad": 6.7,
+     "Chennai": 2.2,
+     "Pune": 7.0,
+     "Kolkata": 13.9,
+     "Ahmedabad": 7.0
+    },
+    "counts": {
+     "Mumbai": 2234400,
+     "Delhi": 4174800,
+     "Bengaluru": 1023120,
+     "Hyderabad": 787920,
+     "Chennai": 258720,
+     "Pune": 823200,
+     "Kolkata": 1634640,
+     "Ahmedabad": 823200
+    }
+   },
+   "status": "Estimated",
+   "confidence": "Low",
+   "method": "Metro population weights x share of each metro's users who use the property's languages"
+  },
+  "state_split": {
+   "value": {
+    "pct": {
+     "Uttar Pradesh": 22.2,
+     "Maharashtra": 6.6,
+     "Bihar": 9.2,
+     "West Bengal": 3.6,
+     "Tamil Nadu": 0.6,
+     "Karnataka": 1.5,
+     "Gujarat": 3.5,
+     "Rajasthan": 8.9,
+     "Madhya Pradesh": 9.1,
+     "Andhra Pradesh": 0.9,
+     "Telangana": 1.7,
+     "Kerala": 0.6,
+     "Delhi": 4.7,
+     "Punjab": 1.8,
+     "Odisha": 1.2,
+     "Other states": 23.9
+    },
+    "counts": {
+     "Uttar Pradesh": 15540000,
+     "Maharashtra": 4620000,
+     "Bihar": 6440000,
+     "West Bengal": 2520000,
+     "Tamil Nadu": 420000,
+     "Karnataka": 1050000,
+     "Gujarat": 2450000,
+     "Rajasthan": 6230000,
+     "Madhya Pradesh": 6370000,
+     "Andhra Pradesh": 630000,
+     "Telangana": 1190000,
+     "Kerala": 420000,
+     "Delhi": 3290000,
+     "Punjab": 1260000,
+     "Odisha": 840000,
+     "Other states": 16730000
+    }
+   },
+   "status": "Estimated",
+   "confidence": "Low",
+   "method": "State internet-user share x language fit, normalised to the property's MAU"
+  }
+ },
+ {
+  "property_id": "P04",
+  "name": "ZEE5",
+  "environments": "OTT; CTV",
+  "mau_used": 79000000,
+  "mau_basis": "max of merged rows",
+  "cpm_original": 185,
+  "cpm_used": 185,
+  "cpm_flag": "ok",
+  "india_status": "India",
+  "india_confidence": "High",
+  "india_evidence": "Indian streaming brand",
+  "source_rows": "4; 19",
+  "notes": "merged ZEE5: Movies, TV Shows, Series (OTT, 79,000,000) + ZEE5: Movies, TV Shows, Series (CTV, 7,500,000)",
+  "platform": {
+   "value": [
+    "Android",
+    "iOS",
+    "Web",
+    "CTV/Smart TV"
+   ],
+   "status": "Estimated",
+   "method": "Multi-platform OTT convention (apps, web, smart TV)",
+   "confidence": "Medium"
+  },
+  "media_type": {
+   "value": [
+    "Video"
+   ],
+   "status": "Estimated",
+   "method": "Rule: OTT and CTV inventory is video; web inventory is display",
+   "confidence": "Medium"
+  },
+  "environment": {
+   "value": [
+    "App",
+    "OTT",
+    "CTV"
+   ],
+   "status": "Known",
+   "method": "Mapped from the input type (OTT = App + OTT)",
+   "confidence": "High"
+  },
+  "geography": {
+   "value": [
+    "National"
+   ],
+   "status": "Estimated",
+   "method": "Input MAU is India-wide; no state skew evidence found",
+   "confidence": "Medium"
+  },
+  "category": {
+   "value": [
+    "Entertainment",
+    "Regional"
+   ],
+   "status": "Estimated",
+   "method": "Brand: general entertainment with strong regional catalogue",
+   "confidence": "Medium"
+  },
+  "languages": {
+   "value": [
+    "Hindi",
+    "English",
+    "Tamil",
+    "Telugu",
+    "Kannada",
+    "Malayalam",
+    "Bengali",
+    "Marathi",
+    "Gujarati",
+    "Punjabi",
+    "Odia"
+   ],
+   "status": "Estimated",
+   "method": "ZEE5 is marketed in 12 languages; mapped to the fixed 11-language list (Bhojpuri not in list)",
+   "confidence": "Medium"
+  },
+  "floor_cpm": {
+   "value": 140,
+   "status": "Estimated",
+   "method": "75% of CPM used, rounded to ₹5; never above the given CPM",
+   "confidence": "Medium"
+  },
+  "gender": {
+   "value": {
+    "pct": {
+     "male": 52.0,
+     "female": 40.0,
+     "unknown": 8.0
+    },
+    "counts": {
+     "male": 41080000,
+     "female": 31600000,
+     "unknown": 6320000
+    }
+   },
+   "status": "Estimated",
+   "method": "Archetype (Ent_OTT, Ent_CTV) with brand prior, shrunk toward India internet baseline (weight 0.29); unknown share 8% for shared or logged-out use",
+   "confidence": "Low"
+  },
+  "age": {
+   "value": {
+    "pct": {
+     "18-24": 19.9,
+     "25-34": 31.7,
+     "35-44": 24.4,
+     "45-54": 14.4,
+     "55+": 9.6
+    },
+    "counts": {
+     "18-24": 15721000,
+     "25-34": 25043000,
+     "35-44": 19276000,
+     "45-54": 11376000,
+     "55+": 7584000
+    }
+   },
+   "status": "Estimated",
+   "method": "Archetype (Ent_OTT, Ent_CTV) with brand prior, shrunk toward India internet baseline (weight 0.29); describes users 18+",
+   "confidence": "Low"
+  },
+  "income": {
+   "value": {
+    "pct": {
+     "Premium": 11.9,
+     "Upper-Middle": 21.5,
+     "Middle": 32.9,
+     "Lower-Middle": 21.8,
+     "Value": 11.9
+    },
+    "counts": {
+     "Premium": 9401000,
+     "Upper-Middle": 16985000,
+     "Middle": 25991000,
+     "Lower-Middle": 17222000,
+     "Value": 9401000
+    }
+   },
+   "status": "Estimated",
+   "method": "Environment benchmark (OTT_paid), CPM-tier shift +0.19, language adjustment, shrunk toward baseline",
+   "confidence": "Low"
+  },
+  "affinities": {
+   "value": [
+    "Movie buffs",
+    "Regional culture fans",
+    "Young parents"
+   ],
+   "status": "Estimated",
+   "method": "Rules from category and audience mix (e.g. Young parents: 35-44 >= 24% and female >= 40%)",
+   "confidence": "Low"
+  },
+  "metro_share": {
+   "value": 0.304,
+   "status": "Estimated",
+   "confidence": "Low",
+   "method": "Affluence-based metro share (Premium + Upper-Middle = 33%) with language factor x1.0; no first-party location data"
+  },
+  "metro_split": {
+   "value": {
+    "pct": {
+     "Mumbai": 16.4,
+     "Delhi": 21.2,
+     "Bengaluru": 13.7,
+     "Hyderabad": 8.8,
+     "Chennai": 9.3,
+     "Pune": 7.2,
+     "Kolkata": 14.7,
+     "Ahmedabad": 8.7
+    },
+    "counts": {
+     "Mumbai": 3938624,
+     "Delhi": 5091392,
+     "Bengaluru": 3290192,
+     "Hyderabad": 2113408,
+     "Chennai": 2233488,
+     "Pune": 1729152,
+     "Kolkata": 3530352,
+     "Ahmedabad": 2089392
+    }
+   },
+   "status": "Estimated",
+   "confidence": "Low",
+   "method": "Metro population weights x share of each metro's users who use the property's languages"
+  },
+  "state_split": {
+   "value": {
+    "pct": {
+     "Uttar Pradesh": 13.3,
+     "Maharashtra": 9.5,
+     "Bihar": 5.5,
+     "West Bengal": 6.4,
+     "Tamil Nadu": 6.5,
+     "Karnataka": 4.8,
+     "Gujarat": 5.4,
+     "Rajasthan": 5.3,
+     "Madhya Pradesh": 5.4,
+     "Andhra Pradesh": 4.8,
+     "Telangana": 3.4,
+     "Kerala": 3.9,
+     "Delhi": 3.1,
+     "Punjab": 2.2,
+     "Odisha": 2.1,
+     "Other states": 18.4
+    },
+    "counts": {
+     "Uttar Pradesh": 10507000,
+     "Maharashtra": 7505000,
+     "Bihar": 4345000,
+     "West Bengal": 5056000,
+     "Tamil Nadu": 5135000,
+     "Karnataka": 3792000,
+     "Gujarat": 4266000,
+     "Rajasthan": 4187000,
+     "Madhya Pradesh": 4266000,
+     "Andhra Pradesh": 3792000,
+     "Telangana": 2686000,
+     "Kerala": 3081000,
+     "Delhi": 2449000,
+     "Punjab": 1738000,
+     "Odisha": 1659000,
+     "Other states": 14536000
+    }
+   },
+   "status": "Estimated",
+   "confidence": "Low",
+   "method": "State internet-user share x language fit, normalised to the property's MAU"
+  }
+ },
+ {
+  "property_id": "P05",
+  "name": "Viki",
+  "environments": "OTT",
+  "mau_used": 800000,
+  "mau_basis": "as given",
+  "cpm_original": 180,
+  "cpm_used": 180,
+  "cpm_flag": "ok",
+  "india_status": "Global",
+  "india_confidence": "High",
+  "india_evidence": "Rakuten Viki, Singapore; Asian-drama focus, global audience",
+  "source_rows": "5",
+  "notes": "",
+  "platform": {
+   "value": [
+    "Android",
+    "iOS",
+    "Web",
+    "CTV/Smart TV"
+   ],
+   "status": "Estimated",
+   "method": "Multi-platform OTT convention",
+   "confidence": "Medium"
+  },
+  "media_type": {
+   "value": [
+    "Video"
+   ],
+   "status": "Estimated",
+   "method": "Rule: OTT and CTV inventory is video; web inventory is display",
+   "confidence": "Medium"
+  },
+  "environment": {
+   "value": [
+    "App",
+    "OTT"
+   ],
+   "status": "Known",
+   "method": "Mapped from the input type (OTT = App + OTT)",
+   "confidence": "High"
+  },
+  "geography": {
+   "value": [
+    "National"
+   ],
+   "status": "Estimated",
+   "method": "Input MAU is India-wide; no state skew evidence found",
+   "confidence": "Medium"
+  },
+  "category": {
+   "value": [
+    "Entertainment"
+   ],
+   "status": "Estimated",
+   "method": "Asian dramas",
+   "confidence": "High"
+  },
+  "languages": {
+   "value": [
+    "English"
+   ],
+   "status": "Estimated",
+   "method": "English interface and subtitles",
+   "confidence": "Low"
+  },
+  "floor_cpm": {
+   "value": 135,
+   "status": "Estimated",
+   "method": "75% of CPM used, rounded to ₹5; never above the given CPM",
+   "confidence": "Medium"
+  },
+  "gender": {
+   "value": {
+    "pct": {
+     "male": 38.6,
+     "female": 57.4,
+     "unknown": 4.0
+    },
+    "counts": {
+     "male": 308800,
+     "female": 459200,
+     "unknown": 32000
+    }
+   },
+   "status": "Estimated",
+   "method": "Archetype (Drama) with brand prior, shrunk toward India internet baseline (weight 0.01); unknown share 4% for shared or logged-out use",
+   "confidence": "Medium"
+  },
+  "age": {
+   "value": {
+    "pct": {
+     "18-24": 22.0,
+     "25-34": 34.0,
+     "35-44": 24.0,
+     "45-54": 13.0,
+     "55+": 7.0
+    },
+    "counts": {
+     "18-24": 176000,
+     "25-34": 272000,
+     "35-44": 192000,
+     "45-54": 104000,
+     "55+": 56000
+    }
+   },
+   "status": "Estimated",
+   "method": "Archetype (Drama) with brand prior, shrunk toward India internet baseline (weight 0.01); describes users 18+",
+   "confidence": "Medium"
+  },
+  "income": {
+   "value": {
+    "pct": {
+     "Premium": 16.7,
+     "Upper-Middle": 26.7,
+     "Middle": 32.9,
+     "Lower-Middle": 17.2,
+     "Value": 6.5
+    },
+    "counts": {
+     "Premium": 133600,
+     "Upper-Middle": 213600,
+     "Middle": 263200,
+     "Lower-Middle": 137600,
+     "Value": 52000
+    }
+   },
+   "status": "Estimated",
+   "method": "Environment benchmark (OTT_paid), CPM-tier shift +0.16, language adjustment, shrunk toward baseline",
+   "confidence": "Low"
+  },
+  "affinities": {
+   "value": [
+    "Movie buffs",
+    "Young professionals",
+    "Young parents"
+   ],
+   "status": "Estimated",
+   "method": "Rules from category and audience mix (e.g. Young parents: 35-44 >= 24% and female >= 40%)",
+   "confidence": "Low"
+  },
+  "metro_share": {
+   "value": 0.413,
+   "status": "Estimated",
+   "confidence": "Low",
+   "method": "Affluence-based metro share (Premium + Upper-Middle = 43%) with language factor x1.15; no first-party location data"
+  },
+  "metro_split": {
+   "value": {
+    "pct": {
+     "Mumbai": 17.5,
+     "Delhi": 22.6,
+     "Bengaluru": 16.8,
+     "Hyderabad": 9.2,
+     "Chennai": 9.2,
+     "Pune": 7.2,
+     "Kolkata": 12.0,
+     "Ahmedabad": 5.5
+    },
+    "counts": {
+     "Mumbai": 57820,
+     "Delhi": 74670,
+     "Bengaluru": 55507,
+     "Hyderabad": 30397,
+     "Chennai": 30397,
+     "Pune": 23789,
+     "Kolkata": 39648,
+     "Ahmedabad": 18172
+    }
+   },
+   "status": "Estimated",
+   "confidence": "Low",
+   "method": "Metro population weights x share of each metro's users who use the property's languages"
+  },
+  "state_split": {
+   "value": {
+    "pct": {
+     "Uttar Pradesh": 9.6,
+     "Maharashtra": 12.2,
+     "Bihar": 2.8,
+     "West Bengal": 5.8,
+     "Tamil Nadu": 7.7,
+     "Karnataka": 8.0,
+     "Gujarat": 3.9,
+     "Rajasthan": 2.6,
+     "Madhya Pradesh": 2.6,
+     "Andhra Pradesh": 3.5,
+     "Telangana": 4.5,
+     "Kerala": 5.6,
+     "Delhi": 6.8,
+     "Punjab": 1.9,
+     "Odisha": 1.3,
+     "Other states": 21.2
+    },
+    "counts": {
+     "Uttar Pradesh": 76800,
+     "Maharashtra": 97600,
+     "Bihar": 22400,
+     "West Bengal": 46400,
+     "Tamil Nadu": 61600,
+     "Karnataka": 64000,
+     "Gujarat": 31200,
+     "Rajasthan": 20800,
+     "Madhya Pradesh": 20800,
+     "Andhra Pradesh": 28000,
+     "Telangana": 36000,
+     "Kerala": 44800,
+     "Delhi": 54400,
+     "Punjab": 15200,
+     "Odisha": 10400,
+     "Other states": 169600
+    }
+   },
+   "status": "Estimated",
+   "confidence": "Low",
+   "method": "State internet-user share x language fit, normalised to the property's MAU"
+  }
+ },
+ {
+  "property_id": "P06",
+  "name": "JioTV+",
+  "environments": "OTT; CTV",
+  "mau_used": 18000000,
+  "mau_basis": "max of merged rows",
+  "cpm_original": 160,
+  "cpm_used": 160,
+  "cpm_flag": "ok",
+  "india_status": "India",
+  "india_confidence": "High",
+  "india_evidence": "Jio Platforms; Indian app",
+  "source_rows": "6; 13",
+  "notes": "merged JioTV+: LiveTV & OTTs (OTT, 18,000,000) + Jiotv+ (CTV, 18,000,000)",
+  "platform": {
+   "value": [
+    "Android",
+    "iOS",
+    "CTV/Smart TV"
+   ],
+   "status": "Estimated",
+   "method": "Telecom OTT aggregator: mobile apps plus TV/STB",
+   "confidence": "Medium"
+  },
+  "media_type": {
+   "value": [
+    "Video"
+   ],
+   "status": "Estimated",
+   "method": "Rule: OTT and CTV inventory is video; web inventory is display",
+   "confidence": "Medium"
+  },
+  "environment": {
+   "value": [
+    "App",
+    "OTT",
+    "CTV"
+   ],
+   "status": "Known",
+   "method": "Mapped from the input type (OTT = App + OTT)",
+   "confidence": "High"
+  },
+  "geography": {
+   "value": [
+    "National"
+   ],
+   "status": "Estimated",
+   "method": "Input MAU is India-wide; no state skew evidence found",
+   "confidence": "Medium"
+  },
+  "category": {
+   "value": [
+    "Entertainment",
+    "News",
+    "Sports"
+   ],
+   "status": "Estimated",
+   "method": "Aggregates live TV across genres and OTT apps",
+   "confidence": "Medium"
+  },
+  "languages": {
+   "value": [
+    "Hindi",
+    "English",
+    "Tamil",
+    "Telugu",
+    "Kannada",
+    "Malayalam",
+    "Bengali",
+    "Marathi",
+    "Gujarati",
+    "Punjabi",
+    "Odia"
+   ],
+   "status": "Known",
+   "method": "App Store listing: 16+ languages; mapped to the fixed list",
+   "confidence": "High"
+  },
+  "floor_cpm": {
+   "value": 120,
+   "status": "Estimated",
+   "method": "75% of CPM used, rounded to ₹5; never above the given CPM",
+   "confidence": "Medium"
+  },
+  "gender": {
+   "value": {
+    "pct": {
+     "male": 57.8,
+     "female": 34.2,
+     "unknown": 8.0
+    },
+    "counts": {
+     "male": 10404000,
+     "female": 6156000,
+     "unknown": 1440000
+    }
+   },
+   "status": "Estimated",
+   "method": "Archetype (Ent_OTT, News, Sports, Ent_CTV) with brand prior, shrunk toward India internet baseline (weight 0.15); unknown share 8% for shared or logged-out use",
+   "confidence": "Medium"
+  },
+  "age": {
+   "value": {
+    "pct": {
+     "18-24": 18.8,
+     "25-34": 31.4,
+     "35-44": 24.5,
+     "45-54": 14.7,
+     "55+": 10.6
+    },
+    "counts": {
+     "18-24": 3384000,
+     "25-34": 5652000,
+     "35-44": 4410000,
+     "45-54": 2646000,
+     "55+": 1908000
+    }
+   },
+   "status": "Estimated",
+   "method": "Archetype (Ent_OTT, News, Sports, Ent_CTV) with brand prior, shrunk toward India internet baseline (weight 0.15); describes users 18+",
+   "confidence": "Medium"
+  },
+  "income": {
+   "value": {
+    "pct": {
+     "Premium": 7.1,
+     "Upper-Middle": 16.1,
+     "Middle": 31.9,
+     "Lower-Middle": 26.8,
+     "Value": 18.1
+    },
+    "counts": {
+     "Premium": 1278000,
+     "Upper-Middle": 2898000,
+     "Middle": 5742000,
+     "Lower-Middle": 4824000,
+     "Value": 3258000
+    }
+   },
+   "status": "Estimated",
+   "method": "Environment benchmark (OTT_free), CPM-tier shift +0.03, language adjustment, shrunk toward baseline",
+   "confidence": "Low"
+  },
+  "affinities": {
+   "value": [
+    "Cricket fans",
+    "Movie buffs",
+    "News followers"
+   ],
+   "status": "Estimated",
+   "method": "Rules from category and audience mix (e.g. Young parents: 35-44 >= 24% and female >= 40%)",
+   "confidence": "Low"
+  },
+  "metro_share": {
+   "value": 0.248,
+   "status": "Estimated",
+   "confidence": "Low",
+   "method": "Affluence-based metro share (Premium + Upper-Middle = 23%) with language factor x1.0; no first-party location data"
+  },
+  "metro_split": {
+   "value": {
+    "pct": {
+     "Mumbai": 16.4,
+     "Delhi": 21.2,
+     "Bengaluru": 13.7,
+     "Hyderabad": 8.8,
+     "Chennai": 9.3,
+     "Pune": 7.2,
+     "Kolkata": 14.7,
+     "Ahmedabad": 8.7
+    },
+    "counts": {
+     "Mumbai": 732096,
+     "Delhi": 946368,
+     "Bengaluru": 611568,
+     "Hyderabad": 392832,
+     "Chennai": 415152,
+     "Pune": 321408,
+     "Kolkata": 656208,
+     "Ahmedabad": 388368
+    }
+   },
+   "status": "Estimated",
+   "confidence": "Low",
+   "method": "Metro population weights x share of each metro's users who use the property's languages"
+  },
+  "state_split": {
+   "value": {
+    "pct": {
+     "Uttar Pradesh": 13.3,
+     "Maharashtra": 9.5,
+     "Bihar": 5.5,
+     "West Bengal": 6.4,
+     "Tamil Nadu": 6.5,
+     "Karnataka": 4.8,
+     "Gujarat": 5.4,
+     "Rajasthan": 5.3,
+     "Madhya Pradesh": 5.4,
+     "Andhra Pradesh": 4.8,
+     "Telangana": 3.4,
+     "Kerala": 3.9,
+     "Delhi": 3.1,
+     "Punjab": 2.2,
+     "Odisha": 2.1,
+     "Other states": 18.4
+    },
+    "counts": {
+     "Uttar Pradesh": 2394000,
+     "Maharashtra": 1710000,
+     "Bihar": 990000,
+     "West Bengal": 1152000,
+     "Tamil Nadu": 1170000,
+     "Karnataka": 864000,
+     "Gujarat": 972000,
+     "Rajasthan": 954000,
+     "Madhya Pradesh": 972000,
+     "Andhra Pradesh": 864000,
+     "Telangana": 612000,
+     "Kerala": 702000,
+     "Delhi": 558000,
+     "Punjab": 396000,
+     "Odisha": 378000,
+     "Other states": 3312000
+    }
+   },
+   "status": "Estimated",
+   "confidence": "Low",
+   "method": "State internet-user share x language fit, normalised to the property's MAU"
+  }
+ },
+ {
+  "property_id": "P07",
+  "name": "Sun NXT",
+  "environments": "OTT",
+  "mau_used": 12500000,
+  "mau_basis": "as given",
+  "cpm_original": 245,
+  "cpm_used": 245,
+  "cpm_flag": "ok",
+  "india_status": "India",
+  "india_confidence": "High",
+  "india_evidence": "Sun Network, Indian OTT",
+  "source_rows": "7",
+  "notes": "",
+  "platform": {
+   "value": [
+    "Android",
+    "iOS",
+    "Web",
+    "CTV/Smart TV"
+   ],
+   "status": "Estimated",
+   "method": "Multi-platform OTT convention",
+   "confidence": "Medium"
+  },
+  "media_type": {
+   "value": [
+    "Video"
+   ],
+   "status": "Estimated",
+   "method": "Rule: OTT and CTV inventory is video; web inventory is display",
+   "confidence": "Medium"
+  },
+  "environment": {
+   "value": [
+    "App",
+    "OTT"
+   ],
+   "status": "Known",
+   "method": "Mapped from the input type (OTT = App + OTT)",
+   "confidence": "High"
+  },
+  "geography": {
+   "value": [
+    "Tamil Nadu",
+    "Kerala",
+    "Andhra Pradesh",
+    "Telangana",
+    "Karnataka",
+    "Maharashtra"
+   ],
+   "status": "Estimated",
+   "method": "States where the catalogue's languages are official",
+   "confidence": "Medium"
+  },
+  "category": {
+   "value": [
+    "Entertainment",
+    "Regional"
+   ],
+   "status": "Estimated",
+   "method": "South Indian regional entertainment",
+   "confidence": "High"
+  },
+  "languages": {
+   "value": [
+    "Tamil",
+    "Malayalam",
+    "Telugu",
+    "Kannada",
+    "Marathi"
+   ],
+   "status": "Known",
+   "method": "Languages listed in Airtel Xstream partner description (Sept 2025)",
+   "confidence": "Medium"
+  },
+  "floor_cpm": {
+   "value": 185,
+   "status": "Estimated",
+   "method": "75% of CPM used, rounded to ₹5; never above the given CPM",
+   "confidence": "Medium"
+  },
+  "gender": {
+   "value": {
+    "pct": {
+     "male": 52.2,
+     "female": 43.8,
+     "unknown": 4.0
+    },
+    "counts": {
+     "male": 6525000,
+     "female": 5475000,
+     "unknown": 500000
+    }
+   },
+   "status": "Estimated",
+   "method": "Archetype (Ent_OTT) with brand prior, shrunk toward India internet baseline (weight 0.12); unknown share 4% for shared or logged-out use",
+   "confidence": "Low"
+  },
+  "age": {
+   "value": {
+    "pct": {
+     "18-24": 23.8,
+     "25-34": 35.4,
+     "35-44": 22.1,
+     "45-54": 11.3,
+     "55+": 7.4
+    },
+    "counts": {
+     "18-24": 2975000,
+     "25-34": 4425000,
+     "35-44": 2762500,
+     "45-54": 1412500,
+     "55+": 925000
+    }
+   },
+   "status": "Estimated",
+   "method": "Archetype (Ent_OTT) with brand prior, shrunk toward India internet baseline (weight 0.12); describes users 18+",
+   "confidence": "Low"
+  },
+  "income": {
+   "value": {
+    "pct": {
+     "Premium": 14.4,
+     "Upper-Middle": 25.2,
+     "Middle": 34.9,
+     "Lower-Middle": 18.3,
+     "Value": 7.2
+    },
+    "counts": {
+     "Premium": 1800000,
+     "Upper-Middle": 3150000,
+     "Middle": 4362500,
+     "Lower-Middle": 2287500,
+     "Value": 900000
+    }
+   },
+   "status": "Estimated",
+   "method": "Environment benchmark (OTT_paid), CPM-tier shift +0.40, language adjustment, shrunk toward baseline",
+   "confidence": "Low"
+  },
+  "affinities": {
+   "value": [
+    "Movie buffs",
+    "Regional culture fans",
+    "Young professionals"
+   ],
+   "status": "Estimated",
+   "method": "Rules from category and audience mix (e.g. Young parents: 35-44 >= 24% and female >= 40%)",
+   "confidence": "Low"
+  },
+  "metro_share": {
+   "value": 0.338,
+   "status": "Estimated",
+   "confidence": "Low",
+   "method": "Affluence-based metro share (Premium + Upper-Middle = 40%) with language factor x1.0; no first-party location data"
+  },
+  "metro_split": {
+   "value": {
+    "pct": {
+     "Mumbai": 19.2,
+     "Delhi": 4.1,
+     "Bengaluru": 24.7,
+     "Hyderabad": 15.9,
+     "Chennai": 19.8,
+     "Pune": 13.1,
+     "Kolkata": 1.9,
+     "Ahmedabad": 1.3
+    },
+    "counts": {
+     "Mumbai": 811200,
+     "Delhi": 173225,
+     "Bengaluru": 1043575,
+     "Hyderabad": 671775,
+     "Chennai": 836550,
+     "Pune": 553475,
+     "Kolkata": 80275,
+     "Ahmedabad": 54925
+    }
+   },
+   "status": "Estimated",
+   "confidence": "Low",
+   "method": "Metro population weights x share of each metro's users who use the property's languages"
+  },
+  "state_split": {
+   "value": {
+    "pct": {
+     "Uttar Pradesh": 0.0,
+     "Maharashtra": 24.2,
+     "Bihar": 0.0,
+     "West Bengal": 0.0,
+     "Tamil Nadu": 19.4,
+     "Karnataka": 13.0,
+     "Gujarat": 0.0,
+     "Rajasthan": 0.0,
+     "Madhya Pradesh": 0.5,
+     "Andhra Pradesh": 14.2,
+     "Telangana": 9.0,
+     "Kerala": 11.5,
+     "Delhi": 0.0,
+     "Punjab": 0.0,
+     "Odisha": 0.0,
+     "Other states": 8.2
+    },
+    "counts": {
+     "Uttar Pradesh": 0,
+     "Maharashtra": 3025000,
+     "Bihar": 0,
+     "West Bengal": 0,
+     "Tamil Nadu": 2425000,
+     "Karnataka": 1625000,
+     "Gujarat": 0,
+     "Rajasthan": 0,
+     "Madhya Pradesh": 62500,
+     "Andhra Pradesh": 1775000,
+     "Telangana": 1125000,
+     "Kerala": 1437500,
+     "Delhi": 0,
+     "Punjab": 0,
+     "Odisha": 0,
+     "Other states": 1025000
+    }
+   },
+   "status": "Estimated",
+   "confidence": "Low",
+   "method": "State internet-user share x language fit, normalised to the property's MAU"
+  }
+ },
+ {
+  "property_id": "P08",
+  "name": "Plex",
+  "environments": "OTT",
+  "mau_used": 200000,
+  "mau_basis": "as given",
+  "cpm_original": 265,
+  "cpm_used": 248,
+  "cpm_flag": "outlier",
+  "india_status": "Global",
+  "india_confidence": "High",
+  "india_evidence": "US-based global service; India MAU of 0.2M suggests marginal use",
+  "source_rows": "8",
+  "notes": "CPM outlier vs OTT median 155; capped at 248",
+  "platform": {
+   "value": [
+    "Android",
+    "iOS",
+    "Web",
+    "CTV/Smart TV"
+   ],
+   "status": "Estimated",
+   "method": "Multi-platform OTT convention",
+   "confidence": "Medium"
+  },
+  "media_type": {
+   "value": [
+    "Video"
+   ],
+   "status": "Estimated",
+   "method": "Rule: OTT and CTV inventory is video; web inventory is display",
+   "confidence": "Medium"
+  },
+  "environment": {
+   "value": [
+    "App",
+    "OTT"
+   ],
+   "status": "Known",
+   "method": "Mapped from the input type (OTT = App + OTT)",
+   "confidence": "High"
+  },
+  "geography": {
+   "value": [
+    "National"
+   ],
+   "status": "Estimated",
+   "method": "Input MAU is India-wide; no state skew evidence found",
+   "confidence": "Medium"
+  },
+  "category": {
+   "value": [
+    "Entertainment"
+   ],
+   "status": "Estimated",
+   "method": "Free movies and TV",
+   "confidence": "High"
+  },
+  "languages": {
+   "value": [
+    "English"
+   ],
+   "status": "Estimated",
+   "method": "Mostly English catalogue",
+   "confidence": "Medium"
+  },
+  "floor_cpm": {
+   "value": 185,
+   "status": "Estimated",
+   "method": "75% of CPM used, rounded to ₹5; never above the given CPM",
+   "confidence": "Medium"
+  },
+  "gender": {
+   "value": {
+    "pct": {
+     "male": 59.5,
+     "female": 36.5,
+     "unknown": 4.0
+    },
+    "counts": {
+     "male": 119000,
+     "female": 73000,
+     "unknown": 8000
+    }
+   },
+   "status": "Estimated",
+   "method": "Archetype (Ent_OTT) with brand prior, shrunk toward India internet baseline (weight 0.00); unknown share 4% for shared or logged-out use",
+   "confidence": "Low"
+  },
+  "age": {
+   "value": {
+    "pct": {
+     "18-24": 24.0,
+     "25-34": 36.0,
+     "35-44": 22.0,
+     "45-54": 11.0,
+     "55+": 7.0
+    },
+    "counts": {
+     "18-24": 48000,
+     "25-34": 72000,
+     "35-44": 44000,
+     "45-54": 22000,
+     "55+": 14000
+    }
+   },
+   "status": "Estimated",
+   "method": "Archetype (Ent_OTT) with brand prior, shrunk toward India internet baseline (weight 0.00); describes users 18+",
+   "confidence": "Low"
+  },
+  "income": {
+   "value": {
+    "pct": {
+     "Premium": 12.9,
+     "Upper-Middle": 24.3,
+     "Middle": 34.6,
+     "Lower-Middle": 19.5,
+     "Value": 8.7
+    },
+    "counts": {
+     "Premium": 25800,
+     "Upper-Middle": 48600,
+     "Middle": 69200,
+     "Lower-Middle": 39000,
+     "Value": 17400
+    }
+   },
+   "status": "Estimated",
+   "method": "Environment benchmark (OTT_free), CPM-tier shift +0.40, language adjustment, shrunk toward baseline",
+   "confidence": "Low"
+  },
+  "affinities": {
+   "value": [
+    "Movie buffs",
+    "Young professionals",
+    "Students"
+   ],
+   "status": "Estimated",
+   "method": "Rules from category and audience mix (e.g. Young parents: 35-44 >= 24% and female >= 40%)",
+   "confidence": "Low"
+  },
+  "metro_share": {
+   "value": 0.373,
+   "status": "Estimated",
+   "confidence": "Low",
+   "method": "Affluence-based metro share (Premium + Upper-Middle = 37%) with language factor x1.15; no first-party location data"
+  },
+  "metro_split": {
+   "value": {
+    "pct": {
+     "Mumbai": 17.5,
+     "Delhi": 22.6,
+     "Bengaluru": 16.8,
+     "Hyderabad": 9.2,
+     "Chennai": 9.2,
+     "Pune": 7.2,
+     "Kolkata": 12.0,
+     "Ahmedabad": 5.5
+    },
+    "counts": {
+     "Mumbai": 13055,
+     "Delhi": 16860,
+     "Bengaluru": 12533,
+     "Hyderabad": 6863,
+     "Chennai": 6863,
+     "Pune": 5371,
+     "Kolkata": 8952,
+     "Ahmedabad": 4103
+    }
+   },
+   "status": "Estimated",
+   "confidence": "Low",
+   "method": "Metro population weights x share of each metro's users who use the property's languages"
+  },
+  "state_split": {
+   "value": {
+    "pct": {
+     "Uttar Pradesh": 9.6,
+     "Maharashtra": 12.2,
+     "Bihar": 2.8,
+     "West Bengal": 5.8,
+     "Tamil Nadu": 7.7,
+     "Karnataka": 8.0,
+     "Gujarat": 3.9,
+     "Rajasthan": 2.6,
+     "Madhya Pradesh": 2.6,
+     "Andhra Pradesh": 3.5,
+     "Telangana": 4.5,
+     "Kerala": 5.6,
+     "Delhi": 6.8,
+     "Punjab": 1.9,
+     "Odisha": 1.3,
+     "Other states": 21.2
+    },
+    "counts": {
+     "Uttar Pradesh": 19200,
+     "Maharashtra": 24400,
+     "Bihar": 5600,
+     "West Bengal": 11600,
+     "Tamil Nadu": 15400,
+     "Karnataka": 16000,
+     "Gujarat": 7800,
+     "Rajasthan": 5200,
+     "Madhya Pradesh": 5200,
+     "Andhra Pradesh": 7000,
+     "Telangana": 9000,
+     "Kerala": 11200,
+     "Delhi": 13600,
+     "Punjab": 3800,
+     "Odisha": 2600,
+     "Other states": 42400
+    }
+   },
+   "status": "Estimated",
+   "confidence": "Low",
+   "method": "State internet-user share x language fit, normalised to the property's MAU"
+  }
+ },
+ {
+  "property_id": "P09",
+  "name": "Soda Reels",
+  "environments": "OTT",
+  "mau_used": 150000,
+  "mau_basis": "as given",
+  "cpm_original": 110,
+  "cpm_used": 110,
+  "cpm_flag": "ok",
+  "india_status": "Unverified",
+  "india_confidence": "Low",
+  "india_evidence": "No public India evidence found",
+  "source_rows": "9",
+  "notes": "",
+  "platform": {
+   "value": [
+    "Android",
+    "iOS"
+   ],
+   "status": "Estimated",
+   "method": "Mobile-only short-drama app",
+   "confidence": "Low"
+  },
+  "media_type": {
+   "value": [
+    "Video"
+   ],
+   "status": "Estimated",
+   "method": "Rule: OTT and CTV inventory is video; web inventory is display",
+   "confidence": "Medium"
+  },
+  "environment": {
+   "value": [
+    "App",
+    "OTT"
+   ],
+   "status": "Known",
+   "method": "Mapped from the input type (OTT = App + OTT)",
+   "confidence": "High"
+  },
+  "geography": {
+   "value": [
+    "National"
+   ],
+   "status": "Estimated",
+   "method": "Input MAU is India-wide; no state skew evidence found",
+   "confidence": "Medium"
+  },
+  "category": {
+   "value": [
+    "Entertainment"
+   ],
+   "status": "Estimated",
+   "method": "Short dramas",
+   "confidence": "Medium"
+  },
+  "languages": {
+   "value": [
+    "Hindi",
+    "English"
+   ],
+   "status": "Estimated",
+   "method": "Assumed Hindi and English for India",
+   "confidence": "Low"
+  },
+  "floor_cpm": {
+   "value": 80,
+   "status": "Estimated",
+   "method": "75% of CPM used, rounded to ₹5; never above the given CPM",
+   "confidence": "Medium"
+  },
+  "gender": {
+   "value": {
+    "pct": {
+     "male": 35.6,
+     "female": 60.4,
+     "unknown": 4.0
+    },
+    "counts": {
+     "male": 53400,
+     "female": 90600,
+     "unknown": 6000
+    }
+   },
+   "status": "Estimated",
+   "method": "Archetype (Drama) with brand prior, shrunk toward India internet baseline (weight 0.00); unknown share 4% for shared or logged-out use",
+   "confidence": "Medium"
+  },
+  "age": {
+   "value": {
+    "pct": {
+     "18-24": 22.0,
+     "25-34": 34.0,
+     "35-44": 24.0,
+     "45-54": 13.0,
+     "55+": 7.0
+    },
+    "counts": {
+     "18-24": 33000,
+     "25-34": 51000,
+     "35-44": 36000,
+     "45-54": 19500,
+     "55+": 10500
+    }
+   },
+   "status": "Estimated",
+   "method": "Archetype (Drama) with brand prior, shrunk toward India internet baseline (weight 0.00); describes users 18+",
+   "confidence": "Medium"
+  },
+  "income": {
+   "value": {
+    "pct": {
+     "Premium": 4.5,
+     "Upper-Middle": 12.1,
+     "Middle": 29.8,
+     "Lower-Middle": 30.6,
+     "Value": 23.0
+    },
+    "counts": {
+     "Premium": 6750,
+     "Upper-Middle": 18150,
+     "Middle": 44700,
+     "Lower-Middle": 45900,
+     "Value": 34500
+    }
+   },
+   "status": "Estimated",
+   "method": "Environment benchmark (OTT_free), CPM-tier shift -0.29, language adjustment, shrunk toward baseline",
+   "confidence": "Low"
+  },
+  "affinities": {
+   "value": [
+    "Movie buffs",
+    "Young professionals",
+    "Young parents"
+   ],
+   "status": "Estimated",
+   "method": "Rules from category and audience mix (e.g. Young parents: 35-44 >= 24% and female >= 40%)",
+   "confidence": "Low"
+  },
+  "metro_share": {
+   "value": 0.211,
+   "status": "Estimated",
+   "confidence": "Low",
+   "method": "Affluence-based metro share (Premium + Upper-Middle = 17%) with language factor x1.0; no first-party location data"
+  },
+  "metro_split": {
+   "value": {
+    "pct": {
+     "Mumbai": 18.1,
+     "Delhi": 28.8,
+     "Bengaluru": 12.4,
+     "Hyderabad": 7.9,
+     "Chennai": 5.8,
+     "Pune": 7.0,
+     "Kolkata": 13.3,
+     "Ahmedabad": 6.7
+    },
+    "counts": {
+     "Mumbai": 5729,
+     "Delhi": 9115,
+     "Bengaluru": 3925,
+     "Hyderabad": 2500,
+     "Chennai": 1836,
+     "Pune": 2215,
+     "Kolkata": 4209,
+     "Ahmedabad": 2121
+    }
+   },
+   "status": "Estimated",
+   "confidence": "Low",
+   "method": "Metro population weights x share of each metro's users who use the property's languages"
+  },
+  "state_split": {
+   "value": {
+    "pct": {
+     "Uttar Pradesh": 19.3,
+     "Maharashtra": 7.7,
+     "Bihar": 8.0,
+     "West Bengal": 4.1,
+     "Tamil Nadu": 2.4,
+     "Karnataka": 3.1,
+     "Gujarat": 3.6,
+     "Rajasthan": 7.7,
+     "Madhya Pradesh": 7.8,
+     "Andhra Pradesh": 1.6,
+     "Telangana": 2.4,
+     "Kerala": 1.8,
+     "Delhi": 4.4,
+     "Punjab": 1.8,
+     "Odisha": 1.3,
+     "Other states": 23.0
+    },
+    "counts": {
+     "Uttar Pradesh": 28950,
+     "Maharashtra": 11550,
+     "Bihar": 12000,
+     "West Bengal": 6150,
+     "Tamil Nadu": 3600,
+     "Karnataka": 4650,
+     "Gujarat": 5400,
+     "Rajasthan": 11550,
+     "Madhya Pradesh": 11700,
+     "Andhra Pradesh": 2400,
+     "Telangana": 3600,
+     "Kerala": 2700,
+     "Delhi": 6600,
+     "Punjab": 2700,
+     "Odisha": 1950,
+     "Other states": 34500
+    }
+   },
+   "status": "Estimated",
+   "confidence": "Low",
+   "method": "State internet-user share x language fit, normalised to the property's MAU"
+  }
+ },
+ {
+  "property_id": "P10",
+  "name": "Fun Drama",
+  "environments": "OTT",
+  "mau_used": 50000,
+  "mau_basis": "as given",
+  "cpm_original": 155,
+  "cpm_used": 155,
+  "cpm_flag": "ok",
+  "india_status": "Unverified",
+  "india_confidence": "Low",
+  "india_evidence": "No public India evidence found",
+  "source_rows": "10",
+  "notes": "",
+  "platform": {
+   "value": [
+    "Android",
+    "iOS"
+   ],
+   "status": "Estimated",
+   "method": "Mobile-only short-drama app",
+   "confidence": "Low"
+  },
+  "media_type": {
+   "value": [
+    "Video"
+   ],
+   "status": "Estimated",
+   "method": "Rule: OTT and CTV inventory is video; web inventory is display",
+   "confidence": "Medium"
+  },
+  "environment": {
+   "value": [
+    "App",
+    "OTT"
+   ],
+   "status": "Known",
+   "method": "Mapped from the input type (OTT = App + OTT)",
+   "confidence": "High"
+  },
+  "geography": {
+   "value": [
+    "National"
+   ],
+   "status": "Estimated",
+   "method": "Input MAU is India-wide; no state skew evidence found",
+   "confidence": "Medium"
+  },
+  "category": {
+   "value": [
+    "Entertainment"
+   ],
+   "status": "Estimated",
+   "method": "Short dramas",
+   "confidence": "Medium"
+  },
+  "languages": {
+   "value": [
+    "English",
+    "Hindi"
+   ],
+   "status": "Estimated",
+   "method": "Assumed English and Hindi",
+   "confidence": "Low"
+  },
+  "floor_cpm": {
+   "value": 115,
+   "status": "Estimated",
+   "method": "75% of CPM used, rounded to ₹5; never above the given CPM",
+   "confidence": "Medium"
+  },
+  "gender": {
+   "value": {
+    "pct": {
+     "male": 36.5,
+     "female": 59.5,
+     "unknown": 4.0
+    },
+    "counts": {
+     "male": 18250,
+     "female": 29750,
+     "unknown": 2000
+    }
+   },
+   "status": "Estimated",
+   "method": "Archetype (Drama) with brand prior, shrunk toward India internet baseline (weight 0.00); unknown share 4% for shared or logged-out use",
+   "confidence": "Medium"
+  },
+  "age": {
+   "value": {
+    "pct": {
+     "18-24": 22.0,
+     "25-34": 34.0,
+     "35-44": 24.0,
+     "45-54": 13.0,
+     "55+": 7.0
+    },
+    "counts": {
+     "18-24": 11000,
+     "25-34": 17000,
+     "35-44": 12000,
+     "45-54": 6500,
+     "55+": 3500
+    }
+   },
+   "status": "Estimated",
+   "method": "Archetype (Drama) with brand prior, shrunk toward India internet baseline (weight 0.00); describes users 18+",
+   "confidence": "Medium"
+  },
+  "income": {
+   "value": {
+    "pct": {
+     "Premium": 7.0,
+     "Upper-Middle": 16.0,
+     "Middle": 32.0,
+     "Lower-Middle": 27.0,
+     "Value": 18.0
+    },
+    "counts": {
+     "Premium": 3500,
+     "Upper-Middle": 8000,
+     "Middle": 16000,
+     "Lower-Middle": 13500,
+     "Value": 9000
+    }
+   },
+   "status": "Estimated",
+   "method": "Environment benchmark (OTT_free), CPM-tier shift +0.00, language adjustment, shrunk toward baseline",
+   "confidence": "Low"
+  },
+  "affinities": {
+   "value": [
+    "Movie buffs",
+    "Young professionals",
+    "Young parents"
+   ],
+   "status": "Estimated",
+   "method": "Rules from category and audience mix (e.g. Young parents: 35-44 >= 24% and female >= 40%)",
+   "confidence": "Low"
+  },
+  "metro_share": {
+   "value": 0.247,
+   "status": "Estimated",
+   "confidence": "Low",
+   "method": "Affluence-based metro share (Premium + Upper-Middle = 23%) with language factor x1.0; no first-party location data"
+  },
+  "metro_split": {
+   "value": {
+    "pct": {
+     "Mumbai": 18.1,
+     "Delhi": 28.8,
+     "Bengaluru": 12.4,
+     "Hyderabad": 7.9,
+     "Chennai": 5.8,
+     "Pune": 7.0,
+     "Kolkata": 13.3,
+     "Ahmedabad": 6.7
+    },
+    "counts": {
+     "Mumbai": 2235,
+     "Delhi": 3557,
+     "Bengaluru": 1531,
+     "Hyderabad": 976,
+     "Chennai": 716,
+     "Pune": 865,
+     "Kolkata": 1643,
+     "Ahmedabad": 827
+    }
+   },
+   "status": "Estimated",
+   "confidence": "Low",
+   "method": "Metro population weights x share of each metro's users who use the property's languages"
+  },
+  "state_split": {
+   "value": {
+    "pct": {
+     "Uttar Pradesh": 19.3,
+     "Maharashtra": 7.7,
+     "Bihar": 8.0,
+     "West Bengal": 4.1,
+     "Tamil Nadu": 2.4,
+     "Karnataka": 3.1,
+     "Gujarat": 3.6,
+     "Rajasthan": 7.7,
+     "Madhya Pradesh": 7.8,
+     "Andhra Pradesh": 1.6,
+     "Telangana": 2.4,
+     "Kerala": 1.8,
+     "Delhi": 4.4,
+     "Punjab": 1.8,
+     "Odisha": 1.3,
+     "Other states": 23.0
+    },
+    "counts": {
+     "Uttar Pradesh": 9650,
+     "Maharashtra": 3850,
+     "Bihar": 4000,
+     "West Bengal": 2050,
+     "Tamil Nadu": 1200,
+     "Karnataka": 1550,
+     "Gujarat": 1800,
+     "Rajasthan": 3850,
+     "Madhya Pradesh": 3900,
+     "Andhra Pradesh": 800,
+     "Telangana": 1200,
+     "Kerala": 900,
+     "Delhi": 2200,
+     "Punjab": 900,
+     "Odisha": 650,
+     "Other states": 11500
+    }
+   },
+   "status": "Estimated",
+   "confidence": "Low",
+   "method": "State internet-user share x language fit, normalised to the property's MAU"
+  }
+ },
+ {
+  "property_id": "P11",
+  "name": "Coolita",
+  "environments": "CTV",
+  "mau_used": 2000000,
+  "mau_basis": "as given",
+  "cpm_original": 205,
+  "cpm_used": 205,
+  "cpm_flag": "ok",
+  "india_status": "India",
+  "india_confidence": "Medium",
+  "india_evidence": "FAST on Coolita OS TVs from Croma, Thomson, Panasonic, Lloyd, Itel; 2M+ devices shipped in India (indiantelevision.com, digitaltveurope.com, Oct 2023)",
+  "source_rows": "11",
+  "notes": "MAU equals devices shipped; likely overstated",
+  "platform": {
+   "value": [
+    "CTV/Smart TV"
+   ],
+   "status": "Known",
+   "method": "Smart-TV operating system (Croma, Thomson, Panasonic, Lloyd, Itel)",
+   "confidence": "High"
+  },
+  "media_type": {
+   "value": [
+    "Video"
+   ],
+   "status": "Estimated",
+   "method": "Rule: OTT and CTV inventory is video; web inventory is display",
+   "confidence": "Medium"
+  },
+  "environment": {
+   "value": [
+    "CTV"
+   ],
+   "status": "Known",
+   "method": "Mapped from the input type (OTT = App + OTT)",
+   "confidence": "High"
+  },
+  "geography": {
+   "value": [
+    "National"
+   ],
+   "status": "Estimated",
+   "method": "Input MAU is India-wide; no state skew evidence found",
+   "confidence": "Medium"
+  },
+  "category": {
+   "value": [
+    "Entertainment"
+   ],
+   "status": "Estimated",
+   "method": "FAST channel bundle; lineup not itemised",
+   "confidence": "Low"
+  },
+  "languages": {
+   "value": [
+    "Hindi",
+    "English"
+   ],
+   "status": "Estimated",
+   "method": "Q Play+ channels (The Q, Sadhguru TV, BH Live) are Hindi and English",
+   "confidence": "Low"
+  },
+  "floor_cpm": {
+   "value": 155,
+   "status": "Estimated",
+   "method": "75% of CPM used, rounded to ₹5; never above the given CPM",
+   "confidence": "Medium"
+  },
+  "gender": {
+   "value": {
+    "pct": {
+     "male": 47.8,
+     "female": 40.2,
+     "unknown": 12.0
+    },
+    "counts": {
+     "male": 956000,
+     "female": 804000,
+     "unknown": 240000
+    }
+   },
+   "status": "Estimated",
+   "method": "Archetype (Ent_CTV) with brand prior, shrunk toward India internet baseline (weight 0.03); unknown share 12% for shared or logged-out use",
+   "confidence": "Low"
+  },
+  "age": {
+   "value": {
+    "pct": {
+     "18-24": 14.2,
+     "25-34": 28.1,
+     "35-44": 27.9,
+     "45-54": 17.9,
+     "55+": 11.9
+    },
+    "counts": {
+     "18-24": 284000,
+     "25-34": 562000,
+     "35-44": 558000,
+     "45-54": 358000,
+     "55+": 238000
+    }
+   },
+   "status": "Estimated",
+   "method": "Archetype (Ent_CTV) with brand prior, shrunk toward India internet baseline (weight 0.03); describes users 18+",
+   "confidence": "Low"
+  },
+  "income": {
+   "value": {
+    "pct": {
+     "Premium": 6.4,
+     "Upper-Middle": 16.0,
+     "Middle": 32.5,
+     "Lower-Middle": 30.0,
+     "Value": 15.1
+    },
+    "counts": {
+     "Premium": 128000,
+     "Upper-Middle": 320000,
+     "Middle": 650000,
+     "Lower-Middle": 600000,
+     "Value": 302000
+    }
+   },
+   "status": "Estimated",
+   "method": "Environment benchmark (CTV_budget), CPM-tier shift -0.07, language adjustment, shrunk toward baseline",
+   "confidence": "Low"
+  },
+  "affinities": {
+   "value": [
+    "Movie buffs",
+    "Young parents"
+   ],
+   "status": "Estimated",
+   "method": "Rules from category and audience mix (e.g. Young parents: 35-44 >= 24% and female >= 40%)",
+   "confidence": "Low"
+  },
+  "metro_share": {
+   "value": 0.243,
+   "status": "Estimated",
+   "confidence": "Low",
+   "method": "Affluence-based metro share (Premium + Upper-Middle = 22%) with language factor x1.0; no first-party location data"
+  },
+  "metro_split": {
+   "value": {
+    "pct": {
+     "Mumbai": 18.1,
+     "Delhi": 28.8,
+     "Bengaluru": 12.4,
+     "Hyderabad": 7.9,
+     "Chennai": 5.8,
+     "Pune": 7.0,
+     "Kolkata": 13.3,
+     "Ahmedabad": 6.7
+    },
+    "counts": {
+     "Mumbai": 87966,
+     "Delhi": 139968,
+     "Bengaluru": 60264,
+     "Hyderabad": 38394,
+     "Chennai": 28188,
+     "Pune": 34020,
+     "Kolkata": 64638,
+     "Ahmedabad": 32562
+    }
+   },
+   "status": "Estimated",
+   "confidence": "Low",
+   "method": "Metro population weights x share of each metro's users who use the property's languages"
+  },
+  "state_split": {
+   "value": {
+    "pct": {
+     "Uttar Pradesh": 19.3,
+     "Maharashtra": 7.7,
+     "Bihar": 8.0,
+     "West Bengal": 4.1,
+     "Tamil Nadu": 2.4,
+     "Karnataka": 3.1,
+     "Gujarat": 3.6,
+     "Rajasthan": 7.7,
+     "Madhya Pradesh": 7.8,
+     "Andhra Pradesh": 1.6,
+     "Telangana": 2.4,
+     "Kerala": 1.8,
+     "Delhi": 4.4,
+     "Punjab": 1.8,
+     "Odisha": 1.3,
+     "Other states": 23.0
+    },
+    "counts": {
+     "Uttar Pradesh": 386000,
+     "Maharashtra": 154000,
+     "Bihar": 160000,
+     "West Bengal": 82000,
+     "Tamil Nadu": 48000,
+     "Karnataka": 62000,
+     "Gujarat": 72000,
+     "Rajasthan": 154000,
+     "Madhya Pradesh": 156000,
+     "Andhra Pradesh": 32000,
+     "Telangana": 48000,
+     "Kerala": 36000,
+     "Delhi": 88000,
+     "Punjab": 36000,
+     "Odisha": 26000,
+     "Other states": 460000
+    }
+   },
+   "status": "Estimated",
+   "confidence": "Low",
+   "method": "State internet-user share x language fit, normalised to the property's MAU"
+  }
+ },
+ {
+  "property_id": "P12",
+  "name": "BrowseHere",
+  "environments": "CTV",
+  "mau_used": 3000000,
+  "mau_basis": "as given",
+  "cpm_original": 220,
+  "cpm_used": 220,
+  "cpm_flag": "ok",
+  "india_status": "Unverified",
+  "india_confidence": "Low",
+  "india_evidence": "No public information found",
+  "source_rows": "14",
+  "notes": "",
+  "platform": {
+   "value": [
+    "CTV/Smart TV",
+    "Web"
+   ],
+   "status": "Estimated",
+   "method": "Name suggests browser on TV",
+   "confidence": "Low"
+  },
+  "media_type": {
+   "value": [
+    "Video"
+   ],
+   "status": "Estimated",
+   "method": "Rule: OTT and CTV inventory is video; web inventory is display",
+   "confidence": "Medium"
+  },
+  "environment": {
+   "value": [
+    "CTV"
+   ],
+   "status": "Known",
+   "method": "Mapped from the input type (OTT = App + OTT)",
+   "confidence": "High"
+  },
+  "geography": {
+   "value": [
+    "National"
+   ],
+   "status": "Estimated",
+   "method": "Input MAU is India-wide; no state skew evidence found",
+   "confidence": "Medium"
+  },
+  "category": {
+   "value": [
+    "Utilities"
+   ],
+   "status": "Estimated",
+   "method": "Browser product",
+   "confidence": "Low"
+  },
+  "languages": {
+   "value": [
+    "English"
+   ],
+   "status": "Estimated",
+   "method": "No language information",
+   "confidence": "Low"
+  },
+  "floor_cpm": {
+   "value": 165,
+   "status": "Estimated",
+   "method": "75% of CPM used, rounded to ₹5; never above the given CPM",
+   "confidence": "Medium"
+  },
+  "gender": {
+   "value": {
+    "pct": {
+     "male": 47.9,
+     "female": 40.1,
+     "unknown": 12.0
+    },
+    "counts": {
+     "male": 1437000,
+     "female": 1203000,
+     "unknown": 360000
+    }
+   },
+   "status": "Estimated",
+   "method": "Archetype (Ent_CTV) with brand prior, shrunk toward India internet baseline (weight 0.04); unknown share 12% for shared or logged-out use",
+   "confidence": "Low"
+  },
+  "age": {
+   "value": {
+    "pct": {
+     "18-24": 14.3,
+     "25-34": 28.1,
+     "35-44": 27.8,
+     "45-54": 17.9,
+     "55+": 11.9
+    },
+    "counts": {
+     "18-24": 429000,
+     "25-34": 843000,
+     "35-44": 834000,
+     "45-54": 537000,
+     "55+": 357000
+    }
+   },
+   "status": "Estimated",
+   "method": "Archetype (Ent_CTV) with brand prior, shrunk toward India internet baseline (weight 0.04); describes users 18+",
+   "confidence": "Low"
+  },
+  "income": {
+   "value": {
+    "pct": {
+     "Premium": 8.8,
+     "Upper-Middle": 19.6,
+     "Middle": 33.3,
+     "Lower-Middle": 26.5,
+     "Value": 11.8
+    },
+    "counts": {
+     "Premium": 264000,
+     "Upper-Middle": 588000,
+     "Middle": 999000,
+     "Lower-Middle": 795000,
+     "Value": 354000
+    }
+   },
+   "status": "Estimated",
+   "method": "Environment benchmark (CTV_budget), CPM-tier shift +0.00, language adjustment, shrunk toward baseline",
+   "confidence": "Low"
+  },
+  "affinities": {
+   "value": [
+    "Young parents"
+   ],
+   "status": "Estimated",
+   "method": "Rules from category and audience mix (e.g. Young parents: 35-44 >= 24% and female >= 40%)",
+   "confidence": "Low"
+  },
+  "metro_share": {
+   "value": 0.318,
+   "status": "Estimated",
+   "confidence": "Low",
+   "method": "Affluence-based metro share (Premium + Upper-Middle = 28%) with language factor x1.15; no first-party location data"
+  },
+  "metro_split": {
+   "value": {
+    "pct": {
+     "Mumbai": 17.5,
+     "Delhi": 22.6,
+     "Bengaluru": 16.8,
+     "Hyderabad": 9.2,
+     "Chennai": 9.2,
+     "Pune": 7.2,
+     "Kolkata": 12.0,
+     "Ahmedabad": 5.5
+    },
+    "counts": {
+     "Mumbai": 166950,
+     "Delhi": 215604,
+     "Bengaluru": 160272,
+     "Hyderabad": 87768,
+     "Chennai": 87768,
+     "Pune": 68688,
+     "Kolkata": 114480,
+     "Ahmedabad": 52470
+    }
+   },
+   "status": "Estimated",
+   "confidence": "Low",
+   "method": "Metro population weights x share of each metro's users who use the property's languages"
+  },
+  "state_split": {
+   "value": {
+    "pct": {
+     "Uttar Pradesh": 9.6,
+     "Maharashtra": 12.2,
+     "Bihar": 2.8,
+     "West Bengal": 5.8,
+     "Tamil Nadu": 7.7,
+     "Karnataka": 8.0,
+     "Gujarat": 3.9,
+     "Rajasthan": 2.6,
+     "Madhya Pradesh": 2.6,
+     "Andhra Pradesh": 3.5,
+     "Telangana": 4.5,
+     "Kerala": 5.6,
+     "Delhi": 6.8,
+     "Punjab": 1.9,
+     "Odisha": 1.3,
+     "Other states": 21.2
+    },
+    "counts": {
+     "Uttar Pradesh": 288000,
+     "Maharashtra": 366000,
+     "Bihar": 84000,
+     "West Bengal": 174000,
+     "Tamil Nadu": 231000,
+     "Karnataka": 240000,
+     "Gujarat": 117000,
+     "Rajasthan": 78000,
+     "Madhya Pradesh": 78000,
+     "Andhra Pradesh": 105000,
+     "Telangana": 135000,
+     "Kerala": 168000,
+     "Delhi": 204000,
+     "Punjab": 57000,
+     "Odisha": 39000,
+     "Other states": 636000
+    }
+   },
+   "status": "Estimated",
+   "confidence": "Low",
+   "method": "State internet-user share x language fit, normalised to the property's MAU"
+  }
+ },
+ {
+  "property_id": "P13",
+  "name": "TCL Channel",
+  "environments": "CTV",
+  "mau_used": 3500000,
+  "mau_basis": "as given",
+  "cpm_original": 220,
+  "cpm_used": 220,
+  "cpm_flag": "ok",
+  "india_status": "Global",
+  "india_confidence": "Medium",
+  "india_evidence": "TCL's global FAST service; TCL sells TVs in India but no India-specific channel evidence found",
+  "source_rows": "15",
+  "notes": "",
+  "platform": {
+   "value": [
+    "CTV/Smart TV"
+   ],
+   "status": "Known",
+   "method": "Pre-installed streaming channel on TCL TVs",
+   "confidence": "High"
+  },
+  "media_type": {
+   "value": [
+    "Video"
+   ],
+   "status": "Estimated",
+   "method": "Rule: OTT and CTV inventory is video; web inventory is display",
+   "confidence": "Medium"
+  },
+  "environment": {
+   "value": [
+    "CTV"
+   ],
+   "status": "Known",
+   "method": "Mapped from the input type (OTT = App + OTT)",
+   "confidence": "High"
+  },
+  "geography": {
+   "value": [
+    "National"
+   ],
+   "status": "Estimated",
+   "method": "Input MAU is India-wide; no state skew evidence found",
+   "confidence": "Medium"
+  },
+  "category": {
+   "value": [
+    "Entertainment"
+   ],
+   "status": "Estimated",
+   "method": "FAST bundle",
+   "confidence": "Medium"
+  },
+  "languages": {
+   "value": [
+    "English",
+    "Hindi"
+   ],
+   "status": "Estimated",
+   "method": "Assumed English and Hindi for India",
+   "confidence": "Low"
+  },
+  "floor_cpm": {
+   "value": 165,
+   "status": "Estimated",
+   "method": "75% of CPM used, rounded to ₹5; never above the given CPM",
+   "confidence": "Medium"
+  },
+  "gender": {
+   "value": {
+    "pct": {
+     "male": 47.9,
+     "female": 40.1,
+     "unknown": 12.0
+    },
+    "counts": {
+     "male": 1676500,
+     "female": 1403500,
+     "unknown": 420000
+    }
+   },
+   "status": "Estimated",
+   "method": "Archetype (Ent_CTV) with brand prior, shrunk toward India internet baseline (weight 0.04); unknown share 12% for shared or logged-out use",
+   "confidence": "Low"
+  },
+  "age": {
+   "value": {
+    "pct": {
+     "18-24": 14.4,
+     "25-34": 28.1,
+     "35-44": 27.8,
+     "45-54": 17.8,
+     "55+": 11.9
+    },
+    "counts": {
+     "18-24": 504000,
+     "25-34": 983500,
+     "35-44": 973000,
+     "45-54": 623000,
+     "55+": 416500
+    }
+   },
+   "status": "Estimated",
+   "method": "Archetype (Ent_CTV) with brand prior, shrunk toward India internet baseline (weight 0.04); describes users 18+",
+   "confidence": "Low"
+  },
+  "income": {
+   "value": {
+    "pct": {
+     "Premium": 11.8,
+     "Upper-Middle": 21.7,
+     "Middle": 33.8,
+     "Lower-Middle": 23.2,
+     "Value": 9.5
+    },
+    "counts": {
+     "Premium": 413000,
+     "Upper-Middle": 759500,
+     "Middle": 1183000,
+     "Lower-Middle": 812000,
+     "Value": 332500
+    }
+   },
+   "status": "Estimated",
+   "method": "Environment benchmark (CTV_mid), CPM-tier shift +0.00, language adjustment, shrunk toward baseline",
+   "confidence": "Low"
+  },
+  "affinities": {
+   "value": [
+    "Movie buffs",
+    "Young parents"
+   ],
+   "status": "Estimated",
+   "method": "Rules from category and audience mix (e.g. Young parents: 35-44 >= 24% and female >= 40%)",
+   "confidence": "Low"
+  },
+  "metro_share": {
+   "value": 0.304,
+   "status": "Estimated",
+   "confidence": "Low",
+   "method": "Affluence-based metro share (Premium + Upper-Middle = 34%) with language factor x1.0; no first-party location data"
+  },
+  "metro_split": {
+   "value": {
+    "pct": {
+     "Mumbai": 18.1,
+     "Delhi": 28.8,
+     "Bengaluru": 12.4,
+     "Hyderabad": 7.9,
+     "Chennai": 5.8,
+     "Pune": 7.0,
+     "Kolkata": 13.3,
+     "Ahmedabad": 6.7
+    },
+    "counts": {
+     "Mumbai": 192584,
+     "Delhi": 306432,
+     "Bengaluru": 131936,
+     "Hyderabad": 84056,
+     "Chennai": 61712,
+     "Pune": 74480,
+     "Kolkata": 141512,
+     "Ahmedabad": 71288
+    }
+   },
+   "status": "Estimated",
+   "confidence": "Low",
+   "method": "Metro population weights x share of each metro's users who use the property's languages"
+  },
+  "state_split": {
+   "value": {
+    "pct": {
+     "Uttar Pradesh": 19.3,
+     "Maharashtra": 7.7,
+     "Bihar": 8.0,
+     "West Bengal": 4.1,
+     "Tamil Nadu": 2.4,
+     "Karnataka": 3.1,
+     "Gujarat": 3.6,
+     "Rajasthan": 7.7,
+     "Madhya Pradesh": 7.8,
+     "Andhra Pradesh": 1.6,
+     "Telangana": 2.4,
+     "Kerala": 1.8,
+     "Delhi": 4.4,
+     "Punjab": 1.8,
+     "Odisha": 1.3,
+     "Other states": 23.0
+    },
+    "counts": {
+     "Uttar Pradesh": 675500,
+     "Maharashtra": 269500,
+     "Bihar": 280000,
+     "West Bengal": 143500,
+     "Tamil Nadu": 84000,
+     "Karnataka": 108500,
+     "Gujarat": 126000,
+     "Rajasthan": 269500,
+     "Madhya Pradesh": 273000,
+     "Andhra Pradesh": 56000,
+     "Telangana": 84000,
+     "Kerala": 63000,
+     "Delhi": 154000,
+     "Punjab": 63000,
+     "Odisha": 45500,
+     "Other states": 805000
+    }
+   },
+   "status": "Estimated",
+   "confidence": "Low",
+   "method": "State internet-user share x language fit, normalised to the property's MAU"
+  }
+ },
+ {
+  "property_id": "P14",
+  "name": "Jio Setup Box",
+  "environments": "CTV",
+  "mau_used": 15000000,
+  "mau_basis": "as given",
+  "cpm_original": 165,
+  "cpm_used": 165,
+  "cpm_flag": "ok",
+  "india_status": "India",
+  "india_confidence": "High",
+  "india_evidence": "Jio Platforms hardware",
+  "source_rows": "16",
+  "notes": "May overlap JioTV+; kept separate (hardware)",
+  "platform": {
+   "value": [
+    "CTV/Smart TV"
+   ],
+   "status": "Estimated",
+   "method": "Set-top box hardware",
+   "confidence": "High"
+  },
+  "media_type": {
+   "value": [
+    "Video"
+   ],
+   "status": "Estimated",
+   "method": "Rule: OTT and CTV inventory is video; web inventory is display",
+   "confidence": "Medium"
+  },
+  "environment": {
+   "value": [
+    "CTV"
+   ],
+   "status": "Known",
+   "method": "Mapped from the input type (OTT = App + OTT)",
+   "confidence": "High"
+  },
+  "geography": {
+   "value": [
+    "National"
+   ],
+   "status": "Estimated",
+   "method": "Input MAU is India-wide; no state skew evidence found",
+   "confidence": "Medium"
+  },
+  "category": {
+   "value": [
+    "Entertainment",
+    "News",
+    "Sports"
+   ],
+   "status": "Estimated",
+   "method": "Jio ecosystem bundles live TV, news and sports",
+   "confidence": "Medium"
+  },
+  "languages": {
+   "value": [
+    "Hindi",
+    "English",
+    "Tamil",
+    "Telugu",
+    "Kannada",
+    "Malayalam",
+    "Bengali",
+    "Marathi",
+    "Gujarati",
+    "Punjabi",
+    "Odia"
+   ],
+   "status": "Estimated",
+   "method": "Jio TV ecosystem carries 16+ languages (JioTV listing); assumed for the box",
+   "confidence": "Medium"
+  },
+  "floor_cpm": {
+   "value": 125,
+   "status": "Estimated",
+   "method": "75% of CPM used, rounded to ₹5; never above the given CPM",
+   "confidence": "Medium"
+  },
+  "gender": {
+   "value": {
+    "pct": {
+     "male": 56.9,
+     "female": 31.1,
+     "unknown": 12.0
+    },
+    "counts": {
+     "male": 8535000,
+     "female": 4665000,
+     "unknown": 1800000
+    }
+   },
+   "status": "Estimated",
+   "method": "Archetype (Ent_CTV, News, Sports) with brand prior, shrunk toward India internet baseline (weight 0.13); unknown share 12% for shared or logged-out use",
+   "confidence": "Medium"
+  },
+  "age": {
+   "value": {
+    "pct": {
+     "18-24": 17.1,
+     "25-34": 30.1,
+     "35-44": 25.3,
+     "45-54": 15.7,
+     "55+": 11.8
+    },
+    "counts": {
+     "18-24": 2565000,
+     "25-34": 4515000,
+     "35-44": 3795000,
+     "45-54": 2355000,
+     "55+": 1770000
+    }
+   },
+   "status": "Estimated",
+   "method": "Archetype (Ent_CTV, News, Sports) with brand prior, shrunk toward India internet baseline (weight 0.13); describes users 18+",
+   "confidence": "Medium"
+  },
+  "income": {
+   "value": {
+    "pct": {
+     "Premium": 8.4,
+     "Upper-Middle": 17.9,
+     "Middle": 33.3,
+     "Lower-Middle": 27.2,
+     "Value": 13.2
+    },
+    "counts": {
+     "Premium": 1260000,
+     "Upper-Middle": 2685000,
+     "Middle": 4995000,
+     "Lower-Middle": 4080000,
+     "Value": 1980000
+    }
+   },
+   "status": "Estimated",
+   "method": "Environment benchmark (CTV_mid), CPM-tier shift -0.25, language adjustment, shrunk toward baseline",
+   "confidence": "Low"
+  },
+  "affinities": {
+   "value": [
+    "Cricket fans",
+    "Movie buffs",
+    "News followers"
+   ],
+   "status": "Estimated",
+   "method": "Rules from category and audience mix (e.g. Young parents: 35-44 >= 24% and female >= 40%)",
+   "confidence": "Low"
+  },
+  "metro_share": {
+   "value": 0.265,
+   "status": "Estimated",
+   "confidence": "Low",
+   "method": "Affluence-based metro share (Premium + Upper-Middle = 26%) with language factor x1.0; no first-party location data"
+  },
+  "metro_split": {
+   "value": {
+    "pct": {
+     "Mumbai": 16.4,
+     "Delhi": 21.2,
+     "Bengaluru": 13.7,
+     "Hyderabad": 8.8,
+     "Chennai": 9.3,
+     "Pune": 7.2,
+     "Kolkata": 14.7,
+     "Ahmedabad": 8.7
+    },
+    "counts": {
+     "Mumbai": 651900,
+     "Delhi": 842700,
+     "Bengaluru": 544575,
+     "Hyderabad": 349800,
+     "Chennai": 369675,
+     "Pune": 286200,
+     "Kolkata": 584325,
+     "Ahmedabad": 345825
+    }
+   },
+   "status": "Estimated",
+   "confidence": "Low",
+   "method": "Metro population weights x share of each metro's users who use the property's languages"
+  },
+  "state_split": {
+   "value": {
+    "pct": {
+     "Uttar Pradesh": 13.3,
+     "Maharashtra": 9.5,
+     "Bihar": 5.5,
+     "West Bengal": 6.4,
+     "Tamil Nadu": 6.5,
+     "Karnataka": 4.8,
+     "Gujarat": 5.4,
+     "Rajasthan": 5.3,
+     "Madhya Pradesh": 5.4,
+     "Andhra Pradesh": 4.8,
+     "Telangana": 3.4,
+     "Kerala": 3.9,
+     "Delhi": 3.1,
+     "Punjab": 2.2,
+     "Odisha": 2.1,
+     "Other states": 18.4
+    },
+    "counts": {
+     "Uttar Pradesh": 1995000,
+     "Maharashtra": 1425000,
+     "Bihar": 825000,
+     "West Bengal": 960000,
+     "Tamil Nadu": 975000,
+     "Karnataka": 720000,
+     "Gujarat": 810000,
+     "Rajasthan": 795000,
+     "Madhya Pradesh": 810000,
+     "Andhra Pradesh": 720000,
+     "Telangana": 510000,
+     "Kerala": 585000,
+     "Delhi": 465000,
+     "Punjab": 330000,
+     "Odisha": 315000,
+     "Other states": 2760000
+    }
+   },
+   "status": "Estimated",
+   "confidence": "Low",
+   "method": "State internet-user share x language fit, normalised to the property's MAU"
+  }
+ },
+ {
+  "property_id": "P15",
+  "name": "Xiaomi TV+",
+  "environments": "CTV",
+  "mau_used": 5846400,
+  "mau_basis": "as given",
+  "cpm_original": 245,
+  "cpm_used": 245,
+  "cpm_flag": "ok",
+  "india_status": "India",
+  "india_confidence": "Medium",
+  "india_evidence": "Xiaomi TV+ runs on Xiaomi TVs sold in India; India-specific channel lineup not checked",
+  "source_rows": "17",
+  "notes": "Unusually precise user count; verify",
+  "platform": {
+   "value": [
+    "CTV/Smart TV"
+   ],
+   "status": "Estimated",
+   "method": "Runs on Xiaomi smart TVs",
+   "confidence": "Medium"
+  },
+  "media_type": {
+   "value": [
+    "Video"
+   ],
+   "status": "Estimated",
+   "method": "Rule: OTT and CTV inventory is video; web inventory is display",
+   "confidence": "Medium"
+  },
+  "environment": {
+   "value": [
+    "CTV"
+   ],
+   "status": "Known",
+   "method": "Mapped from the input type (OTT = App + OTT)",
+   "confidence": "High"
+  },
+  "geography": {
+   "value": [
+    "National"
+   ],
+   "status": "Estimated",
+   "method": "Input MAU is India-wide; no state skew evidence found",
+   "confidence": "Medium"
+  },
+  "category": {
+   "value": [
+    "Entertainment"
+   ],
+   "status": "Estimated",
+   "method": "FAST/live TV aggregator",
+   "confidence": "Medium"
+  },
+  "languages": {
+   "value": [
+    "Hindi",
+    "English"
+   ],
+   "status": "Estimated",
+   "method": "Default for national FAST services with no language disclosure",
+   "confidence": "Low"
+  },
+  "floor_cpm": {
+   "value": 185,
+   "status": "Estimated",
+   "method": "75% of CPM used, rounded to ₹5; never above the given CPM",
+   "confidence": "Medium"
+  },
+  "gender": {
+   "value": {
+    "pct": {
+     "male": 48.2,
+     "female": 39.8,
+     "unknown": 12.0
+    },
+    "counts": {
+     "male": 2817965,
+     "female": 2326867,
+     "unknown": 701568
+    }
+   },
+   "status": "Estimated",
+   "method": "Archetype (Ent_CTV) with brand prior, shrunk toward India internet baseline (weight 0.07); unknown share 12% for shared or logged-out use",
+   "confidence": "Low"
+  },
+  "age": {
+   "value": {
+    "pct": {
+     "18-24": 14.5,
+     "25-34": 28.2,
+     "35-44": 27.7,
+     "45-54": 17.7,
+     "55+": 11.9
+    },
+    "counts": {
+     "18-24": 847728,
+     "25-34": 1648685,
+     "35-44": 1619453,
+     "45-54": 1034813,
+     "55+": 695721
+    }
+   },
+   "status": "Estimated",
+   "method": "Archetype (Ent_CTV) with brand prior, shrunk toward India internet baseline (weight 0.07); describes users 18+",
+   "confidence": "Low"
+  },
+  "income": {
+   "value": {
+    "pct": {
+     "Premium": 7.8,
+     "Upper-Middle": 18.3,
+     "Middle": 33.5,
+     "Lower-Middle": 27.4,
+     "Value": 13.0
+    },
+    "counts": {
+     "Premium": 456019,
+     "Upper-Middle": 1069891,
+     "Middle": 1958544,
+     "Lower-Middle": 1601914,
+     "Value": 760032
+    }
+   },
+   "status": "Estimated",
+   "method": "Environment benchmark (CTV_budget), CPM-tier shift +0.11, language adjustment, shrunk toward baseline",
+   "confidence": "Low"
+  },
+  "affinities": {
+   "value": [
+    "Movie buffs"
+   ],
+   "status": "Estimated",
+   "method": "Rules from category and audience mix (e.g. Young parents: 35-44 >= 24% and female >= 40%)",
+   "confidence": "Low"
+  },
+  "metro_share": {
+   "value": 0.264,
+   "status": "Estimated",
+   "confidence": "Low",
+   "method": "Affluence-based metro share (Premium + Upper-Middle = 26%) with language factor x1.0; no first-party location data"
+  },
+  "metro_split": {
+   "value": {
+    "pct": {
+     "Mumbai": 18.1,
+     "Delhi": 28.8,
+     "Bengaluru": 12.4,
+     "Hyderabad": 7.9,
+     "Chennai": 5.8,
+     "Pune": 7.0,
+     "Kolkata": 13.3,
+     "Ahmedabad": 6.7
+    },
+    "counts": {
+     "Mumbai": 279364,
+     "Delhi": 444514,
+     "Bengaluru": 191388,
+     "Hyderabad": 121933,
+     "Chennai": 89520,
+     "Pune": 108041,
+     "Kolkata": 205279,
+     "Ahmedabad": 103411
+    }
+   },
+   "status": "Estimated",
+   "confidence": "Low",
+   "method": "Metro population weights x share of each metro's users who use the property's languages"
+  },
+  "state_split": {
+   "value": {
+    "pct": {
+     "Uttar Pradesh": 19.3,
+     "Maharashtra": 7.7,
+     "Bihar": 8.0,
+     "West Bengal": 4.1,
+     "Tamil Nadu": 2.4,
+     "Karnataka": 3.1,
+     "Gujarat": 3.6,
+     "Rajasthan": 7.7,
+     "Madhya Pradesh": 7.8,
+     "Andhra Pradesh": 1.6,
+     "Telangana": 2.4,
+     "Kerala": 1.8,
+     "Delhi": 4.4,
+     "Punjab": 1.8,
+     "Odisha": 1.3,
+     "Other states": 23.0
+    },
+    "counts": {
+     "Uttar Pradesh": 1128355,
+     "Maharashtra": 450173,
+     "Bihar": 467712,
+     "West Bengal": 239703,
+     "Tamil Nadu": 140314,
+     "Karnataka": 181238,
+     "Gujarat": 210470,
+     "Rajasthan": 450173,
+     "Madhya Pradesh": 456019,
+     "Andhra Pradesh": 93542,
+     "Telangana": 140314,
+     "Kerala": 105235,
+     "Delhi": 257242,
+     "Punjab": 105235,
+     "Odisha": 76003,
+     "Other states": 1344672
+    }
+   },
+   "status": "Estimated",
+   "confidence": "Low",
+   "method": "State internet-user share x language fit, normalised to the property's MAU"
+  }
+ },
+ {
+  "property_id": "P16",
+  "name": "Samsung TV Plus",
+  "environments": "CTV",
+  "mau_used": 8000000,
+  "mau_basis": "as given",
+  "cpm_original": 330,
+  "cpm_used": 276,
+  "cpm_flag": "outlier",
+  "india_status": "India",
+  "india_confidence": "High",
+  "india_evidence": "Launched in India Mar 2021; 180+ channels, 14 languages (news.samsung.com/in, Apr 2026)",
+  "source_rows": "18",
+  "notes": "CPM outlier vs CTV median 220; capped at 276",
+  "platform": {
+   "value": [
+    "CTV/Smart TV"
+   ],
+   "status": "Known",
+   "method": "Pre-installed on Samsung Smart TVs",
+   "confidence": "High"
+  },
+  "media_type": {
+   "value": [
+    "Video"
+   ],
+   "status": "Estimated",
+   "method": "Rule: OTT and CTV inventory is video; web inventory is display",
+   "confidence": "Medium"
+  },
+  "environment": {
+   "value": [
+    "CTV"
+   ],
+   "status": "Known",
+   "method": "Mapped from the input type (OTT = App + OTT)",
+   "confidence": "High"
+  },
+  "geography": {
+   "value": [
+    "National"
+   ],
+   "status": "Estimated",
+   "method": "Input MAU is India-wide; no state skew evidence found",
+   "confidence": "Medium"
+  },
+  "category": {
+   "value": [
+    "Entertainment",
+    "News",
+    "Music"
+   ],
+   "status": "Estimated",
+   "method": "FAST lineup includes Aaj Tak HD, India TV and B4U Music",
+   "confidence": "Medium"
+  },
+  "languages": {
+   "value": [
+    "Hindi",
+    "English",
+    "Tamil",
+    "Telugu",
+    "Kannada",
+    "Malayalam",
+    "Bengali",
+    "Marathi"
+   ],
+   "status": "Estimated",
+   "method": "Samsung states 14 languages across 180+ channels; list not published, so the main Indian languages are assumed",
+   "confidence": "Low"
+  },
+  "floor_cpm": {
+   "value": 205,
+   "status": "Estimated",
+   "method": "75% of CPM used, rounded to ₹5; never above the given CPM",
+   "confidence": "Medium"
+  },
+  "gender": {
+   "value": {
+    "pct": {
+     "male": 52.8,
+     "female": 35.2,
+     "unknown": 12.0
+    },
+    "counts": {
+     "male": 4224000,
+     "female": 2816000,
+     "unknown": 960000
+    }
+   },
+   "status": "Estimated",
+   "method": "Archetype (Ent_CTV, News) with brand prior, shrunk toward India internet baseline (weight 0.08); unknown share 12% for shared or logged-out use",
+   "confidence": "Medium"
+  },
+  "age": {
+   "value": {
+    "pct": {
+     "18-24": 15.1,
+     "25-34": 28.3,
+     "35-44": 26.2,
+     "45-54": 17.2,
+     "55+": 13.2
+    },
+    "counts": {
+     "18-24": 1208000,
+     "25-34": 2264000,
+     "35-44": 2096000,
+     "45-54": 1376000,
+     "55+": 1056000
+    }
+   },
+   "status": "Estimated",
+   "method": "Archetype (Ent_CTV, News) with brand prior, shrunk toward India internet baseline (weight 0.08); describes users 18+",
+   "confidence": "Medium"
+  },
+  "income": {
+   "value": {
+    "pct": {
+     "Premium": 22.2,
+     "Upper-Middle": 29.2,
+     "Middle": 30.5,
+     "Lower-Middle": 13.2,
+     "Value": 4.9
+    },
+    "counts": {
+     "Premium": 1776000,
+     "Upper-Middle": 2336000,
+     "Middle": 2440000,
+     "Lower-Middle": 1056000,
+     "Value": 392000
+    }
+   },
+   "status": "Estimated",
+   "method": "Environment benchmark (CTV_premium), CPM-tier shift +0.25, language adjustment, shrunk toward baseline",
+   "confidence": "Low"
+  },
+  "affinities": {
+   "value": [
+    "Movie buffs",
+    "News followers",
+    "Music lovers"
+   ],
+   "status": "Estimated",
+   "method": "Rules from category and audience mix (e.g. Young parents: 35-44 >= 24% and female >= 40%)",
+   "confidence": "Low"
+  },
+  "metro_share": {
+   "value": 0.403,
+   "status": "Estimated",
+   "confidence": "Low",
+   "method": "Affluence-based metro share (Premium + Upper-Middle = 51%) with language factor x1.0; no first-party location data"
+  },
+  "metro_split": {
+   "value": {
+    "pct": {
+     "Mumbai": 16.5,
+     "Delhi": 21.4,
+     "Bengaluru": 14.5,
+     "Hyderabad": 9.3,
+     "Chennai": 9.9,
+     "Pune": 7.6,
+     "Kolkata": 15.6,
+     "Ahmedabad": 5.2
+    },
+    "counts": {
+     "Mumbai": 531960,
+     "Delhi": 689936,
+     "Bengaluru": 467480,
+     "Hyderabad": 299832,
+     "Chennai": 319176,
+     "Pune": 245024,
+     "Kolkata": 502944,
+     "Ahmedabad": 167648
+    }
+   },
+   "status": "Estimated",
+   "confidence": "Low",
+   "method": "Metro population weights x share of each metro's users who use the property's languages"
+  },
+  "state_split": {
+   "value": {
+    "pct": {
+     "Uttar Pradesh": 14.2,
+     "Maharashtra": 10.1,
+     "Bihar": 5.9,
+     "West Bengal": 6.8,
+     "Tamil Nadu": 6.9,
+     "Karnataka": 5.1,
+     "Gujarat": 2.7,
+     "Rajasthan": 5.6,
+     "Madhya Pradesh": 5.8,
+     "Andhra Pradesh": 5.1,
+     "Telangana": 3.6,
+     "Kerala": 4.1,
+     "Delhi": 3.3,
+     "Punjab": 1.3,
+     "Odisha": 1.0,
+     "Other states": 18.5
+    },
+    "counts": {
+     "Uttar Pradesh": 1136000,
+     "Maharashtra": 808000,
+     "Bihar": 472000,
+     "West Bengal": 544000,
+     "Tamil Nadu": 552000,
+     "Karnataka": 408000,
+     "Gujarat": 216000,
+     "Rajasthan": 448000,
+     "Madhya Pradesh": 464000,
+     "Andhra Pradesh": 408000,
+     "Telangana": 288000,
+     "Kerala": 328000,
+     "Delhi": 264000,
+     "Punjab": 104000,
+     "Odisha": 80000,
+     "Other states": 1480000
+    }
+   },
+   "status": "Estimated",
+   "confidence": "Low",
+   "method": "State internet-user share x language fit, normalised to the property's MAU"
+  }
+ },
+ {
+  "property_id": "P17",
+  "name": "MovieArk",
+  "environments": "CTV",
+  "mau_used": 1245600,
+  "mau_basis": "as given",
+  "cpm_original": 220,
+  "cpm_used": 220,
+  "cpm_flag": "ok",
+  "india_status": "Unverified",
+  "india_confidence": "Low",
+  "india_evidence": "Developer FALCON GLOBAL TECH; no India evidence found",
+  "source_rows": "20",
+  "notes": "Unusually precise user count; verify",
+  "platform": {
+   "value": [
+    "Android",
+    "CTV/Smart TV"
+   ],
+   "status": "Estimated",
+   "method": "Android app listing",
+   "confidence": "Low"
+  },
+  "media_type": {
+   "value": [
+    "Video"
+   ],
+   "status": "Estimated",
+   "method": "Rule: OTT and CTV inventory is video; web inventory is display",
+   "confidence": "Medium"
+  },
+  "environment": {
+   "value": [
+    "CTV"
+   ],
+   "status": "Known",
+   "method": "Mapped from the input type (OTT = App + OTT)",
+   "confidence": "High"
+  },
+  "geography": {
+   "value": [
+    "National"
+   ],
+   "status": "Estimated",
+   "method": "Input MAU is India-wide; no state skew evidence found",
+   "confidence": "Medium"
+  },
+  "category": {
+   "value": [
+    "Entertainment"
+   ],
+   "status": "Estimated",
+   "method": "Free movies",
+   "confidence": "Medium"
+  },
+  "languages": {
+   "value": [
+    "English",
+    "Hindi"
+   ],
+   "status": "Estimated",
+   "method": "Assumed English and Hindi",
+   "confidence": "Low"
+  },
+  "floor_cpm": {
+   "value": 165,
+   "status": "Estimated",
+   "method": "75% of CPM used, rounded to ₹5; never above the given CPM",
+   "confidence": "Medium"
+  },
+  "gender": {
+   "value": {
+    "pct": {
+     "male": 56.3,
+     "female": 31.7,
+     "unknown": 12.0
+    },
+    "counts": {
+     "male": 701273,
+     "female": 394855,
+     "unknown": 149472
+    }
+   },
+   "status": "Estimated",
+   "method": "Archetype (Ent_CTV) with brand prior, shrunk toward India internet baseline (weight 0.02); unknown share 12% for shared or logged-out use",
+   "confidence": "Low"
+  },
+  "age": {
+   "value": {
+    "pct": {
+     "18-24": 14.1,
+     "25-34": 28.1,
+     "35-44": 27.9,
+     "45-54": 17.9,
+     "55+": 12.0
+    },
+    "counts": {
+     "18-24": 175630,
+     "25-34": 350014,
+     "35-44": 347522,
+     "45-54": 222962,
+     "55+": 149472
+    }
+   },
+   "status": "Estimated",
+   "method": "Archetype (Ent_CTV) with brand prior, shrunk toward India internet baseline (weight 0.02); describes users 18+",
+   "confidence": "Low"
+  },
+  "income": {
+   "value": {
+    "pct": {
+     "Premium": 7.0,
+     "Upper-Middle": 17.0,
+     "Middle": 32.9,
+     "Lower-Middle": 29.0,
+     "Value": 14.1
+    },
+    "counts": {
+     "Premium": 87192,
+     "Upper-Middle": 211752,
+     "Middle": 409802,
+     "Lower-Middle": 361224,
+     "Value": 175630
+    }
+   },
+   "status": "Estimated",
+   "method": "Environment benchmark (CTV_budget), CPM-tier shift +0.00, language adjustment, shrunk toward baseline",
+   "confidence": "Low"
+  },
+  "affinities": {
+   "value": [
+    "Movie buffs"
+   ],
+   "status": "Estimated",
+   "method": "Rules from category and audience mix (e.g. Young parents: 35-44 >= 24% and female >= 40%)",
+   "confidence": "Low"
+  },
+  "metro_share": {
+   "value": 0.252,
+   "status": "Estimated",
+   "confidence": "Low",
+   "method": "Affluence-based metro share (Premium + Upper-Middle = 24%) with language factor x1.0; no first-party location data"
+  },
+  "metro_split": {
+   "value": {
+    "pct": {
+     "Mumbai": 18.1,
+     "Delhi": 28.8,
+     "Bengaluru": 12.4,
+     "Hyderabad": 7.9,
+     "Chennai": 5.8,
+     "Pune": 7.0,
+     "Kolkata": 13.3,
+     "Ahmedabad": 6.7
+    },
+    "counts": {
+     "Mumbai": 56814,
+     "Delhi": 90401,
+     "Bengaluru": 38922,
+     "Hyderabad": 24797,
+     "Chennai": 18206,
+     "Pune": 21972,
+     "Kolkata": 41748,
+     "Ahmedabad": 21031
+    }
+   },
+   "status": "Estimated",
+   "confidence": "Low",
+   "method": "Metro population weights x share of each metro's users who use the property's languages"
+  },
+  "state_split": {
+   "value": {
+    "pct": {
+     "Uttar Pradesh": 19.3,
+     "Maharashtra": 7.7,
+     "Bihar": 8.0,
+     "West Bengal": 4.1,
+     "Tamil Nadu": 2.4,
+     "Karnataka": 3.1,
+     "Gujarat": 3.6,
+     "Rajasthan": 7.7,
+     "Madhya Pradesh": 7.8,
+     "Andhra Pradesh": 1.6,
+     "Telangana": 2.4,
+     "Kerala": 1.8,
+     "Delhi": 4.4,
+     "Punjab": 1.8,
+     "Odisha": 1.3,
+     "Other states": 23.0
+    },
+    "counts": {
+     "Uttar Pradesh": 240401,
+     "Maharashtra": 95911,
+     "Bihar": 99648,
+     "West Bengal": 51070,
+     "Tamil Nadu": 29894,
+     "Karnataka": 38614,
+     "Gujarat": 44842,
+     "Rajasthan": 95911,
+     "Madhya Pradesh": 97157,
+     "Andhra Pradesh": 19929,
+     "Telangana": 29894,
+     "Kerala": 22421,
+     "Delhi": 54806,
+     "Punjab": 22421,
+     "Odisha": 16193,
+     "Other states": 286488
+    }
+   },
+   "status": "Estimated",
+   "confidence": "Low",
+   "method": "State internet-user share x language fit, normalised to the property's MAU"
+  }
+ },
+ {
+  "property_id": "P18",
+  "name": "Moneycontrol",
+  "environments": "Web/mWeb",
+  "mau_used": 44860000,
+  "mau_basis": "as given",
+  "cpm_original": 85,
+  "cpm_used": 85,
+  "cpm_flag": "ok",
+  "india_status": "India",
+  "india_confidence": "High",
+  "india_evidence": "Indian finance site",
+  "source_rows": "21",
+  "notes": "",
+  "platform": {
+   "value": [
+    "Web"
+   ],
+   "status": "Estimated",
+   "method": "Website row",
+   "confidence": "High"
+  },
+  "media_type": {
+   "value": [
+    "Display"
+   ],
+   "status": "Estimated",
+   "method": "Rule: OTT and CTV inventory is video; web inventory is display",
+   "confidence": "Medium"
+  },
+  "environment": {
+   "value": [
+    "Web/mWeb"
+   ],
+   "status": "Known",
+   "method": "Mapped from the input type (OTT = App + OTT)",
+   "confidence": "High"
+  },
+  "geography": {
+   "value": [
+    "National"
+   ],
+   "status": "Estimated",
+   "method": "Input MAU is India-wide; no state skew evidence found",
+   "confidence": "Medium"
+  },
+  "category": {
+   "value": [
+    "Finance",
+    "News"
+   ],
+   "status": "Estimated",
+   "method": "Markets and business news site",
+   "confidence": "High"
+  },
+  "languages": {
+   "value": [
+    "English"
+   ],
+   "status": "Estimated",
+   "method": "English-language site; Hindi edition is a separate domain",
+   "confidence": "Medium"
+  },
+  "floor_cpm": {
+   "value": 65,
+   "status": "Estimated",
+   "method": "75% of CPM used, rounded to ₹5; never above the given CPM",
+   "confidence": "Medium"
+  },
+  "gender": {
+   "value": {
+    "pct": {
+     "male": 72.4,
+     "female": 19.6,
+     "unknown": 8.0
+    },
+    "counts": {
+     "male": 32478640,
+     "female": 8792560,
+     "unknown": 3588800
+    }
+   },
+   "status": "Estimated",
+   "method": "Archetype (Finance, News) with brand prior, shrunk toward India internet baseline (weight 0.24); unknown share 8% for shared or logged-out use",
+   "confidence": "Medium"
+  },
+  "age": {
+   "value": {
+    "pct": {
+     "18-24": 14.8,
+     "25-34": 30.2,
+     "35-44": 25.7,
+     "45-54": 16.3,
+     "55+": 13.0
+    },
+    "counts": {
+     "18-24": 6639280,
+     "25-34": 13547720,
+     "35-44": 11529020,
+     "45-54": 7312180,
+     "55+": 5831800
+    }
+   },
+   "status": "Estimated",
+   "method": "Archetype (Finance, News) with brand prior, shrunk toward India internet baseline (weight 0.24); describes users 18+",
+   "confidence": "Medium"
+  },
+  "income": {
+   "value": {
+    "pct": {
+     "Premium": 20.0,
+     "Upper-Middle": 28.1,
+     "Middle": 29.1,
+     "Lower-Middle": 15.1,
+     "Value": 7.7
+    },
+    "counts": {
+     "Premium": 8972000,
+     "Upper-Middle": 12605660,
+     "Middle": 13054260,
+     "Lower-Middle": 6773860,
+     "Value": 3454220
+    }
+   },
+   "status": "Estimated",
+   "method": "Environment benchmark (Web_finance), CPM-tier shift +0.21, language adjustment, shrunk toward baseline",
+   "confidence": "Low"
+  },
+  "affinities": {
+   "value": [
+    "News followers",
+    "Investors",
+    "Young professionals",
+    "Auto intenders"
+   ],
+   "status": "Estimated",
+   "method": "Rules from category and audience mix (e.g. Young parents: 35-44 >= 24% and female >= 40%)",
+   "confidence": "Low"
+  },
+  "metro_share": {
+   "value": 0.442,
+   "status": "Estimated",
+   "confidence": "Low",
+   "method": "Affluence-based metro share (Premium + Upper-Middle = 48%) with language factor x1.15; no first-party location data"
+  },
+  "metro_split": {
+   "value": {
+    "pct": {
+     "Mumbai": 17.5,
+     "Delhi": 22.6,
+     "Bengaluru": 16.8,
+     "Hyderabad": 9.2,
+     "Chennai": 9.2,
+     "Pune": 7.2,
+     "Kolkata": 12.0,
+     "Ahmedabad": 5.5
+    },
+    "counts": {
+     "Mumbai": 3469921,
+     "Delhi": 4481155,
+     "Bengaluru": 3331124,
+     "Hyderabad": 1824187,
+     "Chennai": 1824187,
+     "Pune": 1427625,
+     "Kolkata": 2379374,
+     "Ahmedabad": 1090547
+    }
+   },
+   "status": "Estimated",
+   "confidence": "Low",
+   "method": "Metro population weights x share of each metro's users who use the property's languages"
+  },
+  "state_split": {
+   "value": {
+    "pct": {
+     "Uttar Pradesh": 9.6,
+     "Maharashtra": 12.2,
+     "Bihar": 2.8,
+     "West Bengal": 5.8,
+     "Tamil Nadu": 7.7,
+     "Karnataka": 8.0,
+     "Gujarat": 3.9,
+     "Rajasthan": 2.6,
+     "Madhya Pradesh": 2.6,
+     "Andhra Pradesh": 3.5,
+     "Telangana": 4.5,
+     "Kerala": 5.6,
+     "Delhi": 6.8,
+     "Punjab": 1.9,
+     "Odisha": 1.3,
+     "Other states": 21.2
+    },
+    "counts": {
+     "Uttar Pradesh": 4306560,
+     "Maharashtra": 5472920,
+     "Bihar": 1256080,
+     "West Bengal": 2601880,
+     "Tamil Nadu": 3454220,
+     "Karnataka": 3588800,
+     "Gujarat": 1749540,
+     "Rajasthan": 1166360,
+     "Madhya Pradesh": 1166360,
+     "Andhra Pradesh": 1570100,
+     "Telangana": 2018700,
+     "Kerala": 2512160,
+     "Delhi": 3050480,
+     "Punjab": 852340,
+     "Odisha": 583180,
+     "Other states": 9510320
+    }
+   },
+   "status": "Estimated",
+   "confidence": "Low",
+   "method": "State internet-user share x language fit, normalised to the property's MAU"
+  }
+ },
+ {
+  "property_id": "P19",
+  "name": "NewsBytes",
+  "environments": "Web/mWeb",
+  "mau_used": 15000000,
+  "mau_basis": "as given",
+  "cpm_original": 80,
+  "cpm_used": 80,
+  "cpm_flag": "ok",
+  "india_status": "India",
+  "india_confidence": "High",
+  "india_evidence": "Indian news app and site",
+  "source_rows": "22",
+  "notes": "",
+  "platform": {
+   "value": [
+    "Web"
+   ],
+   "status": "Estimated",
+   "method": "Website row",
+   "confidence": "High"
+  },
+  "media_type": {
+   "value": [
+    "Display"
+   ],
+   "status": "Estimated",
+   "method": "Rule: OTT and CTV inventory is video; web inventory is display",
+   "confidence": "Medium"
+  },
+  "environment": {
+   "value": [
+    "Web/mWeb"
+   ],
+   "status": "Known",
+   "method": "Mapped from the input type (OTT = App + OTT)",
+   "confidence": "High"
+  },
+  "geography": {
+   "value": [
+    "National"
+   ],
+   "status": "Estimated",
+   "method": "Input MAU is India-wide; no state skew evidence found",
+   "confidence": "Medium"
+  },
+  "category": {
+   "value": [
+    "News"
+   ],
+   "status": "Estimated",
+   "method": "Short-news publisher",
+   "confidence": "High"
+  },
+  "languages": {
+   "value": [
+    "English",
+    "Hindi"
+   ],
+   "status": "Estimated",
+   "method": "Site and app publish in English and Hindi",
+   "confidence": "Medium"
+  },
+  "floor_cpm": {
+   "value": 60,
+   "status": "Estimated",
+   "method": "75% of CPM used, rounded to ₹5; never above the given CPM",
+   "confidence": "Medium"
+  },
+  "gender": {
+   "value": {
+    "pct": {
+     "male": 57.4,
+     "female": 34.6,
+     "unknown": 8.0
+    },
+    "counts": {
+     "male": 8610000,
+     "female": 5190000,
+     "unknown": 1200000
+    }
+   },
+   "status": "Estimated",
+   "method": "Archetype (News) with brand prior, shrunk toward India internet baseline (weight 0.13); unknown share 8% for shared or logged-out use",
+   "confidence": "Medium"
+  },
+  "age": {
+   "value": {
+    "pct": {
+     "18-24": 17.3,
+     "25-34": 30.5,
+     "35-44": 24.7,
+     "45-54": 15.2,
+     "55+": 12.3
+    },
+    "counts": {
+     "18-24": 2595000,
+     "25-34": 4575000,
+     "35-44": 3705000,
+     "45-54": 2280000,
+     "55+": 1845000
+    }
+   },
+   "status": "Estimated",
+   "method": "Archetype (News) with brand prior, shrunk toward India internet baseline (weight 0.13); describes users 18+",
+   "confidence": "Medium"
+  },
+  "income": {
+   "value": {
+    "pct": {
+     "Premium": 9.4,
+     "Upper-Middle": 19.8,
+     "Middle": 32.6,
+     "Lower-Middle": 24.0,
+     "Value": 14.2
+    },
+    "counts": {
+     "Premium": 1410000,
+     "Upper-Middle": 2970000,
+     "Middle": 4890000,
+     "Lower-Middle": 3600000,
+     "Value": 2130000
+    }
+   },
+   "status": "Estimated",
+   "method": "Environment benchmark (Web_news), CPM-tier shift +0.14, language adjustment, shrunk toward baseline",
+   "confidence": "Low"
+  },
+  "affinities": {
+   "value": [
+    "News followers"
+   ],
+   "status": "Estimated",
+   "method": "Rules from category and audience mix (e.g. Young parents: 35-44 >= 24% and female >= 40%)",
+   "confidence": "Low"
+  },
+  "metro_share": {
+   "value": 0.281,
+   "status": "Estimated",
+   "confidence": "Low",
+   "method": "Affluence-based metro share (Premium + Upper-Middle = 29%) with language factor x1.0; no first-party location data"
+  },
+  "metro_split": {
+   "value": {
+    "pct": {
+     "Mumbai": 18.1,
+     "Delhi": 28.8,
+     "Bengaluru": 12.4,
+     "Hyderabad": 7.9,
+     "Chennai": 5.8,
+     "Pune": 7.0,
+     "Kolkata": 13.3,
+     "Ahmedabad": 6.7
+    },
+    "counts": {
+     "Mumbai": 762915,
+     "Delhi": 1213920,
+     "Bengaluru": 522660,
+     "Hyderabad": 332985,
+     "Chennai": 244470,
+     "Pune": 295050,
+     "Kolkata": 560595,
+     "Ahmedabad": 282405
+    }
+   },
+   "status": "Estimated",
+   "confidence": "Low",
+   "method": "Metro population weights x share of each metro's users who use the property's languages"
+  },
+  "state_split": {
+   "value": {
+    "pct": {
+     "Uttar Pradesh": 19.3,
+     "Maharashtra": 7.7,
+     "Bihar": 8.0,
+     "West Bengal": 4.1,
+     "Tamil Nadu": 2.4,
+     "Karnataka": 3.1,
+     "Gujarat": 3.6,
+     "Rajasthan": 7.7,
+     "Madhya Pradesh": 7.8,
+     "Andhra Pradesh": 1.6,
+     "Telangana": 2.4,
+     "Kerala": 1.8,
+     "Delhi": 4.4,
+     "Punjab": 1.8,
+     "Odisha": 1.3,
+     "Other states": 23.0
+    },
+    "counts": {
+     "Uttar Pradesh": 2895000,
+     "Maharashtra": 1155000,
+     "Bihar": 1200000,
+     "West Bengal": 615000,
+     "Tamil Nadu": 360000,
+     "Karnataka": 465000,
+     "Gujarat": 540000,
+     "Rajasthan": 1155000,
+     "Madhya Pradesh": 1170000,
+     "Andhra Pradesh": 240000,
+     "Telangana": 360000,
+     "Kerala": 270000,
+     "Delhi": 660000,
+     "Punjab": 270000,
+     "Odisha": 195000,
+     "Other states": 3450000
+    }
+   },
+   "status": "Estimated",
+   "confidence": "Low",
+   "method": "State internet-user share x language fit, normalised to the property's MAU"
+  }
+ },
+ {
+  "property_id": "P20",
+  "name": "Cricbuzz",
+  "environments": "Web/mWeb",
+  "mau_used": 60000000,
+  "mau_basis": "as given",
+  "cpm_original": 70,
+  "cpm_used": 70,
+  "cpm_flag": "ok",
+  "india_status": "India",
+  "india_confidence": "High",
+  "india_evidence": "Indian cricket site",
+  "source_rows": "23",
+  "notes": "",
+  "platform": {
+   "value": [
+    "Web"
+   ],
+   "status": "Estimated",
+   "method": "Website row",
+   "confidence": "High"
+  },
+  "media_type": {
+   "value": [
+    "Display"
+   ],
+   "status": "Estimated",
+   "method": "Rule: OTT and CTV inventory is video; web inventory is display",
+   "confidence": "Medium"
+  },
+  "environment": {
+   "value": [
+    "Web/mWeb"
+   ],
+   "status": "Known",
+   "method": "Mapped from the input type (OTT = App + OTT)",
+   "confidence": "High"
+  },
+  "geography": {
+   "value": [
+    "National"
+   ],
+   "status": "Estimated",
+   "method": "Input MAU is India-wide; no state skew evidence found",
+   "confidence": "Medium"
+  },
+  "category": {
+   "value": [
+    "Sports"
+   ],
+   "status": "Estimated",
+   "method": "Cricket scores and news",
+   "confidence": "High"
+  },
+  "languages": {
+   "value": [
+    "English",
+    "Hindi"
+   ],
+   "status": "Estimated",
+   "method": "English and Hindi editions",
+   "confidence": "Medium"
+  },
+  "floor_cpm": {
+   "value": 50,
+   "status": "Estimated",
+   "method": "75% of CPM used, rounded to ₹5; never above the given CPM",
+   "confidence": "Medium"
+  },
+  "gender": {
+   "value": {
+    "pct": {
+     "male": 71.3,
+     "female": 20.7,
+     "unknown": 8.0
+    },
+    "counts": {
+     "male": 42780000,
+     "female": 12420000,
+     "unknown": 4800000
+    }
+   },
+   "status": "Estimated",
+   "method": "Archetype (Sports) with brand prior, shrunk toward India internet baseline (weight 0.27); unknown share 8% for shared or logged-out use",
+   "confidence": "Medium"
+  },
+  "age": {
+   "value": {
+    "pct": {
+     "18-24": 21.1,
+     "25-34": 34.1,
+     "35-44": 23.7,
+     "45-54": 12.7,
+     "55+": 8.4
+    },
+    "counts": {
+     "18-24": 12660000,
+     "25-34": 20460000,
+     "35-44": 14220000,
+     "45-54": 7620000,
+     "55+": 5040000
+    }
+   },
+   "status": "Estimated",
+   "method": "Archetype (Sports) with brand prior, shrunk toward India internet baseline (weight 0.27); describes users 18+",
+   "confidence": "Medium"
+  },
+  "income": {
+   "value": {
+    "pct": {
+     "Premium": 7.5,
+     "Upper-Middle": 16.9,
+     "Middle": 31.5,
+     "Lower-Middle": 26.5,
+     "Value": 17.6
+    },
+    "counts": {
+     "Premium": 4500000,
+     "Upper-Middle": 10140000,
+     "Middle": 18900000,
+     "Lower-Middle": 15900000,
+     "Value": 10560000
+    }
+   },
+   "status": "Estimated",
+   "method": "Environment benchmark (Web_news), CPM-tier shift +0.00, language adjustment, shrunk toward baseline",
+   "confidence": "Low"
+  },
+  "affinities": {
+   "value": [
+    "Cricket fans",
+    "Young professionals"
+   ],
+   "status": "Estimated",
+   "method": "Rules from category and audience mix (e.g. Young parents: 35-44 >= 24% and female >= 40%)",
+   "confidence": "Low"
+  },
+  "metro_share": {
+   "value": 0.254,
+   "status": "Estimated",
+   "confidence": "Low",
+   "method": "Affluence-based metro share (Premium + Upper-Middle = 24%) with language factor x1.0; no first-party location data"
+  },
+  "metro_split": {
+   "value": {
+    "pct": {
+     "Mumbai": 18.1,
+     "Delhi": 28.8,
+     "Bengaluru": 12.4,
+     "Hyderabad": 7.9,
+     "Chennai": 5.8,
+     "Pune": 7.0,
+     "Kolkata": 13.3,
+     "Ahmedabad": 6.7
+    },
+    "counts": {
+     "Mumbai": 2758440,
+     "Delhi": 4389120,
+     "Bengaluru": 1889760,
+     "Hyderabad": 1203960,
+     "Chennai": 883920,
+     "Pune": 1066800,
+     "Kolkata": 2026920,
+     "Ahmedabad": 1021080
+    }
+   },
+   "status": "Estimated",
+   "confidence": "Low",
+   "method": "Metro population weights x share of each metro's users who use the property's languages"
+  },
+  "state_split": {
+   "value": {
+    "pct": {
+     "Uttar Pradesh": 19.3,
+     "Maharashtra": 7.7,
+     "Bihar": 8.0,
+     "West Bengal": 4.1,
+     "Tamil Nadu": 2.4,
+     "Karnataka": 3.1,
+     "Gujarat": 3.6,
+     "Rajasthan": 7.7,
+     "Madhya Pradesh": 7.8,
+     "Andhra Pradesh": 1.6,
+     "Telangana": 2.4,
+     "Kerala": 1.8,
+     "Delhi": 4.4,
+     "Punjab": 1.8,
+     "Odisha": 1.3,
+     "Other states": 23.0
+    },
+    "counts": {
+     "Uttar Pradesh": 11580000,
+     "Maharashtra": 4620000,
+     "Bihar": 4800000,
+     "West Bengal": 2460000,
+     "Tamil Nadu": 1440000,
+     "Karnataka": 1860000,
+     "Gujarat": 2160000,
+     "Rajasthan": 4620000,
+     "Madhya Pradesh": 4680000,
+     "Andhra Pradesh": 960000,
+     "Telangana": 1440000,
+     "Kerala": 1080000,
+     "Delhi": 2640000,
+     "Punjab": 1080000,
+     "Odisha": 780000,
+     "Other states": 13800000
+    }
+   },
+   "status": "Estimated",
+   "confidence": "Low",
+   "method": "State internet-user share x language fit, normalised to the property's MAU"
+  }
+ },
+ {
+  "property_id": "P21",
+  "name": "Navbharat Times",
+  "environments": "Web/mWeb",
+  "mau_used": 40000000,
+  "mau_basis": "as given",
+  "cpm_original": 70,
+  "cpm_used": 70,
+  "cpm_flag": "ok",
+  "india_status": "India",
+  "india_confidence": "High",
+  "india_evidence": "Times Group Hindi news",
+  "source_rows": "24",
+  "notes": "",
+  "platform": {
+   "value": [
+    "Web"
+   ],
+   "status": "Estimated",
+   "method": "Website row",
+   "confidence": "High"
+  },
+  "media_type": {
+   "value": [
+    "Display"
+   ],
+   "status": "Estimated",
+   "method": "Rule: OTT and CTV inventory is video; web inventory is display",
+   "confidence": "Medium"
+  },
+  "environment": {
+   "value": [
+    "Web/mWeb"
+   ],
+   "status": "Known",
+   "method": "Mapped from the input type (OTT = App + OTT)",
+   "confidence": "High"
+  },
+  "geography": {
+   "value": [
+    "National"
+   ],
+   "status": "Estimated",
+   "method": "Input MAU is India-wide; no state skew evidence found",
+   "confidence": "Medium"
+  },
+  "category": {
+   "value": [
+    "News"
+   ],
+   "status": "Estimated",
+   "method": "Times Group Hindi newspaper",
+   "confidence": "High"
+  },
+  "languages": {
+   "value": [
+    "Hindi"
+   ],
+   "status": "Estimated",
+   "method": "Hindi newspaper",
+   "confidence": "High"
+  },
+  "floor_cpm": {
+   "value": 50,
+   "status": "Estimated",
+   "method": "75% of CPM used, rounded to ₹5; never above the given CPM",
+   "confidence": "Medium"
+  },
+  "gender": {
+   "value": {
+    "pct": {
+     "male": 61.2,
+     "female": 30.8,
+     "unknown": 8.0
+    },
+    "counts": {
+     "male": 24480000,
+     "female": 12320000,
+     "unknown": 3200000
+    }
+   },
+   "status": "Estimated",
+   "method": "Archetype (News) with brand prior, shrunk toward India internet baseline (weight 0.23); unknown share 8% for shared or logged-out use",
+   "confidence": "Medium"
+  },
+  "age": {
+   "value": {
+    "pct": {
+     "18-24": 17.5,
+     "25-34": 30.1,
+     "35-44": 24.5,
+     "45-54": 15.4,
+     "55+": 12.5
+    },
+    "counts": {
+     "18-24": 7000000,
+     "25-34": 12040000,
+     "35-44": 9800000,
+     "45-54": 6160000,
+     "55+": 5000000
+    }
+   },
+   "status": "Estimated",
+   "method": "Archetype (News) with brand prior, shrunk toward India internet baseline (weight 0.23); describes users 18+",
+   "confidence": "Medium"
+  },
+  "income": {
+   "value": {
+    "pct": {
+     "Premium": 7.7,
+     "Upper-Middle": 17.5,
+     "Middle": 31.9,
+     "Lower-Middle": 26.0,
+     "Value": 16.9
+    },
+    "counts": {
+     "Premium": 3080000,
+     "Upper-Middle": 7000000,
+     "Middle": 12760000,
+     "Lower-Middle": 10400000,
+     "Value": 6760000
+    }
+   },
+   "status": "Estimated",
+   "method": "Environment benchmark (Web_news), CPM-tier shift +0.00, language adjustment, shrunk toward baseline",
+   "confidence": "Low"
+  },
+  "affinities": {
+   "value": [
+    "News followers"
+   ],
+   "status": "Estimated",
+   "method": "Rules from category and audience mix (e.g. Young parents: 35-44 >= 24% and female >= 40%)",
+   "confidence": "Low"
+  },
+  "metro_share": {
+   "value": 0.207,
+   "status": "Estimated",
+   "confidence": "Low",
+   "method": "Affluence-based metro share (Premium + Upper-Middle = 25%) with language factor x0.8; no first-party location data"
+  },
+  "metro_split": {
+   "value": {
+    "pct": {
+     "Mumbai": 19.0,
+     "Delhi": 35.5,
+     "Bengaluru": 8.7,
+     "Hyderabad": 6.7,
+     "Chennai": 2.2,
+     "Pune": 7.0,
+     "Kolkata": 13.9,
+     "Ahmedabad": 7.0
+    },
+    "counts": {
+     "Mumbai": 1573200,
+     "Delhi": 2939400,
+     "Bengaluru": 720360,
+     "Hyderabad": 554760,
+     "Chennai": 182160,
+     "Pune": 579600,
+     "Kolkata": 1150920,
+     "Ahmedabad": 579600
+    }
+   },
+   "status": "Estimated",
+   "confidence": "Low",
+   "method": "Metro population weights x share of each metro's users who use the property's languages"
+  },
+  "state_split": {
+   "value": {
+    "pct": {
+     "Uttar Pradesh": 22.2,
+     "Maharashtra": 6.6,
+     "Bihar": 9.2,
+     "West Bengal": 3.6,
+     "Tamil Nadu": 0.6,
+     "Karnataka": 1.5,
+     "Gujarat": 3.5,
+     "Rajasthan": 8.9,
+     "Madhya Pradesh": 9.1,
+     "Andhra Pradesh": 0.9,
+     "Telangana": 1.7,
+     "Kerala": 0.6,
+     "Delhi": 4.7,
+     "Punjab": 1.8,
+     "Odisha": 1.2,
+     "Other states": 23.9
+    },
+    "counts": {
+     "Uttar Pradesh": 8880000,
+     "Maharashtra": 2640000,
+     "Bihar": 3680000,
+     "West Bengal": 1440000,
+     "Tamil Nadu": 240000,
+     "Karnataka": 600000,
+     "Gujarat": 1400000,
+     "Rajasthan": 3560000,
+     "Madhya Pradesh": 3640000,
+     "Andhra Pradesh": 360000,
+     "Telangana": 680000,
+     "Kerala": 240000,
+     "Delhi": 1880000,
+     "Punjab": 720000,
+     "Odisha": 480000,
+     "Other states": 9560000
+    }
+   },
+   "status": "Estimated",
+   "confidence": "Low",
+   "method": "State internet-user share x language fit, normalised to the property's MAU"
+  }
+ },
+ {
+  "property_id": "P22",
+  "name": "LearnCBSE",
+  "environments": "Web/mWeb",
+  "mau_used": 10000000,
+  "mau_basis": "as given",
+  "cpm_original": 70,
+  "cpm_used": 70,
+  "cpm_flag": "ok",
+  "india_status": "India",
+  "india_confidence": "High",
+  "india_evidence": "Indian CBSE education site",
+  "source_rows": "25",
+  "notes": "",
+  "platform": {
+   "value": [
+    "Web"
+   ],
+   "status": "Estimated",
+   "method": "Website row",
+   "confidence": "High"
+  },
+  "media_type": {
+   "value": [
+    "Display"
+   ],
+   "status": "Estimated",
+   "method": "Rule: OTT and CTV inventory is video; web inventory is display",
+   "confidence": "Medium"
+  },
+  "environment": {
+   "value": [
+    "Web/mWeb"
+   ],
+   "status": "Known",
+   "method": "Mapped from the input type (OTT = App + OTT)",
+   "confidence": "High"
+  },
+  "geography": {
+   "value": [
+    "National"
+   ],
+   "status": "Estimated",
+   "method": "Input MAU is India-wide; no state skew evidence found",
+   "confidence": "Medium"
+  },
+  "category": {
+   "value": [
+    "Education"
+   ],
+   "status": "Estimated",
+   "method": "CBSE study material",
+   "confidence": "High"
+  },
+  "languages": {
+   "value": [
+    "English",
+    "Hindi"
+   ],
+   "status": "Estimated",
+   "method": "English material with Hindi-medium solutions",
+   "confidence": "Low"
+  },
+  "floor_cpm": {
+   "value": 50,
+   "status": "Estimated",
+   "method": "75% of CPM used, rounded to ₹5; never above the given CPM",
+   "confidence": "Medium"
+  },
+  "gender": {
+   "value": {
+    "pct": {
+     "male": 45.7,
+     "female": 46.3,
+     "unknown": 8.0
+    },
+    "counts": {
+     "male": 4570000,
+     "female": 4630000,
+     "unknown": 800000
+    }
+   },
+   "status": "Estimated",
+   "method": "Archetype (Education) with brand prior, shrunk toward India internet baseline (weight 0.10); unknown share 8% for shared or logged-out use",
+   "confidence": "Low"
+  },
+  "age": {
+   "value": {
+    "pct": {
+     "18-24": 29.2,
+     "25-34": 21.1,
+     "35-44": 29.3,
+     "45-54": 14.0,
+     "55+": 6.4
+    },
+    "counts": {
+     "18-24": 2920000,
+     "25-34": 2110000,
+     "35-44": 2930000,
+     "45-54": 1400000,
+     "55+": 640000
+    }
+   },
+   "status": "Estimated",
+   "method": "Archetype (Education) with brand prior, shrunk toward India internet baseline (weight 0.10); describes users 18+",
+   "confidence": "Low"
+  },
+  "income": {
+   "value": {
+    "pct": {
+     "Premium": 6.0,
+     "Upper-Middle": 14.9,
+     "Middle": 30.9,
+     "Lower-Middle": 28.0,
+     "Value": 20.2
+    },
+    "counts": {
+     "Premium": 600000,
+     "Upper-Middle": 1490000,
+     "Middle": 3090000,
+     "Lower-Middle": 2800000,
+     "Value": 2020000
+    }
+   },
+   "status": "Estimated",
+   "method": "Environment benchmark (Web_edu), CPM-tier shift +0.00, language adjustment, shrunk toward baseline",
+   "confidence": "Low"
+  },
+  "affinities": {
+   "value": [
+    "Students",
+    "Young parents"
+   ],
+   "status": "Estimated",
+   "method": "Rules from category and audience mix (e.g. Young parents: 35-44 >= 24% and female >= 40%)",
+   "confidence": "Low"
+  },
+  "metro_share": {
+   "value": 0.235,
+   "status": "Estimated",
+   "confidence": "Low",
+   "method": "Affluence-based metro share (Premium + Upper-Middle = 21%) with language factor x1.0; no first-party location data"
+  },
+  "metro_split": {
+   "value": {
+    "pct": {
+     "Mumbai": 18.1,
+     "Delhi": 28.8,
+     "Bengaluru": 12.4,
+     "Hyderabad": 7.9,
+     "Chennai": 5.8,
+     "Pune": 7.0,
+     "Kolkata": 13.3,
+     "Ahmedabad": 6.7
+    },
+    "counts": {
+     "Mumbai": 425350,
+     "Delhi": 676800,
+     "Bengaluru": 291400,
+     "Hyderabad": 185650,
+     "Chennai": 136300,
+     "Pune": 164500,
+     "Kolkata": 312550,
+     "Ahmedabad": 157450
+    }
+   },
+   "status": "Estimated",
+   "confidence": "Low",
+   "method": "Metro population weights x share of each metro's users who use the property's languages"
+  },
+  "state_split": {
+   "value": {
+    "pct": {
+     "Uttar Pradesh": 19.3,
+     "Maharashtra": 7.7,
+     "Bihar": 8.0,
+     "West Bengal": 4.1,
+     "Tamil Nadu": 2.4,
+     "Karnataka": 3.1,
+     "Gujarat": 3.6,
+     "Rajasthan": 7.7,
+     "Madhya Pradesh": 7.8,
+     "Andhra Pradesh": 1.6,
+     "Telangana": 2.4,
+     "Kerala": 1.8,
+     "Delhi": 4.4,
+     "Punjab": 1.8,
+     "Odisha": 1.3,
+     "Other states": 23.0
+    },
+    "counts": {
+     "Uttar Pradesh": 1930000,
+     "Maharashtra": 770000,
+     "Bihar": 800000,
+     "West Bengal": 410000,
+     "Tamil Nadu": 240000,
+     "Karnataka": 310000,
+     "Gujarat": 360000,
+     "Rajasthan": 770000,
+     "Madhya Pradesh": 780000,
+     "Andhra Pradesh": 160000,
+     "Telangana": 240000,
+     "Kerala": 180000,
+     "Delhi": 440000,
+     "Punjab": 180000,
+     "Odisha": 130000,
+     "Other states": 2300000
+    }
+   },
+   "status": "Estimated",
+   "confidence": "Low",
+   "method": "State internet-user share x language fit, normalised to the property's MAU"
+  }
+ },
+ {
+  "property_id": "P23",
+  "name": "Hindustan Times",
+  "environments": "Web/mWeb",
+  "mau_used": 60000000,
+  "mau_basis": "as given",
+  "cpm_original": 70,
+  "cpm_used": 70,
+  "cpm_flag": "ok",
+  "india_status": "India",
+  "india_confidence": "High",
+  "india_evidence": "Indian English news",
+  "source_rows": "26",
+  "notes": "",
+  "platform": {
+   "value": [
+    "Web"
+   ],
+   "status": "Estimated",
+   "method": "Website row",
+   "confidence": "High"
+  },
+  "media_type": {
+   "value": [
+    "Display"
+   ],
+   "status": "Estimated",
+   "method": "Rule: OTT and CTV inventory is video; web inventory is display",
+   "confidence": "Medium"
+  },
+  "environment": {
+   "value": [
+    "Web/mWeb"
+   ],
+   "status": "Known",
+   "method": "Mapped from the input type (OTT = App + OTT)",
+   "confidence": "High"
+  },
+  "geography": {
+   "value": [
+    "National"
+   ],
+   "status": "Estimated",
+   "method": "Input MAU is India-wide; no state skew evidence found",
+   "confidence": "Medium"
+  },
+  "category": {
+   "value": [
+    "News"
+   ],
+   "status": "Estimated",
+   "method": "English national newspaper",
+   "confidence": "High"
+  },
+  "languages": {
+   "value": [
+    "English"
+   ],
+   "status": "Estimated",
+   "method": "English newspaper",
+   "confidence": "High"
+  },
+  "floor_cpm": {
+   "value": 50,
+   "status": "Estimated",
+   "method": "75% of CPM used, rounded to ₹5; never above the given CPM",
+   "confidence": "Medium"
+  },
+  "gender": {
+   "value": {
+    "pct": {
+     "male": 60.5,
+     "female": 31.5,
+     "unknown": 8.0
+    },
+    "counts": {
+     "male": 36300000,
+     "female": 18900000,
+     "unknown": 4800000
+    }
+   },
+   "status": "Estimated",
+   "method": "Archetype (News) with brand prior, shrunk toward India internet baseline (weight 0.27); unknown share 8% for shared or logged-out use",
+   "confidence": "Medium"
+  },
+  "age": {
+   "value": {
+    "pct": {
+     "18-24": 17.4,
+     "25-34": 29.7,
+     "35-44": 24.5,
+     "45-54": 15.6,
+     "55+": 12.8
+    },
+    "counts": {
+     "18-24": 10440000,
+     "25-34": 17820000,
+     "35-44": 14700000,
+     "45-54": 9360000,
+     "55+": 7680000
+    }
+   },
+   "status": "Estimated",
+   "method": "Archetype (News) with brand prior, shrunk toward India internet baseline (weight 0.27); describes users 18+",
+   "confidence": "Medium"
+  },
+  "income": {
+   "value": {
+    "pct": {
+     "Premium": 9.8,
+     "Upper-Middle": 20.1,
+     "Middle": 32.0,
+     "Lower-Middle": 23.8,
+     "Value": 14.3
+    },
+    "counts": {
+     "Premium": 5880000,
+     "Upper-Middle": 12060000,
+     "Middle": 19200000,
+     "Lower-Middle": 14280000,
+     "Value": 8580000
+    }
+   },
+   "status": "Estimated",
+   "method": "Environment benchmark (Web_news), CPM-tier shift +0.00, language adjustment, shrunk toward baseline",
+   "confidence": "Low"
+  },
+  "affinities": {
+   "value": [
+    "News followers"
+   ],
+   "status": "Estimated",
+   "method": "Rules from category and audience mix (e.g. Young parents: 35-44 >= 24% and female >= 40%)",
+   "confidence": "Low"
+  },
+  "metro_share": {
+   "value": 0.327,
+   "status": "Estimated",
+   "confidence": "Low",
+   "method": "Affluence-based metro share (Premium + Upper-Middle = 30%) with language factor x1.15; no first-party location data"
+  },
+  "metro_split": {
+   "value": {
+    "pct": {
+     "Mumbai": 17.5,
+     "Delhi": 22.6,
+     "Bengaluru": 16.8,
+     "Hyderabad": 9.2,
+     "Chennai": 9.2,
+     "Pune": 7.2,
+     "Kolkata": 12.0,
+     "Ahmedabad": 5.5
+    },
+    "counts": {
+     "Mumbai": 3433500,
+     "Delhi": 4434120,
+     "Bengaluru": 3296160,
+     "Hyderabad": 1805040,
+     "Chennai": 1805040,
+     "Pune": 1412640,
+     "Kolkata": 2354400,
+     "Ahmedabad": 1079100
+    }
+   },
+   "status": "Estimated",
+   "confidence": "Low",
+   "method": "Metro population weights x share of each metro's users who use the property's languages"
+  },
+  "state_split": {
+   "value": {
+    "pct": {
+     "Uttar Pradesh": 9.6,
+     "Maharashtra": 12.2,
+     "Bihar": 2.8,
+     "West Bengal": 5.8,
+     "Tamil Nadu": 7.7,
+     "Karnataka": 8.0,
+     "Gujarat": 3.9,
+     "Rajasthan": 2.6,
+     "Madhya Pradesh": 2.6,
+     "Andhra Pradesh": 3.5,
+     "Telangana": 4.5,
+     "Kerala": 5.6,
+     "Delhi": 6.8,
+     "Punjab": 1.9,
+     "Odisha": 1.3,
+     "Other states": 21.2
+    },
+    "counts": {
+     "Uttar Pradesh": 5760000,
+     "Maharashtra": 7320000,
+     "Bihar": 1680000,
+     "West Bengal": 3480000,
+     "Tamil Nadu": 4620000,
+     "Karnataka": 4800000,
+     "Gujarat": 2340000,
+     "Rajasthan": 1560000,
+     "Madhya Pradesh": 1560000,
+     "Andhra Pradesh": 2100000,
+     "Telangana": 2700000,
+     "Kerala": 3360000,
+     "Delhi": 4080000,
+     "Punjab": 1140000,
+     "Odisha": 780000,
+     "Other states": 12720000
+    }
+   },
+   "status": "Estimated",
+   "confidence": "Low",
+   "method": "State internet-user share x language fit, normalised to the property's MAU"
+  }
+ },
+ {
+  "property_id": "P24",
+  "name": "Live Hindustan",
+  "environments": "Web/mWeb",
+  "mau_used": 45000000,
+  "mau_basis": "as given",
+  "cpm_original": 70,
+  "cpm_used": 70,
+  "cpm_flag": "ok",
+  "india_status": "India",
+  "india_confidence": "High",
+  "india_evidence": "Indian Hindi news",
+  "source_rows": "27",
+  "notes": "",
+  "platform": {
+   "value": [
+    "Web"
+   ],
+   "status": "Estimated",
+   "method": "Website row",
+   "confidence": "High"
+  },
+  "media_type": {
+   "value": [
+    "Display"
+   ],
+   "status": "Estimated",
+   "method": "Rule: OTT and CTV inventory is video; web inventory is display",
+   "confidence": "Medium"
+  },
+  "environment": {
+   "value": [
+    "Web/mWeb"
+   ],
+   "status": "Known",
+   "method": "Mapped from the input type (OTT = App + OTT)",
+   "confidence": "High"
+  },
+  "geography": {
+   "value": [
+    "National"
+   ],
+   "status": "Estimated",
+   "method": "Input MAU is India-wide; no state skew evidence found",
+   "confidence": "Medium"
+  },
+  "category": {
+   "value": [
+    "News"
+   ],
+   "status": "Estimated",
+   "method": "Hindi newspaper site (HT Media)",
+   "confidence": "High"
+  },
+  "languages": {
+   "value": [
+    "Hindi"
+   ],
+   "status": "Estimated",
+   "method": "Hindi newspaper",
+   "confidence": "High"
+  },
+  "floor_cpm": {
+   "value": 50,
+   "status": "Estimated",
+   "method": "75% of CPM used, rounded to ₹5; never above the given CPM",
+   "confidence": "Medium"
+  },
+  "gender": {
+   "value": {
+    "pct": {
+     "male": 61.2,
+     "female": 30.8,
+     "unknown": 8.0
+    },
+    "counts": {
+     "male": 27540000,
+     "female": 13860000,
+     "unknown": 3600000
+    }
+   },
+   "status": "Estimated",
+   "method": "Archetype (News) with brand prior, shrunk toward India internet baseline (weight 0.24); unknown share 8% for shared or logged-out use",
+   "confidence": "Medium"
+  },
+  "age": {
+   "value": {
+    "pct": {
+     "18-24": 15.8,
+     "25-34": 27.3,
+     "35-44": 24.5,
+     "45-54": 17.2,
+     "55+": 15.2
+    },
+    "counts": {
+     "18-24": 7110000,
+     "25-34": 12285000,
+     "35-44": 11025000,
+     "45-54": 7740000,
+     "55+": 6840000
+    }
+   },
+   "status": "Estimated",
+   "method": "Archetype (News) with brand prior, shrunk toward India internet baseline (weight 0.24); describes users 18+",
+   "confidence": "Medium"
+  },
+  "income": {
+   "value": {
+    "pct": {
+     "Premium": 6.2,
+     "Upper-Middle": 15.1,
+     "Middle": 30.7,
+     "Lower-Middle": 28.2,
+     "Value": 19.8
+    },
+    "counts": {
+     "Premium": 2790000,
+     "Upper-Middle": 6795000,
+     "Middle": 13815000,
+     "Lower-Middle": 12690000,
+     "Value": 8910000
+    }
+   },
+   "status": "Estimated",
+   "method": "Environment benchmark (Web_news), CPM-tier shift +0.00, language adjustment, shrunk toward baseline",
+   "confidence": "Low"
+  },
+  "affinities": {
+   "value": [
+    "News followers"
+   ],
+   "status": "Estimated",
+   "method": "Rules from category and audience mix (e.g. Young parents: 35-44 >= 24% and female >= 40%)",
+   "confidence": "Low"
+  },
+  "metro_share": {
+   "value": 0.19,
+   "status": "Estimated",
+   "confidence": "Low",
+   "method": "Affluence-based metro share (Premium + Upper-Middle = 21%) with language factor x0.8; no first-party location data"
+  },
+  "metro_split": {
+   "value": {
+    "pct": {
+     "Mumbai": 19.0,
+     "Delhi": 35.5,
+     "Bengaluru": 8.7,
+     "Hyderabad": 6.7,
+     "Chennai": 2.2,
+     "Pune": 7.0,
+     "Kolkata": 13.9,
+     "Ahmedabad": 7.0
+    },
+    "counts": {
+     "Mumbai": 1624500,
+     "Delhi": 3035250,
+     "Bengaluru": 743850,
+     "Hyderabad": 572850,
+     "Chennai": 188100,
+     "Pune": 598500,
+     "Kolkata": 1188450,
+     "Ahmedabad": 598500
+    }
+   },
+   "status": "Estimated",
+   "confidence": "Low",
+   "method": "Metro population weights x share of each metro's users who use the property's languages"
+  },
+  "state_split": {
+   "value": {
+    "pct": {
+     "Uttar Pradesh": 22.2,
+     "Maharashtra": 6.6,
+     "Bihar": 9.2,
+     "West Bengal": 3.6,
+     "Tamil Nadu": 0.6,
+     "Karnataka": 1.5,
+     "Gujarat": 3.5,
+     "Rajasthan": 8.9,
+     "Madhya Pradesh": 9.1,
+     "Andhra Pradesh": 0.9,
+     "Telangana": 1.7,
+     "Kerala": 0.6,
+     "Delhi": 4.7,
+     "Punjab": 1.8,
+     "Odisha": 1.2,
+     "Other states": 23.9
+    },
+    "counts": {
+     "Uttar Pradesh": 9990000,
+     "Maharashtra": 2970000,
+     "Bihar": 4140000,
+     "West Bengal": 1620000,
+     "Tamil Nadu": 270000,
+     "Karnataka": 675000,
+     "Gujarat": 1575000,
+     "Rajasthan": 4005000,
+     "Madhya Pradesh": 4095000,
+     "Andhra Pradesh": 405000,
+     "Telangana": 765000,
+     "Kerala": 270000,
+     "Delhi": 2115000,
+     "Punjab": 810000,
+     "Odisha": 540000,
+     "Other states": 10755000
+    }
+   },
+   "status": "Estimated",
+   "confidence": "Low",
+   "method": "State internet-user share x language fit, normalised to the property's MAU"
+  }
+ },
+ {
+  "property_id": "P25",
+  "name": "Jagran",
+  "environments": "Web/mWeb",
+  "mau_used": 50000000,
+  "mau_basis": "as given",
+  "cpm_original": 70,
+  "cpm_used": 70,
+  "cpm_flag": "ok",
+  "india_status": "India",
+  "india_confidence": "High",
+  "india_evidence": "Indian Hindi news",
+  "source_rows": "28",
+  "notes": "",
+  "platform": {
+   "value": [
+    "Web"
+   ],
+   "status": "Estimated",
+   "method": "Website row",
+   "confidence": "High"
+  },
+  "media_type": {
+   "value": [
+    "Display"
+   ],
+   "status": "Estimated",
+   "method": "Rule: OTT and CTV inventory is video; web inventory is display",
+   "confidence": "Medium"
+  },
+  "environment": {
+   "value": [
+    "Web/mWeb"
+   ],
+   "status": "Known",
+   "method": "Mapped from the input type (OTT = App + OTT)",
+   "confidence": "High"
+  },
+  "geography": {
+   "value": [
+    "National"
+   ],
+   "status": "Estimated",
+   "method": "Input MAU is India-wide; no state skew evidence found",
+   "confidence": "Medium"
+  },
+  "category": {
+   "value": [
+    "News"
+   ],
+   "status": "Estimated",
+   "method": "Hindi newspaper",
+   "confidence": "High"
+  },
+  "languages": {
+   "value": [
+    "Hindi"
+   ],
+   "status": "Estimated",
+   "method": "Hindi newspaper",
+   "confidence": "High"
+  },
+  "floor_cpm": {
+   "value": 50,
+   "status": "Estimated",
+   "method": "75% of CPM used, rounded to ₹5; never above the given CPM",
+   "confidence": "Medium"
+  },
+  "gender": {
+   "value": {
+    "pct": {
+     "male": 60.5,
+     "female": 31.5,
+     "unknown": 8.0
+    },
+    "counts": {
+     "male": 30250000,
+     "female": 15750000,
+     "unknown": 4000000
+    }
+   },
+   "status": "Estimated",
+   "method": "Archetype (News) with brand prior, shrunk toward India internet baseline (weight 0.25); unknown share 8% for shared or logged-out use",
+   "confidence": "Medium"
+  },
+  "age": {
+   "value": {
+    "pct": {
+     "18-24": 16.1,
+     "25-34": 27.9,
+     "35-44": 24.5,
+     "45-54": 16.9,
+     "55+": 14.6
+    },
+    "counts": {
+     "18-24": 8050000,
+     "25-34": 13950000,
+     "35-44": 12250000,
+     "45-54": 8450000,
+     "55+": 7300000
+    }
+   },
+   "status": "Estimated",
+   "method": "Archetype (News) with brand prior, shrunk toward India internet baseline (weight 0.25); describes users 18+",
+   "confidence": "Medium"
+  },
+  "income": {
+   "value": {
+    "pct": {
+     "Premium": 6.5,
+     "Upper-Middle": 15.7,
+     "Middle": 30.9,
+     "Lower-Middle": 27.7,
+     "Value": 19.2
+    },
+    "counts": {
+     "Premium": 3250000,
+     "Upper-Middle": 7850000,
+     "Middle": 15450000,
+     "Lower-Middle": 13850000,
+     "Value": 9600000
+    }
+   },
+   "status": "Estimated",
+   "method": "Environment benchmark (Web_news), CPM-tier shift +0.00, language adjustment, shrunk toward baseline",
+   "confidence": "Low"
+  },
+  "affinities": {
+   "value": [
+    "News followers"
+   ],
+   "status": "Estimated",
+   "method": "Rules from category and audience mix (e.g. Young parents: 35-44 >= 24% and female >= 40%)",
+   "confidence": "Low"
+  },
+  "metro_share": {
+   "value": 0.194,
+   "status": "Estimated",
+   "confidence": "Low",
+   "method": "Affluence-based metro share (Premium + Upper-Middle = 22%) with language factor x0.8; no first-party location data"
+  },
+  "metro_split": {
+   "value": {
+    "pct": {
+     "Mumbai": 19.0,
+     "Delhi": 35.5,
+     "Bengaluru": 8.7,
+     "Hyderabad": 6.7,
+     "Chennai": 2.2,
+     "Pune": 7.0,
+     "Kolkata": 13.9,
+     "Ahmedabad": 7.0
+    },
+    "counts": {
+     "Mumbai": 1843000,
+     "Delhi": 3443500,
+     "Bengaluru": 843900,
+     "Hyderabad": 649900,
+     "Chennai": 213400,
+     "Pune": 679000,
+     "Kolkata": 1348300,
+     "Ahmedabad": 679000
+    }
+   },
+   "status": "Estimated",
+   "confidence": "Low",
+   "method": "Metro population weights x share of each metro's users who use the property's languages"
+  },
+  "state_split": {
+   "value": {
+    "pct": {
+     "Uttar Pradesh": 22.2,
+     "Maharashtra": 6.6,
+     "Bihar": 9.2,
+     "West Bengal": 3.6,
+     "Tamil Nadu": 0.6,
+     "Karnataka": 1.5,
+     "Gujarat": 3.5,
+     "Rajasthan": 8.9,
+     "Madhya Pradesh": 9.1,
+     "Andhra Pradesh": 0.9,
+     "Telangana": 1.7,
+     "Kerala": 0.6,
+     "Delhi": 4.7,
+     "Punjab": 1.8,
+     "Odisha": 1.2,
+     "Other states": 23.9
+    },
+    "counts": {
+     "Uttar Pradesh": 11100000,
+     "Maharashtra": 3300000,
+     "Bihar": 4600000,
+     "West Bengal": 1800000,
+     "Tamil Nadu": 300000,
+     "Karnataka": 750000,
+     "Gujarat": 1750000,
+     "Rajasthan": 4450000,
+     "Madhya Pradesh": 4550000,
+     "Andhra Pradesh": 450000,
+     "Telangana": 850000,
+     "Kerala": 300000,
+     "Delhi": 2350000,
+     "Punjab": 900000,
+     "Odisha": 600000,
+     "Other states": 11950000
+    }
+   },
+   "status": "Estimated",
+   "confidence": "Low",
+   "method": "State internet-user share x language fit, normalised to the property's MAU"
+  }
+ },
+ {
+  "property_id": "P26",
+  "name": "Eenadu",
+  "environments": "Web/mWeb",
+  "mau_used": 20000000,
+  "mau_basis": "as given",
+  "cpm_original": 70,
+  "cpm_used": 70,
+  "cpm_flag": "ok",
+  "india_status": "India",
+  "india_confidence": "High",
+  "india_evidence": "Indian Telugu news",
+  "source_rows": "29",
+  "notes": "",
+  "platform": {
+   "value": [
+    "Web"
+   ],
+   "status": "Estimated",
+   "method": "Website row",
+   "confidence": "High"
+  },
+  "media_type": {
+   "value": [
+    "Display"
+   ],
+   "status": "Estimated",
+   "method": "Rule: OTT and CTV inventory is video; web inventory is display",
+   "confidence": "Medium"
+  },
+  "environment": {
+   "value": [
+    "Web/mWeb"
+   ],
+   "status": "Known",
+   "method": "Mapped from the input type (OTT = App + OTT)",
+   "confidence": "High"
+  },
+  "geography": {
+   "value": [
+    "Andhra Pradesh",
+    "Telangana"
+   ],
+   "status": "Estimated",
+   "method": "Telugu-speaking states",
+   "confidence": "High"
+  },
+  "category": {
+   "value": [
+    "News",
+    "Regional"
+   ],
+   "status": "Estimated",
+   "method": "Telugu newspaper",
+   "confidence": "High"
+  },
+  "languages": {
+   "value": [
+    "Telugu"
+   ],
+   "status": "Estimated",
+   "method": "Telugu newspaper",
+   "confidence": "High"
+  },
+  "floor_cpm": {
+   "value": 50,
+   "status": "Estimated",
+   "method": "75% of CPM used, rounded to ₹5; never above the given CPM",
+   "confidence": "Medium"
+  },
+  "gender": {
+   "value": {
+    "pct": {
+     "male": 59.0,
+     "female": 33.0,
+     "unknown": 8.0
+    },
+    "counts": {
+     "male": 11800000,
+     "female": 6600000,
+     "unknown": 1600000
+    }
+   },
+   "status": "Estimated",
+   "method": "Archetype (News, Ent_OTT) with brand prior, shrunk toward India internet baseline (weight 0.16); unknown share 8% for shared or logged-out use",
+   "confidence": "Medium"
+  },
+  "age": {
+   "value": {
+    "pct": {
+     "18-24": 18.9,
+     "25-34": 30.3,
+     "35-44": 23.4,
+     "45-54": 15.0,
+     "55+": 12.4
+    },
+    "counts": {
+     "18-24": 3780000,
+     "25-34": 6060000,
+     "35-44": 4680000,
+     "45-54": 3000000,
+     "55+": 2480000
+    }
+   },
+   "status": "Estimated",
+   "method": "Archetype (News, Ent_OTT) with brand prior, shrunk toward India internet baseline (weight 0.16); describes users 18+",
+   "confidence": "Medium"
+  },
+  "income": {
+   "value": {
+    "pct": {
+     "Premium": 6.9,
+     "Upper-Middle": 16.5,
+     "Middle": 32.3,
+     "Lower-Middle": 27.6,
+     "Value": 16.7
+    },
+    "counts": {
+     "Premium": 1380000,
+     "Upper-Middle": 3300000,
+     "Middle": 6460000,
+     "Lower-Middle": 5520000,
+     "Value": 3340000
+    }
+   },
+   "status": "Estimated",
+   "method": "Environment benchmark (Web_news), CPM-tier shift +0.00, language adjustment, shrunk toward baseline",
+   "confidence": "Low"
+  },
+  "affinities": {
+   "value": [
+    "News followers",
+    "Regional culture fans"
+   ],
+   "status": "Estimated",
+   "method": "Rules from category and audience mix (e.g. Young parents: 35-44 >= 24% and female >= 40%)",
+   "confidence": "Low"
+  },
+  "metro_share": {
+   "value": 0.249,
+   "status": "Estimated",
+   "confidence": "Low",
+   "method": "Affluence-based metro share (Premium + Upper-Middle = 23%) with language factor x1.0; no first-party location data"
+  },
+  "metro_split": {
+   "value": {
+    "pct": {
+     "Mumbai": 3.5,
+     "Delhi": 2.3,
+     "Bengaluru": 21.5,
+     "Hyderabad": 55.3,
+     "Chennai": 13.8,
+     "Pune": 1.4,
+     "Kolkata": 1.4,
+     "Ahmedabad": 0.8
+    },
+    "counts": {
+     "Mumbai": 174300,
+     "Delhi": 114540,
+     "Bengaluru": 1070700,
+     "Hyderabad": 2753940,
+     "Chennai": 687240,
+     "Pune": 69720,
+     "Kolkata": 69720,
+     "Ahmedabad": 39840
+    }
+   },
+   "status": "Estimated",
+   "confidence": "Low",
+   "method": "Metro population weights x share of each metro's users who use the property's languages"
+  },
+  "state_split": {
+   "value": {
+    "pct": {
+     "Uttar Pradesh": 0.0,
+     "Maharashtra": 2.4,
+     "Bihar": 0.0,
+     "West Bengal": 0.0,
+     "Tamil Nadu": 4.6,
+     "Karnataka": 6.3,
+     "Gujarat": 0.0,
+     "Rajasthan": 0.0,
+     "Madhya Pradesh": 0.0,
+     "Andhra Pradesh": 50.1,
+     "Telangana": 31.0,
+     "Kerala": 0.0,
+     "Delhi": 0.0,
+     "Punjab": 0.0,
+     "Odisha": 0.0,
+     "Other states": 5.6
+    },
+    "counts": {
+     "Uttar Pradesh": 0,
+     "Maharashtra": 480000,
+     "Bihar": 0,
+     "West Bengal": 0,
+     "Tamil Nadu": 920000,
+     "Karnataka": 1260000,
+     "Gujarat": 0,
+     "Rajasthan": 0,
+     "Madhya Pradesh": 0,
+     "Andhra Pradesh": 10020000,
+     "Telangana": 6200000,
+     "Kerala": 0,
+     "Delhi": 0,
+     "Punjab": 0,
+     "Odisha": 0,
+     "Other states": 1120000
+    }
+   },
+   "status": "Estimated",
+   "confidence": "Low",
+   "method": "State internet-user share x language fit, normalised to the property's MAU"
+  }
+ }
+]

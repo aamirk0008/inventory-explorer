@@ -1,0 +1,31 @@
+row,raw_name,type,mau,cpm,property_id,property,action
+1,JioHotstar,OTT,350000000,155.0,P01,JioHotstar,merged
+12,JioHotstar,CTV,35000000,220.0,P01,JioHotstar,merged
+2,DramaBox - Stream Drama Shorts,OTT,7350000,155.0,P02,DramaBox,kept
+3,Hindi News:Aaj Tak Live TV App,OTT,15000000,110.0,P03,Aaj Tak,merged
+30,aajtak.in,Web,70000000,70.0,P03,Aaj Tak,merged
+4,"ZEE5: Movies, TV Shows, Series",OTT,79000000,180.0,P04,ZEE5,merged
+19,"ZEE5: Movies, TV Shows, Series",CTV,7500000,235.0,P04,ZEE5,merged
+5,Viki: Asian Dramas & Movies,OTT,800000,180.0,P05,Viki,kept
+6,JioTV+: LiveTV & OTTs,OTT,18000000,155.0,P06,JioTV+,merged
+13,Jiotv+,CTV,18000000,165.0,P06,JioTV+,merged
+7,Sun NXT - Live TV & Movies,OTT,12500000,245.0,P07,Sun NXT,kept
+8,Plex: Find Movies & TV Shows,OTT,200000,265.0,P08,Plex,kept
+9,Soda Reels - Drama & show,OTT,150000,110.0,P09,Soda Reels,kept
+10,Fun Drama - Watch Short Dramas,OTT,50000,155.0,P10,Fun Drama,kept
+11,Coolita Channel,CTV,2000000,205.0,P11,Coolita,kept
+14,Browser TV Web - BrowseHere,CTV,3000000,220.0,P12,BrowseHere,kept
+15,TCL CHANNEL,CTV,3500000,220.0,P13,TCL Channel,kept
+16,Jio Setup Box,CTV,15000000,165.0,P14,Jio Setup Box,kept
+17,Xiaomi TV+: Watch Live TV,CTV,5846400,245.0,P15,Xiaomi TV+,kept
+18,SAMSUNG TV PLUS,CTV,8000000,330.0,P16,Samsung TV Plus,kept
+20,MovieArk: Stream Movies & Live,CTV,1245600,220.0,P17,MovieArk,kept
+21,moneycontrol.com,Web,44860000,85.0,P18,Moneycontrol,kept
+22,newsbytesapp.com,Web,15000000,80.0,P19,NewsBytes,kept
+23,cricbuzz.com,Web,60000000,70.0,P20,Cricbuzz,kept
+24,navbharattimes.indiatimes.com,Web,40000000,70.0,P21,Navbharat Times,kept
+25,learncbse.in,Web,10000000,70.0,P22,LearnCBSE,kept
+26,hindustantimes.com,Web,60000000,70.0,P23,Hindustan Times,kept
+27,livehindustan.com,Web,45000000,70.0,P24,Live Hindustan,kept
+28,jagran.com,Web,50000000,70.0,P25,Jagran,kept
+29,eenadu.net,Web,20000000,70.0,P26,Eenadu,kept
