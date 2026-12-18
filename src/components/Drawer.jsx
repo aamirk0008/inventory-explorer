@@ -45,6 +45,15 @@ export default function Drawer({ p, filters, onClose }) {
         </div>
         {p.india_status !== "India" && <p className="mt-3 rounded bg-amber-50 p-2 text-sm text-amber-800">Flagged {p.india_status} ({p.india_confidence}): {p.india_evidence}. Hidden from results by default.</p>}
         {p.cpm_flag !== "ok" && <p className="mt-3 rounded bg-amber-50 p-2 text-sm text-amber-800">CPM flag: {p.cpm_flag}. Given ₹{p.cpm_original}, used ₹{p.cpm_used}.</p>}
+        {(() => {
+          const L = { platform: "Platform", media: "Media", environment: "Environment", geography: "Geography", category: "Category", language: "Language", affinity: "Affinity" };
+          const own = { platform: p.platform.value, media: p.media_type.value, environment: p.environment.value, geography: p.geography.value, category: p.category.value, language: p.languages.value, affinity: p.affinities.value };
+          const lines = Object.keys(own).filter((k) => filters[k]?.length).map((k) => `${L[k]}: ${filters[k].filter((v) => own[k].includes(v) || (k === "geography" && v === "Top 8 metros")).join(" / ")}`);
+          const aud = [["gender", p.gender, "Gender"], ["age", p.age, "Age"], ["income", p.income, "Income"]].filter(([k]) => filters[k]?.length)
+            .map(([k, f, n]) => `${n} ${filters[k].join(" + ")}: ${filters[k].reduce((t, x) => t + f.value.pct[x], 0).toFixed(1)}% of users`);
+          const all = [...lines, ...aud, filters.floorMax != null ? `Floor ₹${p.floor_cpm.value} ≤ ₹${filters.floorMax}` : null].filter(Boolean);
+          return all.length ? <div className="mt-4 rounded-lg border border-blue-200 bg-blue-50 p-3 text-sm"><b>Why it is in the plan</b><ul className="mt-1 list-disc pl-5 text-slate-700">{all.map((x) => <li key={x}>{x}</li>)}</ul></div> : null;
+        })()}
         <div className="mt-4 grid grid-cols-2 gap-3">
           <div className="rounded-lg bg-slate-100 p-3"><div className="text-xs text-slate-500">Reach in current filters</div><div className="text-2xl font-semibold text-blue-700">{fmt(reach)}</div></div>
           <div className="rounded-lg bg-slate-100 p-3"><div className="text-xs text-slate-500">Max reach (India MAU)</div><div className="text-2xl font-semibold">{fmt(p.mau_used)}</div><div className="text-xs text-slate-500">{p.mau_basis}</div></div>
@@ -54,7 +63,7 @@ export default function Drawer({ p, filters, onClose }) {
           <div className="mt-2 flex h-3 overflow-hidden rounded bg-slate-100">
             {Object.entries(mb).map(([m, v]) => <div key={m} title={`${m}: ${fmt(v)}`} style={{ width: `${(v / metroTotal) * 100}%`, background: METROS[m] }} />)}
           </div>
-          <div className="mt-2 grid grid-cols-2 gap-x-4 text-xs">
+          <div className="mt-2 grid grid-flow-col grid-cols-2 grid-rows-4 gap-x-6 text-xs">
             {Object.entries(mb).map(([m, v]) => <div key={m} className="flex justify-between"><span><i className="mr-1 inline-block h-2 w-2 rounded-full" style={{ background: METROS[m] }} />{m}</span><span className="tabular-nums">{fmt(v)}</span></div>)}
           </div>
         </section>
